@@ -111,7 +111,7 @@ Planung, Finanzierung und Genehmigung für Vereine bündelt [Container für Vere
 
 ## Wohnen & Arbeiten
 
-**Tiny House.** Ein 20-Fuß-Seecontainer hat innen roh knapp 14 m² (ca. 5,90 × 2,35 m), nach Wanddämmung bleiben etwa 12 m². Zwei gekoppelte 20-Fuß-Container oder ein 40-Fuß-Container kommen roh auf rund 28 m², nach Dämmung etwa 24–28 m². Die Hürden liegen bei Dämmung, Genehmigung und Stellplatz. Grundrisse und Kosten: [Tiny-House-Grundrisse](/ratgeber/container-tiny-house-grundrisse) und [Was kostet ein Container-Tiny-House?](/ratgeber/container-tiny-house-kosten). **Passender Typ:** [High Cube](/container/high-cube-container) – mit ca. 2,70 m statt 2,39 m Innenhöhe bleibt nach Boden- und Deckenaufbau mehr Raumhöhe.
+**Tiny House.** Ein 20-Fuß-Seecontainer hat innen roh knapp 14 m² (ca. 5,90 × 2,35 m), nach Wanddämmung bleiben etwa 12 m². Zwei gekoppelte 20-Fuß-Container oder ein 40-Fuß-Container kommen roh auf rund 28 m², nach Dämmung etwa 24–26 m². Die Hürden liegen bei Dämmung, Genehmigung und Stellplatz. Grundrisse und Kosten: [Tiny-House-Grundrisse](/ratgeber/container-tiny-house-grundrisse) und [Was kostet ein Container-Tiny-House?](/ratgeber/container-tiny-house-kosten). **Passender Typ:** [High Cube](/container/high-cube-container) – mit ca. 2,70 m statt 2,39 m Innenhöhe bleibt nach Boden- und Deckenaufbau mehr Raumhöhe.
 
 **Gartenbüro und Homeoffice.** Ein Modul von etwa 3 bis 6 Metern im Garten schafft Arbeitsruhe mit klarer Trennung von der Wohnung; Strom und Netzwerk kommen im Leerrohr vom Haus. Mehr in [Homeoffice im Container](/ratgeber/homeoffice-im-container). **Passender Typ:** gedämmtes Büromodul.
 
