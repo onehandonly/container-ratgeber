@@ -79,7 +79,7 @@ Equipment determines comfort, running costs and year-round suitability. Ask abou
 
 ## Buying or renting for the site
 
-On sites, renting is the norm because project duration and requirements change. Buying pays off with recurring demand, a stable workforce size and your own storage and transport capability. As a rough guide, [Container rental prices](/en/ratgeber/container-mietpreise-kalkulation) puts the break-even for insulated office containers at around 24 to 36 months of rental, and for sanitary containers at around 30 to 48 months.
+On sites, renting is the norm because project duration and requirements change. Buying pays off with recurring demand, a stable workforce size and your own storage and transport capability. As a rough guide, [Container rental prices](/en/ratgeber/container-mietpreise-kalkulation) calculates, with mid-range assumptions and without resale, a break-even of around 26 months for insulated office containers and around 25 months for used sanitary containers – with wide variation depending on the offer.
 
 | Variant | New purchase approx. | Used purchase approx. | Monthly rent approx. |
 | --- | --- | --- | --- |
@@ -113,7 +113,7 @@ Assumptions (each within the ranges above or in the linked reference guides):
 | Residual value after 5 years | approx. −€2,500 to −€3,250 | – |
 | **Total excluding transport** | **approx. €4,000 – €4,750** | **€10,000** |
 
-In this scenario, buying is approx. €5,250 – €6,000 cheaper. Without resale, the purchase price would be reached after 25 months of rent (€5,000 ÷ €200); including running costs of around €37.50 per month, the threshold moves to approx. 31 months of use. That matches the 24-to-36-month rule of thumb.
+In this scenario, buying is approx. €5,250 – €6,000 cheaper. Without resale, the purchase price would be reached after 25 months of rent (€5,000 ÷ €200); including running costs of around €37.50 per month, the threshold moves to approx. 31 months of use. That is somewhat above the just over two years the rental-price guide calculates for office and sanitary containers with mid-range assumptions – mainly because of idle periods between sites.
 
 Three factors can tip the result:
 
@@ -142,7 +142,7 @@ Construction sites are a favoured target for tool and material theft. What works
 - How many people are on site at once – and how many break, changing and WC places follow from that?
 - Year-round use? Then prioritise insulation thickness, heating output and frost protection.
 - Are power and water available, or are a site distribution board and waste water tank needed?
-- How long does the project run – and will others follow? With more than about 24 to 36 months of use over a few years, a purchase comparison like the worked example is worthwhile.
+- How long does the project run – and will others follow? With more than about two to three years of use over a few years, a purchase comparison like the worked example is worthwhile.
 - Do you have your own lorry with a loader crane and a yard space for the periods between jobs?
 - Is access sufficient for the loader-crane lorry, or must a separate mobile crane be planned in?
 - Should modules be coupled or stacked? Obtain manufacturer clearance.

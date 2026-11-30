@@ -79,7 +79,7 @@ Die Ausstattung entscheidet über Komfort, Betriebskosten und die Eignung für d
 
 ## Kaufen oder mieten auf der Baustelle
 
-Auf Baustellen ist die Miete der Regelfall, weil Projektdauer und Bedarfsgröße wechseln. Der Kauf lohnt bei wiederkehrendem Bedarf, gleichbleibender Kolonnenstärke und eigener Lager- und Transportmöglichkeit. Als grobe Orientierung nennt der Ratgeber [Container-Mietpreise](/ratgeber/container-mietpreise-kalkulation) für isolierte Bürocontainer einen Break-even nach ca. 24 bis 36 Monaten Mietdauer, für Sanitärcontainer nach ca. 30 bis 48 Monaten.
+Auf Baustellen ist die Miete der Regelfall, weil Projektdauer und Bedarfsgröße wechseln. Der Kauf lohnt bei wiederkehrendem Bedarf, gleichbleibender Kolonnenstärke und eigener Lager- und Transportmöglichkeit. Als grobe Orientierung errechnet der Ratgeber [Container-Mietpreise](/ratgeber/container-mietpreise-kalkulation) mit mittleren Annahmen und ohne Wiederverkauf für isolierte Bürocontainer einen Break-even nach ca. 26 Monaten, für gebrauchte Sanitärcontainer nach ca. 25 Monaten – je nach Angebot mit großer Streuung.
 
 | Variante | Kaufpreis neu ca. | Kaufpreis gebraucht ca. | Monatsmiete ca. |
 | --- | --- | --- | --- |
@@ -113,7 +113,7 @@ Annahmen (jeweils innerhalb der Spannen oben bzw. der verlinkten Referenzartikel
 | Restwert nach 5 Jahren | ca. −2.500 bis −3.250 € | – |
 | **Summe ohne Transporte** | **ca. 4.000 – 4.750 €** | **10.000 €** |
 
-Der Kauf ist in diesem Szenario um ca. 5.250 – 6.000 € günstiger. Ohne Wiederverkauf wäre der Kaufpreis nach 25 Mietmonaten (5.000 € ÷ 200 €) erreicht; rechnet man die laufenden Kosten von rund 37,50 € je Monat ein, verschiebt sich die Schwelle auf ca. 31 Einsatzmonate. Das passt zur Faustregel von 24 bis 36 Monaten.
+Der Kauf ist in diesem Szenario um ca. 5.250 – 6.000 € günstiger. Ohne Wiederverkauf wäre der Kaufpreis nach 25 Mietmonaten (5.000 € ÷ 200 €) erreicht; rechnet man die laufenden Kosten von rund 37,50 € je Monat ein, verschiebt sich die Schwelle auf ca. 31 Einsatzmonate. Das liegt etwas über den gut zwei Jahren, die der Mietpreis-Ratgeber für Büro- und Sanitärcontainer mit mittleren Annahmen errechnet – vor allem, weil hier Leerlaufzeiten zwischen den Baustellen anfallen.
 
 Drei Punkte können das Ergebnis kippen:
 
@@ -142,7 +142,7 @@ Baustellen sind ein bevorzugtes Ziel für Werkzeug- und Materialdiebstahl. Wirks
 - Wie viele Personen sind gleichzeitig auf der Baustelle – und wie viele Aufenthalts-, Umkleide- und WC-Plätze folgen daraus?
 - Wird ganzjährig genutzt? Dann Dämmstärke, Heizleistung und Frostschutz priorisieren.
 - Ist Strom- und Wasseranschluss vorhanden, oder braucht es Baustromverteiler und Abwassertank?
-- Wie lange läuft das Projekt – und folgen weitere? Bei mehr als ca. 24 bis 36 Einsatzmonaten in einigen Jahren lohnt ein Kaufvergleich wie im Rechenbeispiel.
+- Wie lange läuft das Projekt – und folgen weitere? Bei mehr als ca. zwei bis drei Jahren Einsatzzeit in einigen Jahren lohnt ein Kaufvergleich wie im Rechenbeispiel.
 - Gibt es einen eigenen Lkw mit Ladekran und eine Stellfläche für die Zeit zwischen den Einsätzen?
 - Reicht die Zufahrt für den Lkw mit Ladekran, oder ist ein separater Autokran einzuplanen?
 - Sollen Module gekoppelt oder gestapelt werden? Herstellerfreigabe einholen.
