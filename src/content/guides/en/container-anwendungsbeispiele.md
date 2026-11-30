@@ -169,7 +169,7 @@ The "buy or rent" column follows a simple calculation. The example uses the refe
 
 For half a year, renting is slightly cheaper – and spares you the effort of finding a buyer. Over three years, buying is clearly ahead even without resale. In this example the break-even point is around 23 months without resale and around 8 months with resale. The rental transport costs are incurred only once (delivery and collection), not monthly.
 
-For other types the point shifts: for insulated office containers it is roughly 24–36 months, for sanitary containers 30–48 months, and for refrigerated containers renting is often the better choice. Use your own figures in the [buy or rent calculator](/en/rechner/kaufen-oder-mieten). Remember that a purchased container incurs running costs for maintenance, insurance and possibly a plot – see [Running costs and depreciation](/en/ratgeber/container-betriebskosten-wertverlust).
+For other types the point shifts: for insulated office, sanitary and refrigerated containers it is a little over two years without resale on middle assumptions, but varies widely by quote; because residual value and equipment risk are less favourable, renting is usually the better choice where the need is limited (calculations in [Rental prices and calculation](/en/ratgeber/container-mietpreise-kalkulation)). Use your own figures in the [buy or rent calculator](/en/rechner/kaufen-oder-mieten). Remember that a purchased container incurs running costs for maintenance, insurance and possibly a plot – see [Running costs and depreciation](/en/ratgeber/container-betriebskosten-wertverlust).
 
 ## What applies to every use
 

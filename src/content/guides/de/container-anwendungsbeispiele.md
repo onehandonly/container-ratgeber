@@ -169,7 +169,7 @@ Die Spalte „Kauf oder Miete" folgt einer einfachen Rechnung. Als Beispiel dien
 
 Für das halbe Jahr ist die Miete knapp günstiger – und sie spart den Aufwand, einen Käufer zu finden. Bei drei Jahren ist der Kauf selbst ohne Wiederverkauf deutlich vorn. Der Break-even liegt in diesem Beispiel bei rund 23 Monaten ohne und rund 8 Monaten mit Wiederverkauf. Die Transportkosten der Miete fallen dabei nur einmal an (Anlieferung und Abholung), nicht monatlich.
 
-Bei anderen Typen verschiebt sich der Punkt: Für gedämmte Bürocontainer liegt er grob bei 24–36 Monaten, für Sanitärcontainer bei 30–48 Monaten, und bei Kühlcontainern ist Miete häufig die bessere Wahl. Mit eigenen Zahlen rechnen Sie im [Rechner Kaufen oder Mieten](/rechner/kaufen-oder-mieten). Nicht vergessen: Ein gekaufter Container verursacht laufende Kosten für Pflege, Versicherung und ggf. Stellplatz – siehe [Betriebskosten und Wertverlust](/ratgeber/container-betriebskosten-wertverlust).
+Bei anderen Typen verschiebt sich der Punkt: Für gedämmte Bürocontainer, Sanitär- und Kühlcontainer liegt er ohne Wiederverkauf mit mittleren Annahmen bei gut zwei Jahren, streut aber je nach Angebot stark; weil Restwert und Technikrisiko ungünstiger sind, ist bei begrenztem Bedarf meist die Miete die bessere Wahl (Rechenwege im Beitrag [Mietpreise und Kalkulation](/ratgeber/container-mietpreise-kalkulation)). Mit eigenen Zahlen rechnen Sie im [Rechner Kaufen oder Mieten](/rechner/kaufen-oder-mieten). Nicht vergessen: Ein gekaufter Container verursacht laufende Kosten für Pflege, Versicherung und ggf. Stellplatz – siehe [Betriebskosten und Wertverlust](/ratgeber/container-betriebskosten-wertverlust).
 
 ## Was bei allen Nutzungen zu beachten ist
 

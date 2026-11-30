@@ -61,15 +61,15 @@ Ignoring any resale, the break-even is at around 23 months: (€2,650 − €500
 
 **Rule of thumb for storage containers:** below about one year of use renting is usually cheaper; from about one to two years there is a strong case for buying. The exact value depends on the container type:
 
-| Container type | Rough break-even, buy vs rent |
+| Container type | Rough break-even, buy vs rent (middle assumption) |
 |---|---|
-| Used storage container | approx. 8–24 months (depending on resale) |
-| Nearly new shipping container | approx. 18–30 months |
-| Insulated office container | approx. 24–36 months |
-| Sanitary container | approx. 30–48 months |
-| Refrigerated container | often never – renting is usually more sensible |
+| Storage container 20 ft, used | approx. 23 months without, approx. 8 months with resale |
+| Shipping container 20 ft, nearly new (one-trip) | approx. 27 months without resale |
+| Insulated office container 20 ft | approx. 26 months without resale |
+| Sanitary container 20 ft, used | approx. 25 months without resale, approx. 11–67 months depending on the quote |
+| Refrigerated container 20 ft | approx. 32 months without resale, approx. 13–92 months depending on the quote |
 
-The ranges come from the calculation in the article [Rental prices and calculation](/en/ratgeber/container-mietpreise-kalkulation). Typical dimensions and types are covered in [Sizes & dimensions](/en/ratgeber/container-groessen-und-masse).
+The figures and assumptions come from the calculation in the article [Rental prices and calculation](/en/ratgeber/container-mietpreise-kalkulation). For technically equipped containers they vary widely, and because of the lower residual value, resale shortens the break-even much less than for storage containers. Typical dimensions and types are covered in [Sizes & dimensions](/en/ratgeber/container-groessen-und-masse).
 
 ## Additional factors
 

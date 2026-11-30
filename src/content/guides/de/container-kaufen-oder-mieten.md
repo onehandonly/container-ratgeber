@@ -60,15 +60,15 @@ Ohne Berücksichtigung eines Weiterverkaufs liegt der Break-even bei rund 23 Mon
 
 **Faustregel für Lagercontainer:** Bei weniger als etwa einem Jahr Nutzung ist die Miete meist günstiger, ab etwa ein bis zwei Jahren spricht viel für den Kauf. Der genaue Wert hängt vom Containertyp ab:
 
-| Containertyp | Grober Break-even Kauf vs. Miete |
+| Containertyp | Grober Break-even Kauf vs. Miete (mittlere Annahme) |
 |---|---|
-| Lagercontainer gebraucht | ca. 8–24 Monate (je nach Wiederverkauf) |
-| Seecontainer neuwertig | ca. 18–30 Monate |
-| Bürocontainer, isoliert | ca. 24–36 Monate |
-| Sanitärcontainer | ca. 30–48 Monate |
-| Kühlcontainer | häufig gar nicht – Miete meist sinnvoller |
+| Lagercontainer 20 ft, gebraucht | ca. 23 Monate ohne, ca. 8 Monate mit Wiederverkauf |
+| Seecontainer 20 ft, neuwertig (One-Trip) | ca. 27 Monate ohne Wiederverkauf |
+| Bürocontainer 20 ft, isoliert | ca. 26 Monate ohne Wiederverkauf |
+| Sanitärcontainer 20 ft, gebraucht | ca. 25 Monate ohne Wiederverkauf, je nach Angebot ca. 11–67 Monate |
+| Kühlcontainer 20 ft | ca. 32 Monate ohne Wiederverkauf, je nach Angebot ca. 13–92 Monate |
 
-Die Spannen stammen aus der Kalkulation im Beitrag [Mietpreise und Kalkulation](/ratgeber/container-mietpreise-kalkulation). Typische Maße und Typen finden Sie unter [Größen & Maße](/ratgeber/container-groessen-und-masse).
+Die Werte und Annahmen stammen aus der Kalkulation im Beitrag [Mietpreise und Kalkulation](/ratgeber/container-mietpreise-kalkulation). Bei technisch ausgestatteten Containern streuen sie stark, und der Wiederverkauf verkürzt den Break-even wegen des geringeren Restwerts deutlich weniger als beim Lagercontainer. Typische Maße und Typen finden Sie unter [Größen & Maße](/ratgeber/container-groessen-und-masse).
 
 ## Weitere Faktoren
 
