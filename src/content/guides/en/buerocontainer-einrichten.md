@@ -1,139 +1,163 @@
 ---
 title: "Setting up an office container: workspace, tech & comfort"
-description: "From an empty module to a fully functional office: floor area per workstation, power and networking, lighting, heating and air conditioning as well as acoustic and solar shading."
+description: "From an empty module to a fully functional office: floor area per workstation under the German ASR, a daylight calculation, power and networking, lighting, heating costs of convector vs. split unit and a recalculated budget."
 lang: "en"
 category: "Practice"
 icon: "buero"
-readingTime: 10
+readingTime: 12
 published: 2026-08-01
-updated: 2026-08-01
-lead: "An office container only becomes productive once it is fitted out properly. Which reference values apply and which technology you actually need."
+updated: 2026-12-01
+lead: "An office container only becomes productive once it is fitted out properly. How many workstations a module really holds, whether the window is enough, which heating pays off – and why fitting out two desks can cost roughly €5,700 to €16,300."
 order: 75
 draft: false
 ---
 
-An [office container](/en/container/buerocontainer) usually arrives on site as a largely empty module: a steel frame, insulated sandwich panels, one window, a door, a few sockets, a basic ceiling light. Whether it turns into a room where people can concentrate for eight hours is decided entirely by the fit-out.
+An [office container](/en/container/buerocontainer) usually arrives on site as a largely empty module: a steel frame, insulated sandwich panels, one window, a door, a few sockets, a basic ceiling light. Whether it becomes a room where people can concentrate for eight hours is decided by the fit-out. This guide works through the planning in the order the decisions should be made: floor area and daylight first, then services, finally furniture and budget. Specification levels and rental prices are covered in the [office container guide](/en/ratgeber/buerocontainer-ratgeber); this article is about the interior. Rules quoted refer to the legal situation in Germany.
 
-## How many workstations fit inside?
+## Step 1: How many workstations does the module hold?
 
-The external footprint says little about the usable area. Wall thickness, the door zone, circulation routes and storage all eat into it. As a rule of thumb, roughly 85 to 90 per cent remains as internal floor area, and part of that is reserved for movement space.
+Office containers are portable cabins (modular "allround" containers), not shipping containers. Because of the insulated walls, roughly 85 to 90 per cent of the external footprint remains inside. The usable areas in the table come from the dimension overview in [Container sizes and dimensions](/en/ratgeber/container-groessen-und-masse); the number of desks is calculated with **8 to 10 m² per workstation** – the range the German Technical Rule for Workplaces ASR A1.2 gives as guidance for office and screen workstations, including furniture and a share of circulation space.
 
-| Module size | External dimensions approx. | Internal area approx. | Realistic workstations |
+| Module | External approx. | Usable area approx. | Arithmetic (÷ 10 to ÷ 8 m²) | Realistic for permanent use |
+|---|---|---|---|---|
+| 10 ft | 3.00 × 2.44 m | 6.2 m² | 0.6–0.8 | questionable as a permanent workroom (below 8 m²) |
+| 15 ft | 4.55 × 2.44 m | 9.7 m² | 1.0–1.2 | 1 workstation |
+| 20 ft | 6.06 × 2.44 m | 13.0 m² | 1.3–1.6 | 1 comfortable, 2 tight |
+| 20 ft XL | 6.06 × 3.00 m | 16.3 m² | 1.6–2.0 | 2 workstations |
+| 2 × 20 ft coupled | 6.06 × approx. 4.9 m | approx. 26–27 m² | 2.6–3.4 | 3 workstations or 2 + meeting corner |
+
+Two things stand out. First, a 10 ft module falls below the **8 m² that ASR A1.2 gives as the minimum floor area of a workroom** – it may still suit an occasionally used cash desk or gatehouse, but as a permanent office it should only be planned after a case-by-case check. Second, the 3.00 m XL width is worth more than the extra 3.3 m² suggests: the interior is approx. 2.79 m wide instead of 2.23 m, which is what finally allows two desks to face each other with room to push the chairs back.
+
+The most common planning mistake is a standard 20 ft module with three desks. That works out at 4.3 m² per person, only just over half the lower guidance value – in practice nobody can get past a colleague without that colleague standing up.
+
+> If the module also serves for meetings, allow roughly 2 m² per meeting seat. A table for four therefore takes about 8 m² – almost as much as another workstation.
+
+## Step 2: Ceiling height, daylight, climate – the requirements
+
+In Germany the binding rules are the Workplace Ordinance (ArbStättV) and the Technical Rules for Workplaces (ASR) in their current versions; other countries have their own equivalents. The table summarises the points most relevant to office containers as guidance; it does not replace the rule text or the employer's risk assessment.
+
+| Criterion | Guidance | Source | What it means in a container |
 |---|---|---|---|
-| 10 ft | 3.0 × 2.4 m | approx. 6–7 m² | 1 workstation (tight) |
-| 15 ft | 4.5 × 2.4 m | approx. 9–10 m² | 1 workstation, comfortable |
-| 20 ft | 6.0 × 2.4 m | approx. 13–14 m² | 1–2 workstations |
-| 20 ft, widened (3.0 m) | 6.0 × 3.0 m | approx. 17 m² | 2 workstations |
-| 2 × 20 ft coupled | 6.0 × 4.8 m | approx. 27–28 m² | 3 workstations + meeting corner |
+| Floor area | at least 8 m² per workroom; approx. 8–10 m² per office workstation | ASR A1.2 | 10 ft modules fall short, see above |
+| Clear ceiling height | at least 2.50 m for rooms up to 50 m² | ASR A1.2 | portable cabins often have only approx. 2.34 m inside – get the figure confirmed in writing and clarify whether it is acceptable |
+| Daylight, view out | translucent area at least approx. 1:10 of the floor area | ASR A3.4 | one standard window is often not enough for 13 m² (calculation below) |
+| Lighting | approx. 500 lux for office work | ASR A3.4 | the factory luminaire is usually too weak |
+| Room temperature | at least 20 °C for light seated work; 26 °C should not be exceeded | ASR A3.5 | summer is a bigger problem in a container than winter |
+| Indoor air | CO₂ below approx. 1,000 ppm good, above 2,000 ppm unacceptable | ASR A3.6 | quickly reached with two people in around 30 m³ of air |
 
-The most common planning mistake is a 20 ft module with three desks. On paper it works; in practice nobody can walk past a colleague without that colleague standing up.
+ASR A3.5 differentiates further on temperature: above 26 °C the employer should take additional measures, above 30 °C it must; above 35 °C the room is not suitable as a workroom without special technical or organisational measures. In every case effective solar shading is a prerequisite – more on that below.
 
-> If the module also serves for meetings, add roughly 2 m² per meeting seat. This is the area almost everyone forgets during planning.
+**Ceiling height** is the most important check in this article: the 2.34 m internal height from the dimension table is a typical but manufacturer-specific value. Whether, and under what conditions, a room below 2.50 m may be used permanently as an office should be clarified before ordering with the occupational safety specialist or the competent occupational safety authority. Some manufacturers offer modules with a greater internal height.
 
-## Reference values for workstations
+### Worked example: is the window enough?
 
-The following figures are **practical guidance values**. In Germany the binding rules are the Workplace Ordinance (ArbStättV) and the Technical Rules for Workplaces (ASR) in their current versions; other countries have equivalents. This text is not legal advice and does not replace a risk assessment.
+A 20 ft module has approx. 13.0 m² of floor area. At a ratio of 1:10 it needs around **1.3 m² of translucent area** – meaning the glass area, not the structural opening.
 
-| Criterion | Guidance value | Note |
-|---|---|---|
-| Floor area per workstation | approx. 8–10 m² | including a share of circulation and furniture area |
-| Free movement area at the desk | approx. 1.5 m² | at least approx. 1.0 m depth behind the chair |
-| Clear ceiling height | approx. 2.50 m from around 50 m² room area | smaller rooms may permit less |
-| Daylight | window area as a proportion of floor area | plan a visual connection to the outside |
-| Air change rate | approx. 30–40 m³/h per person | window, fan or air conditioning unit |
-| Room temperature for office work | approx. 20 °C, not permanently above 26 °C in summer | avoid draughts |
-| Illuminance at the workstation | approx. 500 lux | glare-free, evenly distributed |
+| Window | Glass area approx. | Ratio to 13.0 m² | Result |
+|---|---|---|---|
+| 1 window, opening 1.00 × 1.20 m, frame approx. 7 cm per side | 0.86 × 1.06 m ≈ 0.91 m² | approx. 1:14 | below guidance |
+| 2 windows of this size | approx. 1.82 m² | approx. 1:7 | sufficient |
+| 1 window + door with glazed panel (approx. 0.4 m² glass) | approx. 1.31 m² | approx. 1:10 | just sufficient |
 
-Daylight deserves particular attention: a standard module often has only one window in the end wall, so with two workstations one person effectively sits in the interior. An additional glazed element in the long wall is usually configurable at extra cost when buying or renting, and it almost always pays off.
+The window sizes are example values; the manufacturer's data is what counts. But the calculation shows why a second window in the long wall – usually configurable at extra cost from the factory – almost always makes sense for office use. It also solves the second problem of an end-wall window: with two desks, one person otherwise effectively sits in the interior with no view out. How a retrofit works and what it means structurally is described in [Retrofitting windows and doors](/en/ratgeber/container-fenster-tueren-nachruesten).
 
-## Power and networking
+## Step 3: Power and networking
 
-The standard equipment of many modules is designed for storage, not office work. Two double sockets are not enough once a monitor, docking station, power supply, printer and fan heater come together.
+The standard equipment of many modules is designed for short construction-site use, not office work with monitors, docking stations, a printer and an air conditioner.
 
 **Recommended per module:**
 
 - at least **6 sockets** per workstation, some of them at desk height
-- **two separate circuits**, so heating/cooling and IT do not share one breaker
-- a **residual current device (RCD)**, especially for construction site use with moisture
-- supply via a **CEE socket** (16 A or 32 A) rather than a domestic extension lead
+- **separate circuits** for heating/cooling and IT, so they do not share one circuit breaker
+- a **residual current device (RCD)**
+- supply via a **CEE connector** (16 A or 32 A) rather than a domestic extension lead
 - **network outlets (Cat. 6/6A)** at every desk, even if Wi-Fi is used initially
-- a small **wall enclosure or 6U server cabinet** for router, switch, patch panel and UPS
+- a small **wall enclosure** for router, switch, patch panel and, if needed, a UPS
 
-Wi-Fi performs worse in a container than in a masonry building: the steel frame and metallic sandwich panels act like a Faraday cage. An access point inside the module is therefore nearly always necessary; with coupled modules, one per module or a cable link. For sites with weak fixed-line connectivity an **LTE/5G router with an external antenna** is the most pragmatic solution – the antenna belongs on the roof, not inside.
+How circuits and protection can be split up in a container is shown in [Electrical planning for a container fit-out](/en/ratgeber/container-elektroplanung-innenausbau); the supply from the grid or a site distribution board is covered in [Container power connection](/en/ratgeber/container-stromanschluss). Work on the fixed installation is reserved for qualified electricians, and commercial use adds recurring inspections.
 
-## Lighting
+Wi-Fi performs worse in a container than in a masonry building, because the steel frame and the metal skins of the sandwich panels strongly shield radio signals. An access point inside the module is therefore nearly always needed, with coupled modules one per module or a cable link. Where there is no fixed line, an **LTE/5G router with an external antenna** is the pragmatic solution – the antenna belongs outside, not inside.
 
-Around **500 lux** is the guidance value at the desk; circulation and ancillary areas need considerably less. Factory-fitted luminaires often fall short or distribute the light unevenly.
+## Step 4: Light without glare
 
-| Area | Guidance value | Implementation |
+Besides quantity – around **500 lux** at the desk, much less in the corridor and storage – what matters most in a container is **freedom from glare**. With a ceiling height of around 2.3 m the luminaire hangs close above the head, and unshielded LED tubes then reflect in the screen.
+
+| Area | Guidance | Implementation |
 |---|---|---|
-| Desk, screen work | approx. 500 lux | LED panel 60 × 60 cm or linear luminaire |
-| Meeting table | approx. 500 lux | pendant or ceiling light above the table |
-| Corridor, cloakroom, storage | approx. 100–200 lux | simple ceiling light |
-| Sanitary module | approx. 200 lux | rated for wet rooms |
+| Desk, screen work | approx. 500 lux | 2 LED panels or linear luminaires, UGR below 19 |
+| Meeting table | approx. 500 lux | luminaire centred above the table |
+| Cloakroom, storage | approx. 100–200 lux | simple ceiling light |
+| Attached sanitary module | approx. 200 lux | luminaire rated for wet rooms |
 
-What matters is not only quantity but the **absence of glare**. With low ceiling heights the luminaire sits close to the head, and unshielded LED tubes then reflect in the screen. Sensible choices are luminaires with a UGR value below 19, a colour temperature around 4,000 K and an additional desk lamp. Mount luminaires across the viewing direction, not behind the monitor.
+A colour temperature around 4,000 K, luminaires to the side of the line of sight rather than behind the monitor, and an additional desk lamp have proven themselves. The screen stands **at right angles to the window**: with your back to it the window reflects in the monitor, facing it you get glare. In a module only 2.23 m wide this can only be achieved if window position and desk layout are planned together.
 
-## Heating and air conditioning
+## Step 5: Heating and cooling – what pays off
 
 A container has little thermal mass: it heats up quickly in summer and cools down quickly in winter. The building services have to cover both.
 
 | System | Suitability | Advantages | Disadvantages |
 |---|---|---|---|
-| Split air conditioner (heat pump) | year-round operation | heats and cools, efficient, quiet indoors | outdoor unit, specialist installation |
-| Electric convector | winter, transitional use | inexpensive, immediately usable | high consumption, no cooling |
-| Infrared heating | small modules, single office | gentle radiant heat, no air movement | heating only, needs wall area |
-| Monobloc air conditioner | summer retrofit | no outdoor unit required | exhaust hose, noisy, less efficient |
+| Split air conditioner with heat pump function | year-round operation | heats and cools, efficient, quiet indoors | outdoor unit, specialist installation |
+| Electric convector | winter, short-term use | inexpensive, immediately usable | 1 kWh of electricity = 1 kWh of heat, no cooling |
+| Infrared heating | small modules, single office | radiant heat, no air movement | heating only, likewise 1 kWh of electricity = 1 kWh of heat |
+| Monobloc air conditioner | summer stopgap | no outdoor unit | exhaust hose, noisy, inefficient |
 | Connection to building heating | permanent locations | comfortable, cheap to run | only where infrastructure exists |
 
-For permanently used office containers a **split unit with heat pump function** is usually the most economical solution: it cools in summer and heats in the shoulder seasons at a fraction of a convector's consumption. For a well-insulated 20 ft module, sizing is roughly 2.0 to 2.5 kW of cooling capacity, more with strong solar exposure.
+### Worked example: convector or split unit?
 
-**Humidity** is often underestimated: wet jackets, a coffee machine and human respiration meet cold steel surfaces in winter. Without consistent ventilation or a dehumidification function, condensation forms behind furniture and in corners.
+Assume an insulated 20 ft office module needs 2,000 to 3,000 kWh of heat per heating season (an assumption – the actual figure depends on insulation, location and hours of use). The calculation uses €0.30/kWh for electricity and a split unit that delivers on average about three times as much heat per kWh of electricity:
 
-## Insulation and acoustics
+| Heat demand | Convector: electricity / cost | Split unit: electricity / cost | Saving per heating season |
+|---|---|---|---|
+| 2,000 kWh | 2,000 kWh / €600 | approx. 670 kWh / approx. €200 | approx. €400 |
+| 3,000 kWh | 3,000 kWh / €900 | approx. 1,000 kWh / approx. €300 | approx. €600 |
 
-The thermal quality of the envelope determines whether the building services stand any chance. How interior and exterior insulation, vapour barrier and dew point interact is described under [Insulating a container](/en/ratgeber/container-daemmen).
+At approx. €1,500–3,500, the split unit costs approx. €900–3,350 more than a convector at approx. €150–600. On heating costs alone it pays for itself in approx. 1.5 years (cheap unit, high demand: €900 ÷ €600) to just over 8 years (expensive unit, low demand: €3,350 ÷ €400). Summer cooling – often the real bottleneck in an office – comes on top at no extra purchase cost. For a module that only spends one winter on a construction site, the convector remains the more economical choice. Total electricity costs of different container types are compared in [Running costs and depreciation](/en/ratgeber/container-betriebskosten-wertverlust); what a poorly insulated module loses in frost is shown in [Containers in winter](/en/ratgeber/container-im-winter).
 
-For office use, acoustics come on top in two directions:
+For sizing the split unit, a well-insulated 20 ft module typically needs roughly 2.0 to 2.5 kW of cooling capacity, more with strong solar exposure or a lot of equipment – exact sizing is a job for the installer.
 
-- **From outside:** construction noise, traffic and rain on the sheet metal roof. Mineral insulation in the roof build-up damps far better than rigid foam alone; acoustic glazing on the noisy side usually beats any wall measure.
-- **Inside:** hard surfaces produce long reverberation times – even two phone calls become exhausting. Acoustic panels on the ceiling or rear wall, carpet tiles and a fabric curtain noticeably change how the room feels.
+**Humidity and ventilation** are often underestimated: wet jackets, a coffee machine and human respiration meet cold steel surfaces in winter. Without regular purge ventilation or a ventilation unit, condensation forms behind furniture and in corners, and with two people in a 20 ft module the CO₂ level quickly rises above 1,000 ppm. A simple CO₂ traffic light makes this visible. Ventilation concepts for containers are described in [Container ventilation](/en/ratgeber/container-belueftung).
 
-With coupled modules used for different purposes, the dividing wall should be built as an independent stud wall with mineral wool infill, not a simple sandwich panel.
+## Step 6: Acoustics and solar shading
 
-## Solar shading and windows
+How interior and exterior insulation, vapour barrier and dew point interact is described under [Insulating a container](/en/ratgeber/container-daemmen). For office use, acoustics come on top in two directions:
 
-A south-facing window without shading makes a module unusable in high summer, regardless of the air conditioning. Shading only works **on the outside**, before the heat passes through the glass:
+- **From outside:** construction noise, traffic, rain on the roof. Mineral insulation in the roof build-up damps better than rigid foam alone; acoustic glazing on the noisy side usually beats any wall measure.
+- **Inside:** hard surfaces produce long reverberation – even two simultaneous phone calls become exhausting. Acoustic panels on the ceiling or rear wall, carpet tiles and a fabric curtain noticeably change how the room feels.
 
-- **External blinds or roller shutters** – the best solution, but they need mounting and power
-- **Awning or canopy** – additionally protects the entrance from rain
-- **Solar control film** – inexpensive and permanent, but also reduces winter daylight
-- **Internal blinds or pleated shades** – anti-glare against reflections, hardly any heat protection
+Background on drumming, reverberation and noise towards neighbours is in [Noise control and acoustics in containers](/en/ratgeber/container-laermschutz-akustik).
 
-The screen should stand **at right angles to the window**: with your back to it the window reflects in the monitor, facing it you get glare. In a narrow module this can only be respected if it is considered before the windows are ordered.
+A south-facing window without shading can make a module unusable in high summer despite air conditioning. Against heat, shading only works **on the outside**, before the radiation passes through the glass:
 
-## Furniture and storage in a small footprint
+| Solution | Heat protection | Glare protection | Note |
+|---|---|---|---|
+| External blind / roller shutter | very good | good | needs mounting and possibly power |
+| Awning / canopy | good | moderate | additionally protects the entrance |
+| Solar control film | moderate | moderate | permanently darker, also in winter |
+| Internal blind / pleated shade | low | good | complements external shading, does not replace it |
 
-On 13 m², every centimetre counts. What has proven itself:
+## Step 7: Furniture and storage
 
-- a **desk of 160 × 80 cm** as the minimum for dual-monitor work; 120 cm only for laptop use
+On 13 m² and 2.23 m of width, every centimetre counts. What has proven itself:
+
+- a **160 × 80 cm desk** for dual-monitor work; 120 cm only for laptop use
 - **mobile pedestals rather than static cabinets**, so they disappear under the desk
-- **full-height cupboards** on the end wall – height is the one dimension a container has in abundance
-- **wall rail systems** for drawings and whiteboards; sandwich panels only carry loads with special fixings or a screwed-on mounting rail
+- **full-height cupboards** on one end wall
+- **mounting rails** for drawings and whiteboards – sandwich panels only carry loads with suitable special fixings or on screwed-on rails
 - a **folding meeting table** that hangs on the wall when not in use
 - a **cloakroom with a drip tray** in the entrance area
 
-A frequent mistake is furnishing along both long walls, which creates a narrow corridor. Better: leave one long wall free and concentrate storage on one end wall.
+A frequent mistake is furnishing along both long walls. With 2.23 m of internal width, two 80 cm deep desks leave only approx. 63 cm of aisle – too little for a chair pushed back. Better: desks along one long wall, storage on one end wall. Two facing rows of desks only work in the XL width.
 
 ## Coupling modules and building over two storeys
 
-From three workstations upwards there is barely a way around multiple modules. Two coupled 20 ft modules give around 27 m² of continuous floor area – enough for three workstations plus a meeting corner. Points to note:
+From three permanent workstations upwards there is barely a way around multiple modules or longer XL units. Two coupled 20 ft modules give approx. 26–27 m² of continuous floor area – enough for three workstations or for two plus a meeting corner, but not both. Points to note:
 
 - The **coupling joint** must be permanently sealed and insulated, otherwise thermal bridges and draughts occur.
 - The **wall opening** is a structural intervention and belongs in the order, not in on-site DIY work.
 - The **setting-out level** must be even across all modules, otherwise the joints gape.
 
-Two-storey installations are standard with stackable modules. They additionally require an **external staircase with landing and railing**, a walkway serving the upper level, an escape route concept and in many cases a building permit. Upstairs, roof insulation and shading matter more than below.
+Two-storey installations are common with stackable modules. They additionally need an external staircase with landing and railing, a walkway serving the upper level, an escape route concept (see [Fire safety regulations](/en/ratgeber/container-brandschutz-vorschriften)) and a check of permit requirements – whether and which permit is needed depends on location, duration and use, see [Container building permit](/en/ratgeber/container-baugenehmigung). Technology and limits of stacking are explained in [Stacking and coupling containers](/en/ratgeber/container-stapeln-und-koppeln).
 
 ## Cost framework for the fit-out
 
@@ -142,33 +166,51 @@ The following are **rough guidance ranges** for retrofitting a standard module (
 | Item | Cost range approx. | Note |
 |---|---|---|
 | Electrical retrofit (sockets, circuits, RCD) | €800–2,500 | depending on scope and contractor |
-| Network cabling incl. distribution | €400–1,500 | server cabinet and switch included |
+| Network cabling incl. enclosure | €400–1,500 | switch and patch panel included |
 | LED lighting, glare-free | €300–900 | 2–4 luminaires per module |
-| Split air conditioner incl. installation | €1,500–3,500 | 2.0–3.5 kW |
-| Electric / infrared heating | €150–600 | per unit |
+| Split air conditioner incl. installation | €1,500–3,500 | approx. 2.0–3.5 kW |
+| Electric convector / infrared | €150–600 | per unit, alternative to the split unit |
 | Additional factory-fitted window | €400–1,200 | including installation |
 | External blind / roller shutter | €500–1,500 | per window |
 | Acoustic panels and floor covering | €400–1,200 | per module |
 | Office furniture per workstation | €700–2,000 | desk, chair, mobile pedestal |
-| External staircase with landing | €2,000–5,000 | two-storey installations |
+| External staircase with landing | €2,000–5,000 | two-storey installations only |
 
-For a fully equipped 20 ft office module with two workstations, the fit-out budget is roughly €6,000 to €14,000 on top of the module price. With rental modules part of this is included in the rent.
+### Example: 20 ft module with two workstations
 
-## Checklist before purchase
+| Item | from | to |
+|---|---|---|
+| Electrical retrofit | €800 | €2,500 |
+| Networking | €400 | €1,500 |
+| Lighting | €300 | €900 |
+| Split air conditioner | €1,500 | €3,500 |
+| Second window | €400 | €1,200 |
+| External blind (1 window, south side) | €500 | €1,500 |
+| Acoustics and flooring | €400 | €1,200 |
+| Furniture for 2 workstations | €1,400 | €4,000 |
+| **Total** | **€5,700** | **€16,300** |
 
-- How many people work in the module permanently, how many only occasionally?
-- Is one module enough or should two be coupled? Is a meeting room needed?
-- How many windows, on which side, with what solar shading?
+The fit-out can therefore reach a similar amount to the module itself. Planning a convector instead of a split unit saves approx. €900–3,350 up front (see the worked example above), but costs more to run and gives no cooling in summer. With rental modules some items – often lighting, basic electrics and heating – are included in the rent; what the rent covers and what it does not is shown in [Renting a container](/en/kaufen-mieten/miete).
+
+## Checklist before ordering
+
+- How many people work in the module permanently, how many only occasionally? Is 8–10 m² per desk achievable?
+- Standard width or XL? One module or two coupled? Is a meeting space needed?
+- What clear internal height does the supplier confirm in writing?
+- Does the glass area reach approx. 1:10 of the floor area? Where does the second window go?
+- What external solar shading is planned on the south side?
 - What power supply is available on site (domestic socket, CEE 16 A, CEE 32 A)?
-- Is fixed-line internet available or is mobile data with an external antenna required?
+- Is fixed-line internet available or is mobile data with an external antenna needed?
+- How long will the module stay – does the duration justify a split unit?
 - Is a sanitary module needed, and how are water and waste water connected?
-- How long will the module stay in place – does that justify a heat pump?
-- Are the foundation, access route and crane setup area clarified?
-- Who carries out the electrical connection, testing and periodic inspection?
+- Are foundation, access route and crane setup area clarified?
+- Who handles the electrical connection, initial inspection and recurring inspections?
 - Have permit requirements at the location been checked?
+
+## Important note
+
+The floor area, height, lighting, temperature and air values quoted are simplified guidance from the German Technical Rules for Workplaces. Binding are ArbStättV and ASR in their current versions (or the local equivalent outside Germany) and the employer's risk assessment; clarify exceptions and deviations with the occupational safety specialist or the authority. Construction sites have additional requirements, see [Health and safety on the construction site](/en/ratgeber/container-arbeitsschutz-baustelle). Electrical work belongs in the hands of a qualified electrician. All prices are guidance values without guarantee. If you use the container privately as a study, see [Home office in a container](/en/ratgeber/homeoffice-im-container).
 
 ## Conclusion
 
-Technically, an office container is no longer a stopgap but a fully valid workspace – provided the fit-out is taken seriously. The most common mistakes are too many workstations in too little space, an undersized electrical installation and missing external solar shading. Anyone who specifies a second window, sufficient sockets, glare-free lighting and a split unit with heat pump function at the ordering stage avoids expensive retrofitting.
-
-The floor area, lighting and temperature values quoted here are guidance values. The binding rules are ArbStättV and ASR (or the local equivalent); a risk assessment by a qualified person is decisive.
+An office container is a fully valid workspace if the fit-out is taken seriously. The figures show where things most often go wrong: a standard 20 ft module holds one workstation comfortably and two tightly, not three. A single window usually does not reach the 1:10 daylight guidance for 13 m². The internal height of many portable cabins is below the 2.50 m the ASR gives for smaller workrooms and should therefore be clarified before ordering. For fitting out two workstations, budget roughly €5,700 to €16,300 on top of the module price; a split unit with heat pump function pays for itself with year-round use in approx. 1.5 to just over 8 years, depending on demand, and cools in summer as well.
