@@ -1,12 +1,12 @@
 ---
 title: "Sprühschaum-Dämmung für Container: Warum sie hier kaum vorkommt"
-description: "In den USA Standard beim Container-Ausbau, in Deutschland eine Randerscheinung: Was PU-Sprühschaum leistet, warum er hier selten ist, was er kostet und welche Alternativen besser passen."
+description: "In den USA Standard beim Container-Ausbau, in Deutschland eine Randerscheinung: Was PU-Sprühschaum leistet, warum er hier selten ist, was er an einem 20-Fuß-Container kostet und welche Alternativen besser passen – mit Rechenbeispiel und Checkliste für das Angebot."
 lang: "de"
 category: "Technik"
 icon: "wohn"
-readingTime: 12
+readingTime: 15
 published: 2026-08-01
-updated: 2026-08-01
+updated: 2026-12-02
 lead: "Wer amerikanische Container-Umbauten sieht, kennt den aufgesprühten Dämmschaum. In Deutschland sucht man ihn im Wohnbau fast vergeblich – die Gründe sind aufschlussreich."
 order: 85
 draft: false
@@ -14,7 +14,7 @@ draft: false
 
 Es gibt kaum ein amerikanisches Container-Umbau-Video ohne diese Szene: Eine Person im weißen Schutzanzug mit Vollmaske zieht eine Sprühlanze durch den Container, und binnen Minuten verschwindet die gewellte Stahlwand unter einer beigen, schaumigen Schicht. Der Schaum quillt auf, härtet aus, wird bündig abgeschnitten – fertig ist die Dämmung. Das sieht schnell, sauber und überzeugend aus, und entsprechend oft taucht die Frage auf: Warum macht das hier eigentlich niemand?
 
-Die Antwort ist weder „weil es verboten ist" noch „weil die Amerikaner es besser wissen". Sie liegt in einer Mischung aus Bauordnungsrecht, Bauphysik-Tradition, Arbeitsschutz, Marktstruktur und einem zunehmend wichtigen Rückbau-Argument. Dieser Ratgeber ordnet das ein. Die Grundlagen zur Dämmung eines Containers insgesamt finden Sie unter [Container dämmen](/ratgeber/container-daemmen), den Kontext des kompletten Innenausbaus unter [Im Container wohnen](/ratgeber/wohncontainer-ausbauen).
+Die Antwort ist weder „weil es verboten ist" noch „weil die Amerikaner es besser wissen". Sie liegt in einer Mischung aus Bauordnungsrecht, Bauphysik-Tradition, Arbeitsschutz, Marktstruktur und einem zunehmend wichtigen Rückbau-Argument. Dieser Ratgeber ordnet das ein, rechnet an einem 20-Fuß-Container nach, wie viel Platz und Geld der Schaum tatsächlich spart, und endet mit einer Checkliste für das Gespräch mit einem Fachbetrieb. Die Grundlagen zur Dämmung eines Containers insgesamt finden Sie unter [Container dämmen](/ratgeber/container-daemmen), den Kontext des kompletten Innenausbaus unter [Im Container wohnen](/ratgeber/wohncontainer-ausbauen).
 
 ## Was Sprühschaum überhaupt ist
 
@@ -87,16 +87,45 @@ In diesen Feldern spielt der Schaum seine Stärken aus: große zusammenhängende
 
 ## Was kostet das?
 
-Alle folgenden Zahlen sind sehr grobe Orientierungswerte für den deutschen Markt, jeweils Material plus Einbau. Sie schwanken erheblich nach Region, Schichtdicke, Zugänglichkeit und Auftragsgröße. Verbindlich ist ausschließlich ein konkretes Angebot.
+Alle folgenden Zahlen sind sehr grobe Orientierungswerte für den deutschen Markt, jeweils Material plus Einbau **nur der Dämmlage** – ohne Unterkonstruktion, ohne raumseitige Verkleidung und ohne Anfahrt oder Mindestauftragswert. Sie schwanken erheblich nach Region, Schichtdicke, Zugänglichkeit und Auftragsgröße. Verbindlich ist ausschließlich ein konkretes Angebot.
 
 | Variante | Grobe Spanne pro m² | Anmerkung |
 | --- | --- | --- |
 | Sprühschaum geschlossenzellig, Fachbetrieb | ca. 40–90 € | stark abhängig von Schichtdicke |
 | Sprühschaum offenzellig, Fachbetrieb | ca. 25–50 € | für Container selten sinnvoll |
-| Mineralwolle im Ständerwerk | ca. 15–35 € | inkl. Dampfbremse |
+| Mineralwolle zwischen vorhandenem Ständerwerk | ca. 15–35 € | inkl. Dampfbremse, Ständerwerk nicht enthalten |
 | PU-/PIR-Platten, verklebt | ca. 25–50 € | inkl. Dampfbremse |
 
 Wichtig ist der Blick auf die Nebenkosten: Anfahrt, Mindestauftragswert und das Abkleben aller Flächen, die keinen Schaum abbekommen dürfen, schlagen zusätzlich zu Buche. Bei der kleinen Fläche eines 20-Fuß-Containers dominieren diese Fixkosten schnell den Quadratmeterpreis. Sprühschaum wird pro Quadratmeter umso teurer, je kleiner das Projekt ist – das ist der ökonomische Kern des Problems.
+
+Diese Werte sind nicht direkt mit Komplettpreisen vergleichbar, wie sie etwa in [Ausbaukosten nach Gewerken](/ratgeber/container-ausbaukosten-gewerke) stehen. Dort sind Unterkonstruktion, Dampfbremse und Anschlüsse eingerechnet. Wie sich das auf ein ganzes Projekt auswirkt, zeigt das folgende Rechenbeispiel.
+
+## Rechenbeispiel: 20-Fuß-Container, Wände und Decke
+
+Annahmen: Standard-Seecontainer mit ca. 5,90 × 2,35 m Innenfläche und **2,39 m Innenhöhe** (kein High Cube). Gedämmt werden Längswände, Stirnwände und Decke; zwei Fenster mit je ca. 1 m² und eine Tür mit ca. 2 m² werden abgezogen. Das ergibt – gleich gerechnet wie in [Ausbaukosten nach Gewerken](/ratgeber/container-ausbaukosten-gewerke) – ca. **49,3 m²** Bauteilfläche. Der Boden bleibt außen vor.
+
+### Wie viel Platz spart der Schaum?
+
+Ziel sei ein U-Wert der Dämmschicht von ca. 0,35 W/(m²·K). Die nötige Dicke ergibt sich vereinfacht aus Lambda geteilt durch U-Wert; Stahlrahmen, Befestigungen und Ständer, die den realen Wert verschlechtern, bleiben unberücksichtigt.
+
+| Dämmstoff | Lambda (Rechenwert) | nötige Dicke für U ≈ 0,35 | Innenbreite mit 15 mm Verkleidung je Seite | Bodenfläche (× 5,90 m) |
+| --- | --- | --- | --- | --- |
+| Mineralwolle | 0,035 | ca. 100 mm | ca. 2,12 m | ca. 12,5 m² |
+| PIR-Platten | 0,025 | ca. 71 mm | ca. 2,18 m | ca. 12,9 m² |
+| Sprühschaum geschlossenzellig | 0,024–0,028 | ca. 69–80 mm | ca. 2,16–2,18 m | ca. 12,7–12,9 m² |
+
+Die Dicken sind ab der Innenkante der Sicken gerechnet; in den Sicken selbst sitzt beim Schaum zusätzliches Material. Die Tabelle zeigt zweierlei: Gegenüber Mineralwolle gewinnt der Schaum je Seite rund 2–3 cm und damit insgesamt nur etwa 0,2–0,4 m² Bodenfläche. Gegenüber PIR-Platten mit vergleichbarem Lambda gewinnt er praktisch nichts. Der Platzvorteil, der in US-Videos so überzeugend wirkt, ist im Vergleich mit hierzulande üblichen Hartschaumplatten also gering. Der eigentliche Vorteil des Schaums ist der fugenlose, hohlraumfreie Anschluss an die Wellung – nicht die Dicke.
+
+### Was kostet das im Vergleich?
+
+| Posten | Mineralwolle-Aufbau | Sprühschaum-Aufbau |
+| --- | --- | --- |
+| Dämmung (49,3 m²) | ca. 3.000–5.400 € (60–110 €/m², inkl. Unterkonstruktion und Dampfbremse) | ca. 2.000–4.400 € (40–90 €/m², nur Dämmschicht) |
+| Gipskartonverkleidung (49,3 m², 35–60 €/m²) | ca. 1.700–3.000 € | ca. 1.700–3.000 € |
+| **Zwischensumme** | **ca. 4.700–8.400 €** | **ca. 3.700–7.400 €** |
+| Nicht enthalten | – | Lattung oder Unterkonstruktion für die Verkleidung, Anfahrt, Mindestauftragswert, Abkleben |
+
+Lesehilfe: Die Spannen überlappen fast vollständig. Rechnet man beim Schaum die Befestigungsebene für die Verkleidung und die Fixkosten eines Kleinauftrags hinzu, schrumpft der scheinbare Preisvorteil weiter oder kehrt sich um. Für einen einzelnen Container ist Sprühschaum daher in aller Regel keine Sparlösung. Sicher sagen lässt sich das aber nur mit zwei vergleichbaren Angeboten, die denselben Leistungsumfang beschreiben – also beide inklusive Unterkonstruktion, Verkleidung und Anschlüssen.
 
 ## Kann man das selbst machen?
 
@@ -121,11 +150,27 @@ Kurz: Wenn Sprühschaum, dann über einen erfahrenen Fachbetrieb – nicht in Ei
 | Vakuumisolationspaneele | sehr niedrig | minimaler Aufbau | teuer, kein Zuschnitt, druckempfindlich |
 | Holzfaser | ca. 0,038–0,045 | diffusionsoffene Bauweise, gutes Sommerverhalten | dicker Aufbau, höheres Gewicht |
 
-Für die meisten Container-Projekte in Deutschland ist die Außendämmung bauphysikalisch die sauberste Lösung, weil die Stahlhülle dann warm liegt und Kondensat am Stahl konstruktiv ausgeschlossen wird. Wo das nicht geht, ist ein sorgfältig ausgeführter Innenaufbau mit lückenlos verklebter Dampfbremse der Standardweg – siehe dazu [Tiny House aus Container](/ratgeber/tiny-house-aus-container).
+Für die meisten Container-Projekte in Deutschland ist die Außendämmung bauphysikalisch die sauberste Lösung, weil die Stahlhülle dann warm liegt und Kondensat am Stahl konstruktiv ausgeschlossen wird. Wo das nicht geht, ist ein sorgfältig ausgeführter Innenaufbau mit lückenlos verklebter Dampfbremse der Standardweg. Wo dabei die typischen Schwachstellen liegen – Eckpfosten, Dachrahmen, Bodenquerträger –, beschreibt [Wärmebrücken am Container](/ratgeber/waermebruecken-container); welche energierechtlichen Anforderungen bei Wohnnutzung gelten können, steht in [GEG und Container](/ratgeber/container-geg-energierecht).
 
 ## Wann Sprühschaum trotzdem sinnvoll sein kann
 
 Es gibt Fälle, in denen die Rechnung anders ausfällt: bei Lager- und Werkstattnutzung ohne Aufenthaltsraum-Anforderungen, bei mehreren Containern gleichzeitig (der Fixkostenanteil sinkt), bei stark verwinkelten Geometrien mit vielen Durchdringungen sowie bei Kühl- und Kältenutzung. Auch als reine Kondensatbremse an der Unterseite eines Containerdachs wird die Technik im gewerblichen Bereich eingesetzt.
+
+Zwei Punkte sollten Sie dabei immer mitdenken. Erstens verdeckt der Schaum die Stahlwand dauerhaft: Rost, der darunter weiterarbeitet, sieht man erst, wenn er durchbricht. Vorhandene Korrosionsstellen müssen deshalb vorher fachgerecht behandelt werden – siehe [Container pflegen und vor Rost schützen](/ratgeber/container-pflege-und-rostschutz). Zweitens schränkt ein ausgeschäumter Container die spätere Verwertung ein, etwa beim [Weiterverkauf](/ratgeber/container-gebraucht-verkaufen) oder beim [Rückbau am Lebensende](/ratgeber/container-rueckbau-verwertung-entsorgung).
+
+## Checkliste: Fragen an den Fachbetrieb
+
+Wenn Sie ein Angebot für Ortschaum einholen, sollten diese Punkte schriftlich beantwortet sein:
+
+- [ ] Welches Produkt wird verwendet, und welcher Verwendbarkeitsnachweis bzw. welche Leistungserklärung liegt für die geplante Nutzung vor (Lager, Werkstatt oder Aufenthaltsraum)?
+- [ ] Welches Brandverhalten hat der Schaum, und welche raumseitige Bekleidung ist für Ihre Nutzung vorgesehen? Hintergründe dazu in [Brandschutz am Container](/ratgeber/container-brandschutz-vorschriften).
+- [ ] Welche Schichtdicke wird zugesagt – gemessen ab Sickenkante oder als Mittelwert –, und wie wird sie nach dem Auftrag kontrolliert?
+- [ ] Wie wird der Untergrund vorbereitet (Rostbehandlung, Entfettung, Trocknung), und wer ist dafür zuständig?
+- [ ] Welche Verarbeitungstemperaturen sind nötig, und was geschieht bei Kälte – wird der Container beheizt?
+- [ ] Wie lange ist der Container nach dem Auftrag gesperrt, und wann darf er wieder betreten werden?
+- [ ] Sind Anfahrt, Abkleben, Mindestauftragswert und die Entsorgung von Verschnitt im Preis enthalten?
+- [ ] Wie werden Leitungen, Steckdosen und Durchdringungen vorbereitet? Die Elektroplanung muss vor dem Schäumen stehen ([Elektroplanung im Container](/ratgeber/container-elektroplanung-innenausbau)).
+- [ ] Wie wird die Befestigung der späteren Verkleidung gelöst, und ist sie im Angebot enthalten?
 
 ## Wichtiger Hinweis
 
@@ -133,6 +178,6 @@ Dieser Beitrag ist eine allgemeine Information und ersetzt weder eine Bau- noch 
 
 ## Fazit
 
-Sprühschaum ist technisch kein schlechter Dämmstoff – im Gegenteil, geschlossenzelliger PU-Ortschaum löst mehrere Container-typische Probleme in einem Arbeitsgang und ist pro Zentimeter kaum zu schlagen. Dass er in Deutschland im Wohnbau trotzdem kaum vorkommt, liegt nicht an der Dämmleistung, sondern am Drumherum: an der schwierigeren Nachweisführung für vor Ort geschäumte Aufbauten, an der hiesigen Planungspraxis mit rechnerischem Feuchteschutz, am Brandschutz, an den Anforderungen des Arbeitsschutzes bei Diisocyanaten und an der praktisch nicht möglichen sortenreinen Trennung beim Rückbau. Dazu kommt ein kleiner Markt, der einzelne Container zu teuren Aufträgen macht.
+Sprühschaum ist technisch kein schlechter Dämmstoff – im Gegenteil, geschlossenzelliger PU-Ortschaum löst mehrere Container-typische Probleme in einem Arbeitsgang und ist pro Zentimeter kaum zu schlagen. Dass er in Deutschland im Wohnbau trotzdem kaum vorkommt, liegt nicht an der Dämmleistung, sondern am Drumherum: an der schwierigeren Nachweisführung für vor Ort geschäumte Aufbauten, an der hiesigen Planungspraxis mit rechnerischem Feuchteschutz, am Brandschutz, an den Anforderungen des Arbeitsschutzes bei Diisocyanaten und an der praktisch nicht möglichen sortenreinen Trennung beim Rückbau. Dazu kommt ein kleiner Markt, der einzelne Container zu teuren Aufträgen macht. Das Rechenbeispiel zeigt außerdem: Gegenüber PIR-Platten spart der Schaum am 20-Fuß-Container kaum Platz, und beim Preis überlappen die Spannen so stark, dass sich ein Vorteil erst im konkreten Angebotsvergleich zeigen kann.
 
 Für ein Wohnprojekt in Deutschland ist ein sauber geplanter Schichtaufbau – am besten von außen – in aller Regel der bessere Weg: nachweisbar, rückbaubar, kalkulierbar. Wer trotzdem mit Ortschaum liebäugelt, sollte früh mit einem spezialisierten Fachbetrieb sprechen und die Frage nach dem Verwendbarkeitsnachweis für die geplante Nutzung als Erstes stellen.

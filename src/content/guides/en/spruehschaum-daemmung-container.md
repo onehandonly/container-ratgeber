@@ -1,12 +1,12 @@
 ---
 title: "Spray foam insulation for containers: why it is rare in Germany"
-description: "Standard practice for container conversions in the USA, a niche product in Germany: what PU spray foam achieves, why it is rarely used here, what it costs and which alternatives fit better."
+description: "Standard practice for container conversions in the USA, a niche product in Germany: what PU spray foam achieves, why it is rarely used here, what it costs on a 20-foot container and which alternatives fit better – with a worked example and a checklist for the quotation."
 lang: "en"
 category: "Technical"
 icon: "wohn"
-readingTime: 12
+readingTime: 15
 published: 2026-08-01
-updated: 2026-08-01
+updated: 2026-12-02
 lead: "Anyone who watches American container conversions knows the sprayed-on insulating foam. In German residential construction you will hardly ever find it – and the reasons are revealing."
 order: 85
 draft: false
@@ -14,7 +14,7 @@ draft: false
 
 There is barely an American container conversion video without this scene: a person in a protective suit and full-face mask walks a spray lance through the container, and within minutes the corrugated steel wall disappears under a beige, foamy layer. The foam expands, cures, is trimmed flush – insulation done. It looks convincing, which is why the question keeps coming up: why does nobody do this here?
 
-The answer is neither "because it is banned" nor "because the Americans know better". It lies in a mixture of building regulations, a different building-physics tradition, occupational safety, market structure and an increasingly important end-of-life argument. All legal and regulatory statements below refer specifically to **Germany**; rules elsewhere differ. The basics are covered under [Insulating a container](/en/ratgeber/container-daemmen), the wider fit-out context under [Living in a container](/en/ratgeber/wohncontainer-ausbauen).
+The answer is neither "because it is banned" nor "because the Americans know better". It lies in a mixture of building regulations, a different building-physics tradition, occupational safety, market structure and an increasingly important end-of-life argument. All legal and regulatory statements below refer specifically to **Germany**; rules elsewhere differ. The article also works through a 20-foot example to show how much space and money the foam really saves, and ends with a checklist for talking to a contractor. The basics are covered under [Insulating a container](/en/ratgeber/container-daemmen), the wider fit-out context under [Living in a container](/en/ratgeber/wohncontainer-ausbauen).
 
 ## What spray foam actually is
 
@@ -87,16 +87,45 @@ Here the foam plays to its strengths: large continuous surfaces, complex geometr
 
 ## What does it cost?
 
-All figures below are very rough orientation values for the German market, including material and installation. They vary considerably by region, thickness, accessibility and job size. Only a written quotation is binding.
+All figures below are very rough orientation values for the German market, including material and installation **of the insulation layer only** – without substructure, interior lining, travel or minimum order value. They vary considerably by region, thickness, accessibility and job size. Only a written quotation is binding.
 
 | Option | Rough range per m² | Note |
 | --- | --- | --- |
 | Closed-cell spray foam, contractor | approx. €40–90 | depends strongly on thickness |
 | Open-cell spray foam, contractor | approx. €25–50 | rarely sensible for containers |
-| Mineral wool in a stud frame | approx. €15–35 | incl. vapour control layer |
+| Mineral wool between an existing stud frame | approx. €15–35 | incl. vapour control layer, stud frame not included |
 | PU/PIR boards, bonded | approx. €25–50 | incl. vapour control layer |
 
 Ancillary costs matter: travel, a minimum order value and masking off every surface that must stay foam-free. Given the small area of a 20-foot container, these fixed costs quickly dominate the price per square metre – spray foam gets more expensive per square metre the smaller the project. That is the economic core of the problem.
+
+These figures cannot be compared directly with all-in prices such as those in [Fit-out costs by trade](/en/ratgeber/container-ausbaukosten-gewerke), which include substructure, vapour control layer and junctions. The following worked example shows what that means for a whole project.
+
+## Worked example: 20-foot container, walls and ceiling
+
+Assumptions: a standard shipping container with approx. 5.90 × 2.35 m internal floor area and **2.39 m internal height** (not a high cube). The long walls, end walls and ceiling are insulated; two windows of approx. 1 m² each and a door of approx. 2 m² are deducted. Calculated the same way as in [Fit-out costs by trade](/en/ratgeber/container-ausbaukosten-gewerke), this gives approx. **49.3 m²** of component area. The floor is left out.
+
+### How much space does the foam save?
+
+Assume a target U-value for the insulation layer of approx. 0.35 W/(m²·K). Simplified, the required thickness is lambda divided by the U-value; the steel frame, fixings and studs, which make the real value worse, are ignored.
+
+| Insulant | Lambda (design value) | Thickness for U ≈ 0.35 | Internal width with 15 mm lining per side | Floor area (× 5.90 m) |
+| --- | --- | --- | --- | --- |
+| Mineral wool | 0.035 | approx. 100 mm | approx. 2.12 m | approx. 12.5 m² |
+| PIR boards | 0.025 | approx. 71 mm | approx. 2.18 m | approx. 12.9 m² |
+| Closed-cell spray foam | 0.024–0.028 | approx. 69–80 mm | approx. 2.16–2.18 m | approx. 12.7–12.9 m² |
+
+Thicknesses are measured from the inner edge of the corrugations; with foam, additional material sits inside the corrugations themselves. The table shows two things. Compared with mineral wool, the foam gains around 2–3 cm per side and therefore only about 0.2–0.4 m² of floor area in total. Compared with PIR boards of similar lambda, it gains practically nothing. The space advantage that looks so convincing in American videos is small when set against the rigid boards commonly used in Germany. The real advantage of foam is the seamless, void-free connection to the corrugated wall – not the thickness.
+
+### How do the costs compare?
+
+| Item | Mineral wool build-up | Spray foam build-up |
+| --- | --- | --- |
+| Insulation (49.3 m²) | approx. €3,000–5,400 (€60–110/m², incl. substructure and vapour control layer) | approx. €2,000–4,400 (€40–90/m², insulation layer only) |
+| Plasterboard lining (49.3 m², €35–60/m²) | approx. €1,700–3,000 | approx. €1,700–3,000 |
+| **Subtotal** | **approx. €4,700–8,400** | **approx. €3,700–7,400** |
+| Not included | – | battens or substructure for the lining, travel, minimum order value, masking |
+
+How to read this: the ranges overlap almost completely. Add the fixing layer for the lining and the fixed costs of a small job to the foam option, and the apparent price advantage shrinks further or reverses. For a single container, spray foam is therefore generally not a way to save money. You can only be sure, however, with two comparable quotations describing the same scope – both including substructure, lining and junctions.
 
 ## Can you do it yourself?
 
@@ -119,11 +148,27 @@ In short: if spray foam, then through an experienced specialist contractor – n
 | Vacuum insulation panels | very low | minimal build-up | costly, cannot be cut, pressure-sensitive |
 | Wood fibre | approx. 0.038–0.045 | vapour-open, good summer performance | thick, heavier |
 
-For most container projects in Germany, external insulation is the cleanest solution: the steel shell then sits on the warm side and condensation on the steel is ruled out by design. Where that is not possible, a careful internal build-up with a fully sealed vapour control layer is the standard route – see also [Tiny house from a container](/en/ratgeber/tiny-house-aus-container).
+For most container projects in Germany, external insulation is the cleanest solution: the steel shell then sits on the warm side and condensation on the steel is ruled out by design. Where that is not possible, a careful internal build-up with a fully sealed vapour control layer is the standard route. Where the typical weak points lie – corner posts, roof frame, floor cross members – is explained in [Thermal bridges in shipping containers](/en/ratgeber/waermebruecken-container); which energy requirements may apply to residential use is covered in [The GEG and containers](/en/ratgeber/container-geg-energierecht).
 
 ## When spray foam can still make sense
 
 There are cases where the calculation comes out differently: storage and workshop use without habitable-room requirements, several containers at once (the fixed-cost share drops), convoluted geometries with many penetrations, and refrigeration. The technique is also used commercially purely as a condensation barrier under a container roof.
+
+Two points should always be considered. First, the foam permanently hides the steel wall: rust that keeps working underneath only becomes visible once it breaks through. Existing corrosion must therefore be treated properly beforehand – see [Maintaining a container & protecting it from rust](/en/ratgeber/container-pflege-und-rostschutz). Second, a foamed container limits later options, for example when [selling it on](/en/ratgeber/container-gebraucht-verkaufen) or [at the end of its life](/en/ratgeber/container-rueckbau-verwertung-entsorgung).
+
+## Checklist: questions for the contractor
+
+If you ask for a quotation for sprayed foam, these points should be answered in writing:
+
+- [ ] Which product will be used, and which proof of usability or declaration of performance covers the intended use (storage, workshop or habitable room)?
+- [ ] What is the foam's reaction to fire, and which interior lining is planned for your use? Background in [Fire safety for containers](/en/ratgeber/container-brandschutz-vorschriften).
+- [ ] Which thickness is promised – measured from the corrugation edge or as an average – and how is it checked after application?
+- [ ] How is the substrate prepared (rust treatment, degreasing, drying), and who is responsible for it?
+- [ ] Which application temperatures are required, and what happens in cold weather – will the container be heated?
+- [ ] How long must the container stay closed after application, and when may it be entered again?
+- [ ] Are travel, masking, minimum order value and disposal of offcuts included in the price?
+- [ ] How are cables, sockets and penetrations prepared? The electrical plan must be fixed before foaming ([Electrical planning for a container fit-out](/en/ratgeber/container-elektroplanung-innenausbau)).
+- [ ] How will the later lining be fixed, and is that included in the quotation?
 
 ## Important note
 
@@ -131,6 +176,6 @@ This article is general information and replaces neither construction nor legal 
 
 ## Conclusion
 
-Spray foam is not a bad insulant – closed-cell sprayed polyurethane solves several container-typical problems in one pass and is hard to beat per centimetre. That it barely appears in German housing has nothing to do with thermal performance and everything to do with the surrounding conditions: the harder evidence situation for site-made build-ups, the design practice of calculated moisture protection, fire safety, occupational safety rules for diisocyanates, and the impossibility of clean material separation at end of life – plus a small market that makes single containers expensive jobs.
+Spray foam is not a bad insulant – closed-cell sprayed polyurethane solves several container-typical problems in one pass and is hard to beat per centimetre. That it barely appears in German housing has nothing to do with thermal performance and everything to do with the surrounding conditions: the harder evidence situation for site-made build-ups, the design practice of calculated moisture protection, fire safety, occupational safety rules for diisocyanates, and the impossibility of clean material separation at end of life – plus a small market that makes single containers expensive jobs. The worked example also shows that, on a 20-foot container, foam saves hardly any space compared with PIR boards, and the price ranges overlap so much that any advantage can only emerge from comparing concrete quotations.
 
 For a residential project in Germany, a properly planned layered build-up – ideally from the outside – is usually the better route: verifiable, reversible, predictable. Anyone still drawn to sprayed foam should talk to a specialist contractor early and make proof of usability the very first question they ask.
