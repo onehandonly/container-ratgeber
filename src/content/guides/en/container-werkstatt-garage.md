@@ -6,7 +6,7 @@ category: "Practice"
 icon: "bau"
 readingTime: 10
 published: 2026-09-27
-updated: 2026-09-27
+updated: 2026-12-06
 lead: "A container works as a workshop or garage in principle from day one – but only becomes genuinely usable with the right technical setup. What matters for power, ventilation, flooring and security."
 order: 111
 draft: false
@@ -35,6 +35,22 @@ A circular saw or cordless drill runs from any ordinary socket. Once a compresso
 - **Sockets at working height** on the bench, not only at floor level.
 - **A 30 mA RCD**, especially important given moisture from coolants or an open door.
 - **A master switch at the entrance** to isolate the whole installation when leaving.
+
+Installation is a job for a qualified electrician; circuit and socket planning inside a container is covered in [Electrical planning for container fit-outs](/en/ratgeber/container-elektroplanung-innenausbau).
+
+### Worked example: is an ordinary socket enough?
+
+The figures are **example power ratings**; the machine's rating plate is always what counts.
+
+| Device | Rated power (example) |
+| --- | --- |
+| Table saw | 2.2 kW |
+| Dust extraction | 1.1 kW |
+| Compressor | 2.2 kW |
+| LED lighting | 0.2 kW |
+| **Total if all run at once** | **5.7 kW** |
+
+An ordinary 16 A socket circuit delivers about 3.7 kW at 230 V (230 V × 16 A = 3,680 W). Saw, extraction and lighting alone (3.5 kW) would sit just below that; adding the compressor overloads the circuit. A three-phase 16 A supply (400 V) can in theory provide roughly 11 kW (√3 × 400 V × 16 A ≈ 11,085 W), spread across three phases and several circuits. Machines rarely all run at full load together; the protection actually required is set by a qualified electrician together with the grid operator.
 
 ## Lighting
 
@@ -66,12 +82,17 @@ Workshops bring typical ignition sources that pure storage or office use does no
 - Store solvents, paint, and fuel in approved, labelled containers – ideally not in the same space as the ignition source.
 - Keep a suitable fire extinguisher (powder or foam, depending on fire class) ready at the exit.
 - A smoke alarm is worthwhile in a workshop too, but does not replace the measures above.
+- Keep batteries (chargers, e-bike packs) and hazardous substances tidy and away from the bench; basics in [Storing batteries, hazardous substances and flammables in a container](/en/ratgeber/container-akkus-gefahrstoffe-lagern).
 
 If the workshop is also used as an occupied space, further requirements on escape routes and separation distances apply, as described in [Container fire safety](/en/ratgeber/container-brandschutz-vorschriften).
 
 ## Theft protection for tools and machinery
 
 Tools and machinery are an attractive target for theft, often more so than the container shell itself. The standard measures – security locks, bolt bars, alarm systems, an inconspicuous location – are covered in detail in [Securing a container](/en/ratgeber/container-sichern-diebstahlschutz). Additionally worthwhile for workshops: secure high-value machines individually with a chain lock to a fixed anchor point, so that a break-in cannot result in everything being taken at once.
+
+## Noise and neighbours
+
+A steel container acts as a resonance box: grinding, hammering and compressors are clearly audible outside unless sound insulation is fitted. Measures and basics are covered in [Noise control and acoustics in containers](/en/ratgeber/container-laermschutz-akustik). Whether and to what extent workshop use is permitted at a given site depends on the zoning of the area, the use and the neighbourhood (German law); on distances see [Neighbour law and boundary distances](/en/ratgeber/container-nachbarrecht-grenzabstand) and [Container planning permission](/en/ratgeber/container-baugenehmigung).
 
 ## Insulation: often optional for a workshop
 
@@ -81,7 +102,15 @@ Unlike residential or office containers, full insulation is not essential for ma
 
 A common misconception: it is not the interior dimension but the **door opening** that decides whether a vehicle fits. On standard and high-cube containers, the door opening is roughly 2.34 m wide; the height is roughly 2.28 m (standard) or 2.58 m (high cube) – exact figures vary by manufacturer, see [Container sizes and dimensions](/en/ratgeber/container-groessen-und-masse).
 
-In practice, this means most cars with folded-in wing mirrors pass through the width. Getting out is the tight part: with about 2.35 m of internal width and a car just over 1.8 m wide, there is barely a hand's width to 30 cm on each side – the driver's door will hardly open. As an everyday garage, a container therefore suits narrow small cars, motorcycles, classic cars in winter storage or trailers better. It becomes tighter with high-roof vans, vehicles with roof boxes or roof racks, and tow bars that reduce the usable length. A trial run into the empty container before final fit-out avoids surprises. Anyone who regularly needs to bring in very wide or bulky vehicles and machinery is better served by an [open-side container](/en/container/open-side-container) with full side access than by the end door alone.
+In practice, this means most cars with folded-in wing mirrors pass through the width. Getting out is the tight part. With the car parked centrally in about 2.35 m of internal width (20 ft), the space left on each side is:
+
+| Vehicle width (without mirrors, example) | Space per side |
+| --- | --- |
+| 1.70 m | approx. 32.5 cm |
+| 1.80 m | approx. 27.5 cm |
+| 1.90 m | approx. 22.5 cm |
+
+The driver's door will hardly open. Length is also a limit: with 5.90 m of internal length, a 4.30 m compact car leaves only about 1.60 m for shelving or a bench at the end wall. As an everyday garage, a container therefore suits narrow small cars, motorcycles, classic cars in winter storage or trailers better. It becomes tighter with high-roof vans, vehicles with roof boxes or roof racks, and tow bars that reduce the usable length. A trial run into the empty container before final fit-out avoids surprises. Anyone who regularly needs to bring in very wide or bulky vehicles and machinery is better served by an [open-side container](/en/container/open-side-container) with full side access than by the end door alone.
 
 ## Buy or rent?
 
@@ -99,7 +128,9 @@ The following figures are **rough indicative ranges without guarantee** for fitt
 | Extraction system (stationary, basic) | €300–1,500 |
 | Additional security lock and bolt bars | €150–500 |
 | Simple roof/wall insulation | €800–2,500 |
+| **Total (all items)** | **approx. €2,300–8,200** |
 
+The total applies only if every item is needed; a hobby workshop without extraction and insulation comes in well below it. If the floor is damaged before fit-out, further costs arise – see [Inspecting, repairing or replacing the container floor](/en/ratgeber/container-boden-sanieren-austauschen).
 ## Checklist before converting
 
 - Which machines will be used – is 230 V enough, or is a three-phase supply needed?
@@ -109,7 +140,8 @@ The following figures are **rough indicative ranges without guarantee** for fitt
 - Is a fire extinguisher provided, and are flammable materials stored away from ignition sources?
 - Is the standard lock sufficient, or are the tools and machinery valuable enough to warrant extra theft protection?
 - Is the workshop used year-round – would at least simple insulation pay off?
+- Is noise an issue for neighbours, and is the use permitted at the site?
 
 ## Conclusion
 
-A container does not automatically become a functioning workshop or garage just because it is robust and quick to set up. What matters is a power connection matched to the use, ventilation or extraction suited to the specific activity, a floor capable of the machine loads involved, and a fire safety approach that accounts for the ignition sources typical of a workshop. Sorting these points out before the conversion, rather than after, saves expensive retrofitting and avoids avoidable risks.
+A container does not automatically become a functioning workshop or garage just because it is robust and quick to set up. What matters is a power connection matched to the use, ventilation or extraction suited to the specific activity, a floor capable of the machine loads involved, and a fire safety approach that accounts for the ignition sources typical of a workshop. Noise and neighbours matter too. Sorting these points out before the conversion, rather than after, saves expensive retrofitting and avoids avoidable risks.
