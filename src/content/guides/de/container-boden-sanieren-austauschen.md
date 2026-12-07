@@ -6,7 +6,7 @@ category: "Technik"
 icon: "bau"
 readingTime: 9
 published: 2026-10-02
-updated: 2026-10-02
+updated: 2026-12-07
 lead: "Der Boden ist die Stelle, an der gebrauchte Container am häufigsten Probleme machen. Wie Sie Schäden erkennen und entscheiden, ob Ausbessern, Abdichten oder Austausch sinnvoll ist."
 order: 95
 draft: false
@@ -92,6 +92,30 @@ Die folgenden Werte sind **ca.-Orientierungswerte ohne Gewähr**; Preise schwank
 | Fachbetrieb komplett (Material und Arbeit) | je nach Aufwand | ca. 1.000–2.800 € |
 
 Das Beispiel zeigt: Für einen Gebrauchtcontainer, dessen Boden Schäden aufweist, sind es schnell mehrere Hundert bis über tausend Euro zusätzlich. Ziehen Sie das beim Vergleich mit einem neuwertigen Container ein – ein Container mit saniertem oder neuem Boden kann sich beim Gesamtpreis lohnen, ein Schnäppchen mit morschem Boden dagegen teuer werden. Weitere Preisanhaltspunkte finden Sie unter [Was kostet ein Container?](/ratgeber/was-kostet-ein-container) und [Ausbaukosten nach Gewerken](/ratgeber/container-ausbaukosten-gewerke).
+
+## Bodenaufbau und Innenhöhe: ein Rechenbeispiel
+
+Ein neuer Aufbau über dem Plattenboden (Dämmung, Dampfsperre, Estrichplatte, Belag) summiert sich schnell auf etwa 60–100 mm. Das Beispiel rechnet mit dem Standardcontainer (innen ca. 2,39 m) und dem High Cube (innen ca. 2,70 m); die Türöffnung misst vom Boden aus ca. 2,28 m (Standard) bzw. 2,58 m (High Cube).
+
+| Größe | Standard | High Cube |
+| --- | --- | --- |
+| Innenhöhe ohne Aufbau | ca. 2,39 m | ca. 2,70 m |
+| Innenhöhe mit 60–100 mm Aufbau | ca. 2,29–2,33 m | ca. 2,60–2,64 m |
+| Türhöhe ohne Aufbau | ca. 2,28 m | ca. 2,58 m |
+| Türhöhe mit 60–100 mm Aufbau | ca. 2,18–2,22 m | ca. 2,48–2,52 m |
+
+Die Raumhöhe bleibt damit in beiden Fällen nutzbar; spürbar wird der Aufbau vor allem an der Tür, weil die Schwelle nach oben rückt. Kommt noch eine Deckendämmung hinzu, schrumpft die Höhe weiter – rechnen Sie den Gesamtaufbau vorab durch ([Container dämmen](/ratgeber/container-daemmen)).
+
+## Entscheidungshilfe: Sanieren oder anderen Container nehmen?
+
+Bei einem Gebrauchtcontainer mit schlechtem Boden hilft eine einfache Gegenrechnung. Angenommen, der Container kostet 2.400 € (Referenzwert eines gebrauchten 20-Fuß-Lagercontainers); die Bodenkosten aus dem Rechenbeispiel oben kommen hinzu:
+
+| Variante | Rechnung | ca. Gesamtkosten |
+| --- | --- | --- |
+| Eigenleistung (Material) | 2.400 € + 630–1.700 € | 3.030–4.100 € |
+| Fachbetrieb | 2.400 € + 1.000–2.800 € | 3.400–5.200 € |
+
+Lohnt sich das? Nur, wenn ein Vergleichscontainer mit gutem Boden mehr kostet als diese Summe. Bieten Händler einen intakten Container zu einem Preis unter Ihrer Gesamtsumme an, ist der Austausch kein Gewinn. Rechnen Sie außerdem Ihre Zeit und die Entsorgung des Altbodens ein ([Rückbau, Verwertung und Entsorgung](/ratgeber/container-rueckbau-verwertung-entsorgung)). Ob Mängel beim Kauf geltend gemacht werden können, hängt davon ab, wer verkauft; Mängel sollten Sie deshalb schon bei der Besichtigung dokumentieren ([Besichtigung und Prüfprotokoll](/ratgeber/container-besichtigung-pruefprotokoll)).
 
 ## Welcher Boden für welche Nutzung?
 

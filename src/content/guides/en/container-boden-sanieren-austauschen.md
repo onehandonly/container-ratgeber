@@ -6,7 +6,7 @@ category: "Technical"
 icon: "bau"
 readingTime: 9
 published: 2026-10-02
-updated: 2026-10-02
+updated: 2026-12-07
 lead: "The floor is where used containers most often cause trouble. How to spot damage and decide between patching, sealing and replacing it."
 order: 95
 draft: false
@@ -92,6 +92,30 @@ The following values are **approximate guide figures without guarantee**; prices
 | Specialist firm, complete (materials and labour) | depending on effort | approx. €1,000–2,800 |
 
 The example shows that a used container with a damaged floor quickly costs several hundred to over a thousand euros extra. Factor this in when comparing with a near-new container – a container with a repaired or new floor can win on total price, whereas a bargain with a rotten floor can become expensive. For further price references see [what a container costs](/en/ratgeber/was-kostet-ein-container) and [fit-out costs by trade](/en/ratgeber/container-ausbaukosten-gewerke).
+
+## Floor build-up and interior height: a worked example
+
+A new build-up above the board floor (insulation, vapour barrier, screed board, covering) easily adds up to roughly 60–100 mm. The example uses a standard container (interior about 2.39 m) and a high cube (interior about 2.70 m); the door opening measures about 2.28 m (standard) or 2.58 m (high cube) from the floor.
+
+| Size | Standard | High cube |
+| --- | --- | --- |
+| Interior height without build-up | approx. 2.39 m | approx. 2.70 m |
+| Interior height with 60–100 mm build-up | approx. 2.29–2.33 m | approx. 2.60–2.64 m |
+| Door height without build-up | approx. 2.28 m | approx. 2.58 m |
+| Door height with 60–100 mm build-up | approx. 2.18–2.22 m | approx. 2.48–2.52 m |
+
+Room height therefore stays usable in both cases; the build-up is most noticeable at the door, because the threshold rises. Ceiling insulation reduces the height further, so calculate the total build-up in advance ([insulating a container](/en/ratgeber/container-daemmen)).
+
+## Decision aid: repair, or choose a different container?
+
+For a used container with a poor floor, a simple counter-calculation helps. Assume the container costs €2,400 (reference value of a used 20-foot storage container) and add the floor costs from the worked example above:
+
+| Option | Calculation | Approx. total cost |
+| --- | --- | --- |
+| DIY (materials) | €2,400 + €630–1,700 | €3,030–4,100 |
+| Specialist firm | €2,400 + €1,000–2,800 | €3,400–5,200 |
+
+Is it worth it? Only if a comparable container with a sound floor costs more than this total. If dealers offer an intact container for less than your total, replacing the floor is no gain. Also factor in your own time and disposal of the old floor ([dismantling, recycling and disposal](/en/ratgeber/container-rueckbau-verwertung-entsorgung)). Whether defects can be claimed after purchase depends on who sells (German law); document defects at the viewing ([viewing and inspection report](/en/ratgeber/container-besichtigung-pruefprotokoll)).
 
 ## Which floor for which use?
 
