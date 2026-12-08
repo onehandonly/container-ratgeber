@@ -6,7 +6,7 @@ category: "Grundlagen"
 icon: "ruler"
 readingTime: 13
 published: 2026-08-01
-updated: 2026-08-01
+updated: 2026-12-08
 lead: "Von 20 Fuß bis High Cube: Hier finden Sie die genauen Außen- und Innenmaße, Gewichte und Rauminhalte der gängigen Container – übersichtlich in Tabellen."
 order: 20
 draft: false
@@ -50,7 +50,7 @@ Der 20-Fuß-Container ist das **weltweite Referenzmaß** (ein TEU) und der beste
 
 Der 20-Fuß-High-Cube ist außen 2,896 m statt 2,591 m hoch und bietet innen **rund 2,70 m statt 2,39 m**. Er ist die erste Wahl, wenn auf kleiner Grundfläche **Stehhöhe für den Ausbau** gebraucht wird – etwa für Hobbyraum, Werkstatt, Sauna, Tiny-Office oder Serverraum.
 
-**Vorteile:** rund 4 m³ mehr Volumen bei identischer Stellfläche, nach Dämmung von Boden und Decke bleiben noch ca. 2,40 m Raumhöhe. **Nachteile:** etwas schlechter verfügbar als der Standard, minimal teurer, höherer Schwerpunkt beim Transport. **Worauf achten:** Die Gesamthöhe auf dem Fahrzeug – Tordurchfahrten, Brücken und Bäume auf dem Grundstück vorher prüfen.
+**Vorteile:** rund 4 m³ mehr Volumen bei identischer Stellfläche, nach Dämmung von Boden und Decke bleiben noch ca. 2,40–2,50 m lichte Höhe (Rechnung unten). **Nachteile:** etwas schlechter verfügbar als der Standard, minimal teurer, höherer Schwerpunkt beim Transport. **Worauf achten:** Die Gesamthöhe auf dem Fahrzeug – Tordurchfahrten, Brücken und Bäume auf dem Grundstück vorher prüfen.
 
 ### 30 Fuß: die Sondergröße
 
@@ -66,9 +66,9 @@ Mit gut 12 m Länge und rund 67 m³ bietet der 40-Fuß-Container das doppelte Vo
 
 ### 40 Fuß High Cube: Standard im Ausbau und Wohnbereich
 
-Der 40-Fuß-High-Cube ist der **De-facto-Standard für Container-Ausbau und Wohnnutzung**. Die Innenhöhe von ca. 2,70 m lässt nach dem Einbau von Boden-, Wand- und Deckendämmung noch eine wohnraumtaugliche Höhe von rund 2,35–2,45 m übrig.
+Der 40-Fuß-High-Cube ist der **De-facto-Standard für Container-Ausbau und Wohnnutzung**. Die Innenhöhe von ca. 2,70 m lässt nach dem Einbau von Boden-, Wand- und Deckendämmung noch eine lichte Höhe von rund 2,40–2,50 m übrig (Rechnung unten).
 
-**Vorteile:** rund 76 m³ Volumen, ideale Proportionen für Wohn-, Büro- und Studioumbauten, sehr gute Verfügbarkeit, viele passende Fertiglösungen (Fenster, Türen, Dämmsysteme). **Nachteile:** wie beim 40-Fuß-Standard begrenzte Zuladung, große Stellfläche, Transporthöhe beachten. **Worauf achten:** Für Wohnnutzung möglichst einen Container mit unbehandeltem oder geprüftem Holzboden wählen bzw. den Boden ersetzen.
+**Vorteile:** rund 76 m³ Volumen, ideale Proportionen für Wohn-, Büro- und Studioumbauten, sehr gute Verfügbarkeit, viele passende Fertiglösungen (Fenster, Türen, Dämmsysteme). **Nachteile:** wie beim 40-Fuß-Standard begrenzte Zuladung, große Stellfläche, Transporthöhe beachten. **Worauf achten:** Für Wohnnutzung den Holzboden prüfen lassen (Behandlung, Zustand) oder ersetzen – siehe [Boden sanieren oder austauschen](/ratgeber/container-boden-sanieren-austauschen).
 
 ### 45 Fuß High Cube: maximale Länge
 
@@ -120,11 +120,36 @@ Beim Transport sind drei Gewichtsangaben entscheidend:
 | 10 Fuß | 1.300 kg | 8.000 kg | 9.300 kg |
 | 20 Fuß Standard | 2.200–2.300 kg | 28.000 kg | 30.480 kg |
 | 40 Fuß Standard | 3.700–3.800 kg | 26.500 kg | 30.480 kg |
-| 40 Fuß High Cube | 3.900–4.000 kg | 26.500 kg | 32.500 kg |
+| 40 Fuß High Cube | 3.900–4.000 kg | 26.500 kg | 30.480 kg |
 
 Auffällig: Ein 40-Fuß-Container kann trotz doppelter Länge kaum mehr Gewicht zuladen als ein 20-Fuß-Container. Der Grund ist das genormte maximale Bruttogewicht von rund 30.480 kg. Das 40-Fuß-Format lohnt sich deshalb vor allem für **voluminöse, aber leichte Güter**, das 20-Fuß-Format für **schwere, kompakte Ladung**.
 
 Beachten Sie außerdem, dass die im Straßenverkehr zulässigen Gesamtgewichte des Transportfahrzeugs die theoretische Zuladung in der Praxis oft weiter begrenzen.
+
+## Rechenbeispiele: Passt das – und was bleibt übrig?
+
+Die Tabellen oben liefern Rohwerte. Für die Planung zählen drei einfache Rechnungen. Alle Beispiele nutzen die Innenmaße aus der ersten Tabelle; sie sind Orientierungswerte, keine Herstellerangaben.
+
+**1. Innenfläche der Seecontainer (Länge × Breite):**
+
+| Typ | Innenfläche roh ca. | Zum Vergleich |
+|---|---|---|
+| 10 Fuß | 2,83 × 2,35 ≈ 6,7 m² | Allround 10 Fuß: ca. 6,2 m² |
+| 20 Fuß | 5,90 × 2,35 ≈ 13,9 m² | Allround 20 Fuß: ca. 13,0 m² |
+| 40 Fuß | 12,03 × 2,35 ≈ 28,3 m² | gekoppelt 2 × Allround 20 Fuß: ca. 26–27 m² |
+
+Die Rohfläche des Seecontainers geht beim Innenausbau weiter zurück, weil Wand-Dämmung und Verkleidung auf die Breite und Länge gehen. Wie viel, zeigt der Artikel [Container dämmen](/ratgeber/container-daemmen); Grundrisse mit konkreten Flächen finden Sie unter [Tiny-House-Grundrisse](/ratgeber/container-tiny-house-grundrisse).
+
+**2. Lichte Höhe nach dem Ausbau (Annahme: Fußboden- und Deckenaufbau zusammen 18 bis 30 cm):**
+
+| Container | Innenhöhe roh | lichte Höhe nach Ausbau |
+|---|---|---|
+| Standard | ca. 2,39 m | ca. 2,09–2,21 m |
+| High Cube | ca. 2,70 m | ca. 2,40–2,52 m |
+
+Für dauerhaft genutzte Aufenthaltsräume ist die Standardhöhe damit meist zu niedrig; viele Landesbauordnungen verlangen für Aufenthaltsräume etwa 2,40 m, im Einzelfall mit Ausnahmen. Das hängt vom Bundesland und von der Nutzung ab, siehe [Container und Baugenehmigung](/ratgeber/container-baugenehmigung).
+
+**3. Zuladung pro Europalette:** Ein 20-Fuß-Standardcontainer fasst 11 Europaletten, ein 20-Fuß-Pallet-Wide 15. Bei einer Zuladung von ca. 28.000 kg liegt die rechnerische Grenze bei 28.000 ÷ 11 ≈ 2.545 kg bzw. 28.000 ÷ 15 ≈ 1.867 kg je Palette. Übliche Paletten wiegen deutlich weniger, die Zuladung ist bei Stückgut daher oft nicht der Engpass; bei Schüttgut, Metall, Fliesen oder Maschinen sehr wohl. Hinweise zur Lastverteilung finden Sie unter [Container richtig beladen](/ratgeber/container-richtig-beladen).
 
 ## Allroundcontainer: alle Größen
 

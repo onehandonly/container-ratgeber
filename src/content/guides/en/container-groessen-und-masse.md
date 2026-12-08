@@ -6,7 +6,7 @@ category: "Basics"
 icon: "ruler"
 readingTime: 13
 published: 2026-08-01
-updated: 2026-08-01
+updated: 2026-12-08
 lead: "From 20 ft to high cube: here are the exact external and internal dimensions, weights and volumes of common containers – clearly laid out in tables."
 order: 20
 draft: false
@@ -50,7 +50,7 @@ The 20 ft container is the **global reference size** (one TEU) and the best comp
 
 The 20 ft high cube is 2.896 m tall externally instead of 2.591 m and offers **around 2.70 m internally instead of 2.39 m**. It is the first choice when **headroom for a fit-out** is needed on a small footprint – for a hobby room, workshop, sauna, tiny office or server room.
 
-**Advantages:** around 4 m³ more volume on an identical footprint; after insulating floor and ceiling, roughly 2.40 m of room height remains. **Disadvantages:** slightly poorer availability than the standard, marginally more expensive, higher centre of gravity during transport. **What to watch:** the total height on the vehicle – check gateways, bridges and trees on the property beforehand.
+**Advantages:** around 4 m³ more volume on an identical footprint; after insulating floor and ceiling, roughly 2.40–2.50 m of clear height remains (calculation below). **Disadvantages:** slightly poorer availability than the standard, marginally more expensive, higher centre of gravity during transport. **What to watch:** the total height on the vehicle – check gateways, bridges and trees on the property beforehand.
 
 ### 30 ft: the special size
 
@@ -66,9 +66,9 @@ At a good 12 m in length and around 67 m³, the 40 ft container offers twice the
 
 ### 40 ft high cube: the standard for fit-outs and living space
 
-The 40 ft high cube is the **de facto standard for container conversions and residential use**. Its internal height of approx. 2.70 m leaves a room-suitable height of around 2.35–2.45 m after floor, wall and ceiling insulation have been fitted.
+The 40 ft high cube is the **de facto standard for container conversions and residential use**. Its internal height of approx. 2.70 m leaves a clear height of around 2.40–2.50 m after floor and ceiling build-up has been fitted (calculation below).
 
-**Advantages:** around 76 m³ of volume, ideal proportions for living, office and studio conversions, very good availability, many off-the-shelf solutions available (windows, doors, insulation systems). **Disadvantages:** limited payload as with the 40 ft standard, large footprint, transport height to be considered. **What to watch:** for residential use, choose a container with an untreated or tested wooden floor, or replace the floor.
+**Advantages:** around 76 m³ of volume, ideal proportions for living, office and studio conversions, very good availability, many off-the-shelf solutions available (windows, doors, insulation systems). **Disadvantages:** limited payload as with the 40 ft standard, large footprint, transport height to be considered. **What to watch:** for residential use, have the wooden floor checked (treatment, condition) or replace it – see [Renovating or replacing the floor](/en/ratgeber/container-boden-sanieren-austauschen).
 
 ### 45 ft high cube: maximum length
 
@@ -120,11 +120,36 @@ For transport, three weight figures are decisive:
 | 10 ft | 1,300 kg | 8,000 kg | 9,300 kg |
 | 20 ft standard | 2,200–2,300 kg | 28,000 kg | 30,480 kg |
 | 40 ft standard | 3,700–3,800 kg | 26,500 kg | 30,480 kg |
-| 40 ft high cube | 3,900–4,000 kg | 26,500 kg | 32,500 kg |
+| 40 ft high cube | 3,900–4,000 kg | 26,500 kg | 30,480 kg |
 
 Notably, despite its double length a 40 ft container can carry hardly more weight than a 20 ft container. The reason is the standardised maximum gross weight of around 30,480 kg. The 40 ft format therefore pays off mainly for **voluminous but light goods**, while the 20 ft format suits **heavy, compact loads**.
 
 Note as well that the permitted total weights of the transport vehicle on public roads often further limit the theoretical payload in practice.
+
+## Worked examples: does it fit, and what is left?
+
+The tables above give raw values. Three simple calculations matter for planning. All examples use the internal dimensions from the first table; they are guide values, not manufacturer data.
+
+**1. Internal floor area of the sea containers (length × width):**
+
+| Type | Raw internal area approx. | For comparison |
+|---|---|---|
+| 10 ft | 2.83 × 2.35 ≈ 6.7 m² | All-round 10 ft: approx. 6.2 m² |
+| 20 ft | 5.90 × 2.35 ≈ 13.9 m² | All-round 20 ft: approx. 13.0 m² |
+| 40 ft | 12.03 × 2.35 ≈ 28.3 m² | 2 × all-round 20 ft coupled: approx. 26–27 m² |
+
+The raw area of a sea container shrinks further during fit-out, because wall insulation and lining take up width and length. See [Insulating a container](/en/ratgeber/container-daemmen) for how much; floor plans with concrete areas are in [Tiny house floor plans](/en/ratgeber/container-tiny-house-grundrisse).
+
+**2. Clear height after fit-out (assumption: floor and ceiling build-up together 18 to 30 cm):**
+
+| Container | Raw internal height | Clear height after fit-out |
+|---|---|---|
+| Standard | approx. 2.39 m | approx. 2.09–2.21 m |
+| High cube | approx. 2.70 m | approx. 2.40–2.52 m |
+
+For permanently occupied rooms the standard height is therefore usually too low; many German state building codes require around 2.40 m for habitable rooms, with exceptions in individual cases. This depends on the federal state and the use – see [Containers and planning permission](/en/ratgeber/container-baugenehmigung).
+
+**3. Payload per Euro pallet:** A standard 20 ft container holds 11 Euro pallets, a 20 ft pallet-wide 15. With a payload of approx. 28,000 kg, the arithmetic limit is 28,000 ÷ 11 ≈ 2,545 kg or 28,000 ÷ 15 ≈ 1,867 kg per pallet. Typical pallets weigh considerably less, so payload is often not the bottleneck for palletised goods – but it can be for bulk material, metal, tiles or machinery. For load distribution see [Loading a container correctly](/en/ratgeber/container-richtig-beladen).
 
 ## All-round containers: all sizes
 
