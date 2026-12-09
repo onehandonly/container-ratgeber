@@ -31,7 +31,7 @@ The two routes differ considerably in effort, cost, and legal requirements. Choo
 | Who applies | usually the contractor or tenant directly | landowner or building owner, with the grid operator |
 | Approval effort | low | application to the distribution network operator, allow lead time |
 | Ongoing cost | board rental plus consumption, often via a site meter | normal domestic electricity tariff |
-| Typical setup cost | roughly €200–900 for board/connection work (purchase) or €20–60 per month (hire) | roughly €1,300–4,000 with an existing service connection, considerably more with a new underground cable (see cost table below) |
+| Typical setup cost | roughly €300–900 for your own distribution board (purchase) or €20–60 per month (hire) | roughly €1,300–4,000 with an existing service connection, considerably more with a new underground cable (see cost table below) |
 
 ## The site power connection: setup and process
 

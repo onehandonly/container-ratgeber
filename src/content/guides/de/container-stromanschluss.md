@@ -29,7 +29,7 @@ Beide Wege unterscheiden sich in Aufwand, Kosten und rechtlichen Anforderungen e
 | Wer beantragt | meist Bauunternehmen oder Mieter direkt | Grundstückseigentümer oder Bauherr beim Netzbetreiber |
 | Genehmigungsaufwand | gering | Antrag beim Verteilnetzbetreiber, Vorlauf einplanen |
 | Laufende Kosten | Verteiler-Miete plus Verbrauch, oft über Baustromzähler | normaler Stromtarif wie im Haushalt |
-| Typische Kosten der Einrichtung | ca. 200–900 € für Verteiler/Anschlussarbeiten (Kauf) bzw. 20–60 € je Monat (Miete) | ca. 1.300–4.000 € bei vorhandenem Hausanschluss, mit neuem Erdkabel deutlich mehr (siehe Kostentabelle unten) |
+| Typische Kosten der Einrichtung | ca. 300–900 € für einen eigenen Verteiler (Kauf) bzw. 20–60 € je Monat (Miete) | ca. 1.300–4.000 € bei vorhandenem Hausanschluss, mit neuem Erdkabel deutlich mehr (siehe Kostentabelle unten) |
 
 ## Der Baustromanschluss: Aufbau und Ablauf
 
