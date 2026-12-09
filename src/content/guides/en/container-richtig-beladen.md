@@ -6,7 +6,7 @@ category: "Practice"
 icon: "lager"
 readingTime: 11
 published: 2026-09-25
-updated: 2026-09-25
+updated: 2026-12-09
 lead: "A container carries almost 28 tonnes – and yet most damage comes from loading it wrongly: one-sided weight, point loads on the floor and cargo that shifts the moment it is lifted."
 order: 71
 draft: false
@@ -51,6 +51,20 @@ The key principle when loading: **weight must be evenly distributed and as centr
 
 In practice: the heaviest items go in the middle of the container, directly on the floor. Fill towards the front and back with lighter goods.
 
+## Worked example: planning weight and distribution
+
+Example: a used 20 ft container (tare about 2,300 kg) holding 11 Euro pallets of 800 kg each.
+
+| Item | Calculation | Result |
+|---|---|---|
+| Cargo | 11 × 800 kg | 8,800 kg |
+| Total weight when moved | 2,300 kg + 8,800 kg | 11,100 kg |
+| 60/40 split (upper limit per half) | 8,800 kg × 0.6 | max. 5,280 kg per half, at least 3,520 kg in the other |
+| Point load, 3,000 kg machine on four feet of 10 × 10 cm | 3,000 kg ÷ 400 cm² | 7.5 kg/cm² |
+| Same machine on two timbers (10 cm × 200 cm each) across the floor | 3,000 kg ÷ 4,000 cm² | 0.75 kg/cm² |
+
+The 28,000 kg payload is far from used up at 8,800 kg – but for transport the total of 11,100 kg is what counts. Whether a lorry-mounted crane can still lift that at the required reach is for the haulier to answer from its load charts. Vehicle types and costs for moving are covered in [Container transport and delivery costs](/en/ratgeber/container-transport-lieferkosten). The figures are purely illustrative; real pallets and machines weigh differently.
+
 ## Do not overload the floor
 
 The container floor is usually plywood on steel cross members. It is very strong – under the standard it is tested with forklifts carrying several tonnes of axle load. Its weak spot is **point loads**: a heavy item on a small footprint.
@@ -78,13 +92,13 @@ The **door opening** is also a limit: at about 2.28 m (standard) or 2.58 m (high
 
 ## Securing the load
 
-For transport on land the principle is: the cargo must be secured so that it does not shift under emergency braking, an evasive manoeuvre or lifting. As orientation for road transport, forces of about 80% of the cargo weight forwards and about 50% sideways and backwards are assumed. Under German road traffic rules, both driver and loader are responsible for a roadworthy load.
+For transport on land the principle is: the cargo must be secured so that it does not shift under emergency braking, an evasive manoeuvre or lifting. As orientation for road transport, forces of about 80% of the cargo weight forwards and about 50% sideways and backwards are assumed. Under German law the driver, the keeper and the loader each carry responsibility for a roadworthy load; whoever loads should not rely on the driver checking it.
 
 The main methods:
 
 1. **Blocking:** pack the cargo tightly against the walls and front end. This is the simplest and most effective securing.
 2. **Fill gaps:** close free spaces with pallets, timber, dunnage bags (inflatable air cushions) or filler. A gap of a few centimetres is enough for heavy goods to gather momentum.
-3. **Top-over and direct lashing:** attach straps to the lashing rings on the floor and side walls. Depending on the container, each lashing point holds in the order of about one tonne; use several points for heavy single items.
+3. **Top-over and direct lashing:** attach straps to the lashing rings on the floor and side walls. Lashing points have a limited rating (see the container or manufacturer documentation; wall rings usually hold less than floor rings), so use several points for heavy single items and choose straps by their rated lashing capacity, not by feel.
 4. **Anti-slip mats:** they increase friction between cargo and floor considerably and reduce the lashing needed.
 5. **Secure the door end:** cargo must not press against the doors. A locking bar or a final pallet wall prevents anything falling out when the doors are opened.
 
@@ -106,7 +120,7 @@ If the container is a permanent store, the focus is less on securing than on ord
 - **Do not place goods directly against the walls,** especially cardboard and textiles: condensation forms on the cold steel wall.
 - **Anchor heavy shelving** so it does not topple when the container is moved or bumped.
 - **Protect the floor:** pallets or gratings under moisture-sensitive goods.
-- **No hazardous substances without a concept:** paints, solvents and fuels need spill sumps and ventilation; see [Hazardous materials containers](/en/container/gefahrstoffcontainer).
+- **No hazardous substances without a concept:** paints, solvents and fuels need spill sumps and ventilation; see [Hazardous materials containers](/en/container/gefahrstoffcontainer) and [Storing batteries and hazardous substances in a container](/en/ratgeber/container-akkus-gefahrstoffe-lagern). Against theft, see [Securing a container](/en/ratgeber/container-sichern-diebstahlschutz).
 
 If you often need individual items, an [open side container](/en/container/open-side-container), whose entire long side opens, is the better choice.
 

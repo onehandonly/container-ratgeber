@@ -6,7 +6,7 @@ category: "Technik"
 icon: "checklist"
 readingTime: 10
 published: 2026-09-27
-updated: 2026-09-27
+updated: 2026-12-09
 lead: "Ohne Strom bleibt jeder Container ein Blechkasten. Wie der Anschluss ans Netz gelingt – vom provisorischen Baustromverteiler bis zum festen Hausanschluss."
 order: 91
 draft: false
@@ -29,7 +29,7 @@ Beide Wege unterscheiden sich in Aufwand, Kosten und rechtlichen Anforderungen e
 | Wer beantragt | meist Bauunternehmen oder Mieter direkt | Grundstückseigentümer oder Bauherr beim Netzbetreiber |
 | Genehmigungsaufwand | gering | Antrag beim Verteilnetzbetreiber, Vorlauf einplanen |
 | Laufende Kosten | Verteiler-Miete plus Verbrauch, oft über Baustromzähler | normaler Stromtarif wie im Haushalt |
-| Typische Kosten der Einrichtung | ca. 200–800 € für Verteiler/Anschlussarbeiten | ca. 1.300–4.000 € bei vorhandenem Hausanschluss, mit neuem Erdkabel deutlich mehr (siehe Kostentabelle unten) |
+| Typische Kosten der Einrichtung | ca. 200–900 € für Verteiler/Anschlussarbeiten (Kauf) bzw. 20–60 € je Monat (Miete) | ca. 1.300–4.000 € bei vorhandenem Hausanschluss, mit neuem Erdkabel deutlich mehr (siehe Kostentabelle unten) |
 
 ## Der Baustromanschluss: Aufbau und Ablauf
 
@@ -99,7 +99,7 @@ Der Anschluss ans öffentliche Netz, der Einbau eines Zählerschranks und jede A
 
 ## Container ohne Netzanschluss: die Alternative Insel-Photovoltaik
 
-Steht kein Netzanschluss zur Verfügung oder soll der Container ganz unabhängig vom öffentlichen Netz betrieben werden, ist eine **Photovoltaik-Inselanlage mit Speicher** die Alternative. Auslegung, Speichergröße und typische Verbraucher einer solchen Lösung sind ausführlich unter [Autarkes Wohnen im Container](/ratgeber/autarkes-wohnen-im-container) beschrieben. Ein Mittelweg ist die **Netzeinspeisung mit PV-Unterstützung**: Der Container bleibt am Netz angeschlossen, eine Dachanlage deckt einen Teil des Verbrauchs.
+Steht kein Netzanschluss zur Verfügung oder soll der Container ganz unabhängig vom öffentlichen Netz betrieben werden, ist eine **Photovoltaik-Inselanlage mit Speicher** die Alternative. Auslegung, Speichergröße und typische Verbraucher einer solchen Lösung sind ausführlich unter [Autarkes Wohnen im Container](/ratgeber/autarkes-wohnen-im-container) beschrieben. Ein Mittelweg ist die **Netzeinspeisung mit PV-Unterstützung**: Der Container bleibt am Netz angeschlossen, eine Dachanlage deckt einen Teil des Verbrauchs; Details stehen in [Photovoltaik auf dem Container](/ratgeber/photovoltaik-auf-dem-container).
 
 ## Kosten im Überblick
 
@@ -113,6 +113,23 @@ Die folgenden Werte sind **grobe Orientierungsspannen ohne Gewähr** – tatsäc
 | Festanschluss beim Netzbetreiber (vorhandener Hausanschluss am Grundstück) | 500–1.500 € |
 | Festanschluss mit neuer Erdkabelverlegung | 2.000–8.000 € und mehr |
 | Zählerschrank inkl. Installation | 800–2.500 € |
+
+## Rechenbeispiel: Baustrom oder Festanschluss – wann lohnt sich was?
+
+Vergleich der Einrichtungs- und Bereitstellungskosten (ohne Stromverbrauch, der in beiden Fällen anfällt) für einen Container an einem Standort mit bereits vorhandenem Hausanschluss. Angesetzt sind die Spannen aus der Kostentabelle unten: Verteiler-Miete 20–60 € je Monat, Festanschluss samt Zählerschrank 1.300–4.000 € (500–1.500 € plus 800–2.500 €).
+
+| Standzeit | Baustrom (Miete 20–60 €/Monat) | Festanschluss (einmalig) |
+|---|---|---|
+| 12 Monate | 240–720 € | 1.300–4.000 € |
+| 24 Monate | 480–1.440 € | 1.300–4.000 € |
+| 36 Monate | 720–2.160 € | 1.300–4.000 € |
+| 60 Monate | 1.200–3.600 € | 1.300–4.000 € |
+
+Bei kurzer Standzeit ist der Baustrom klar günstiger. Rechnerisch nähern sich beide Wege erst bei mehreren Jahren an – der Festanschluss ist dann aber dauerhaft nutzbar, auch für Wohnen und gewerblichen Dauerbetrieb, den ein Baustromverteiler gar nicht vorsieht. Wird ein neues Erdkabel nötig (2.000–8.000 € und mehr zusätzlich zum Zählerschrank), verschiebt sich die Rechnung deutlich zugunsten des Provisoriums. Die Zahlen sind Orientierung, keine Angebote.
+
+## Von Kilowatt zu Ampere: schnelle Plausibilitätsprüfung
+
+Bei 230 V gilt grob: Strom in Ampere = Leistung in Watt ÷ 230. Ein Heizlüfter mit 2.000 W zieht damit rund 8,7 A, zwei davon rund 17,4 A – das überschreitet bereits eine 16-A-Dose. Bei 3.000 W (13 A) bleibt eine einzelne 16-A-Dose noch im Rahmen, ist aber dann praktisch ausgelastet. Wer also Heizlüfter, Wasserkocher und Kaffeemaschine gleichzeitig betreiben will, braucht entweder die 32-A-Variante oder muss die Geräte nacheinander nutzen. Zur Auslegung der Stromkreise im ausgebauten Container siehe [Elektroplanung im Container-Innenausbau](/ratgeber/container-elektroplanung-innenausbau).
 
 ## Typische Fehler
 

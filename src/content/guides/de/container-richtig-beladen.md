@@ -6,7 +6,7 @@ category: "Praxis"
 icon: "lager"
 readingTime: 11
 published: 2026-09-25
-updated: 2026-09-25
+updated: 2026-12-09
 lead: "Ein Container trägt fast 28 Tonnen – und trotzdem entstehen die meisten Schäden durch falsches Beladen: einseitiges Gewicht, Punktlasten auf dem Boden und Ladung, die beim ersten Anheben verrutscht."
 order: 71
 draft: false
@@ -51,6 +51,20 @@ Das wichtigste Prinzip beim Beladen: **Das Gewicht gehört gleichmäßig verteil
 
 Praktisch heißt das: Die schwersten Teile kommen in die Mitte des Containers, direkt auf den Boden. Nach vorn und hinten wird mit leichteren Gütern aufgefüllt.
 
+## Rechenbeispiel: Gewicht und Verteilung planen
+
+Beispiel: ein gebrauchter 20-Fuß-Container (Leergewicht ca. 2.300 kg), eingelagert werden 11 Europaletten à 800 kg.
+
+| Position | Rechnung | Ergebnis |
+|---|---|---|
+| Ladung | 11 × 800 kg | 8.800 kg |
+| Gesamtgewicht beim Umsetzen | 2.300 kg + 8.800 kg | 11.100 kg |
+| Verteilung 60/40 (Obergrenze je Hälfte) | 8.800 kg × 0,6 | max. 5.280 kg je Hälfte, mindestens 3.520 kg in der anderen |
+| Punktlast, Maschine 3.000 kg auf vier Füßen à 10 × 10 cm | 3.000 kg ÷ 400 cm² | 7,5 kg/cm² |
+| Dieselbe Maschine auf zwei Kanthölzern (je 10 cm × 200 cm) quer | 3.000 kg ÷ 4.000 cm² | 0,75 kg/cm² |
+
+Die Zuladung von 28.000 kg ist mit 8.800 kg bei Weitem nicht ausgeschöpft – für den Transport zählt aber das Gesamtgewicht von 11.100 kg. Ob ein Lkw mit Ladekran diese Last am benötigten Ausleger noch hebt, muss das Transportunternehmen anhand seiner Lastdiagramme beantworten. Kosten und Fahrzeugarten für das Umsetzen stehen in [Container-Transport: Lieferkosten](/ratgeber/container-transport-lieferkosten). Die Beispielwerte sind rein rechnerisch; reale Paletten und Maschinen wiegen anders.
+
 ## Den Boden nicht überlasten
 
 Der Containerboden besteht meist aus Sperrholz auf stählernen Querträgern. Er ist sehr belastbar – nach Norm wird er mit Gabelstaplern geprüft, die mit mehreren Tonnen Achslast darüberfahren. Seine Schwachstelle sind **Punktlasten**: ein schweres Teil auf kleiner Auflagefläche.
@@ -78,13 +92,13 @@ Auch die **Türöffnung** begrenzt: Sie ist mit rund 2,28 m (Standard) beziehung
 
 ## Ladung sichern
 
-Für den Transport an Land gilt der Grundsatz: Die Ladung muss so gesichert sein, dass sie bei einer Vollbremsung, einem Ausweichmanöver und beim Anheben nicht verrutscht. Als Orientierung für den Straßenverkehr werden Kräfte von rund 80 % des Ladungsgewichts nach vorn und rund 50 % zur Seite und nach hinten angesetzt. Verantwortlich für eine verkehrssichere Ladung sind nach der Straßenverkehrsordnung sowohl Fahrer als auch Verlader.
+Für den Transport an Land gilt der Grundsatz: Die Ladung muss so gesichert sein, dass sie bei einer Vollbremsung, einem Ausweichmanöver und beim Anheben nicht verrutscht. Als Orientierung für den Straßenverkehr werden Kräfte von rund 80 % des Ladungsgewichts nach vorn und rund 50 % zur Seite und nach hinten angesetzt. Für eine verkehrssichere Ladung tragen nach deutschem Recht Fahrzeugführer, Halter und Verlader jeweils Verantwortung; wer verlädt, sollte sich nicht darauf verlassen, dass der Fahrer es prüft.
 
 Die wichtigsten Methoden:
 
 1. **Formschluss:** Die Ladung lückenlos an Wände und Stirnseite packen. Das ist die einfachste und wirksamste Sicherung.
 2. **Lücken füllen:** Freiräume mit Paletten, Kanthölzern, Stausäcken (aufblasbaren Luftpolstern) oder Füllmaterial schließen. Eine Lücke von wenigen Zentimetern reicht, damit schwere Güter Fahrt aufnehmen.
-3. **Niederzurren und Direktzurren:** Gurte an den Zurrösen am Boden und an den Seitenwänden befestigen. Die Zurrpunkte halten je nach Container in der Größenordnung von etwa einer Tonne; bei schweren Einzelstücken also mehrere Punkte verwenden.
+3. **Niederzurren und Direktzurren:** Gurte an den Zurrösen am Boden und an den Seitenwänden befestigen. Die Zurrpunkte sind begrenzt belastbar (die Werte stehen in den Unterlagen des Containers bzw. des Herstellers; Wandösen halten meist weniger als Bodenösen); bei schweren Einzelstücken also mehrere Punkte verwenden und die Gurte nach der Zurrkraft des Gurtes und nicht nach Gefühl wählen.
 4. **Rutschhemmende Matten:** Sie erhöhen die Reibung zwischen Ladung und Boden deutlich und reduzieren den Zurraufwand.
 5. **Türseite sichern:** Die Ladung darf nicht gegen die Türen drücken. Ein Sperrbalken oder eine abschließende Palettenwand verhindert, dass beim Öffnen etwas herausfällt.
 
@@ -106,7 +120,7 @@ Steht der Container fest als Lager, geht es weniger um Sicherung als um Ordnung 
 - **Nicht direkt an die Wände stellen,** besonders nicht mit Karton und Textilien: An der kalten Stahlwand bildet sich Kondensat.
 - **Schwere Regale verankern,** damit sie beim Umsetzen oder bei einem Stoß nicht umkippen.
 - **Boden schützen:** Paletten oder Gitterroste unter feuchteempfindliche Ware.
-- **Kein Gefahrstoff ohne Konzept:** Lacke, Lösemittel und Kraftstoffe brauchen Auffangwannen und Lüftung; siehe [Gefahrstoffcontainer](/container/gefahrstoffcontainer).
+- **Kein Gefahrstoff ohne Konzept:** Lacke, Lösemittel und Kraftstoffe brauchen Auffangwannen und Lüftung; siehe [Gefahrstoffcontainer](/container/gefahrstoffcontainer) und [Akkus und Gefahrstoffe im Container lagern](/ratgeber/container-akkus-gefahrstoffe-lagern). Gegen Diebstahl helfen die Hinweise unter [Container sichern](/ratgeber/container-sichern-diebstahlschutz).
 
 Wer oft an einzelne Teile muss, ist mit einem [Open-Side-Container](/container/open-side-container) besser bedient, dessen ganze Längsseite sich öffnen lässt.
 

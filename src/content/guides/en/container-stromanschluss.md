@@ -6,7 +6,7 @@ category: "Technical"
 icon: "checklist"
 readingTime: 10
 published: 2026-09-27
-updated: 2026-09-27
+updated: 2026-12-09
 lead: "Without power, any container stays a steel box. How to get connected to the grid – from a temporary site distribution board to a permanent fixed connection."
 order: 91
 draft: false
@@ -31,7 +31,7 @@ The two routes differ considerably in effort, cost, and legal requirements. Choo
 | Who applies | usually the contractor or tenant directly | landowner or building owner, with the grid operator |
 | Approval effort | low | application to the distribution network operator, allow lead time |
 | Ongoing cost | board rental plus consumption, often via a site meter | normal domestic electricity tariff |
-| Typical setup cost | roughly €200–800 for board/connection work | roughly €1,300–4,000 with an existing service connection, considerably more with a new underground cable (see cost table below) |
+| Typical setup cost | roughly €200–900 for board/connection work (purchase) or €20–60 per month (hire) | roughly €1,300–4,000 with an existing service connection, considerably more with a new underground cable (see cost table below) |
 
 ## The site power connection: setup and process
 
@@ -101,7 +101,7 @@ Connecting to the public grid, installing a meter cabinet, and any work on the f
 
 ## No grid connection available: the off-grid solar alternative
 
-Where no grid connection is available, or the container is meant to run entirely independently of the public grid, an **off-grid photovoltaic system with battery storage** is the alternative. Sizing, storage capacity, and typical loads for such a setup are covered in detail in [Off-grid living in a container](/en/ratgeber/autarkes-wohnen-im-container). A middle path is **grid connection with solar support**: the container stays connected to the grid, while a roof-mounted system covers part of the consumption.
+Where no grid connection is available, or the container is meant to run entirely independently of the public grid, an **off-grid photovoltaic system with battery storage** is the alternative. Sizing, storage capacity, and typical loads for such a setup are covered in detail in [Off-grid living in a container](/en/ratgeber/autarkes-wohnen-im-container). A middle path is **grid connection with solar support**: the container stays connected to the grid, while a roof-mounted system covers part of the consumption; see [Photovoltaics on a container](/en/ratgeber/photovoltaik-auf-dem-container).
 
 ## Cost overview
 
@@ -115,6 +115,23 @@ The following figures are **rough indicative ranges without guarantee** – actu
 | Fixed connection via DNO (existing mains connection on the plot) | €500–1,500 |
 | Fixed connection with new underground cable run | €2,000–8,000 and more |
 | Meter cabinet including installation | €800–2,500 |
+
+## Worked example: site power or fixed connection – which pays off when?
+
+Comparison of set-up and provision costs (excluding electricity consumption, which arises either way) for a container at a site that already has a mains connection. The ranges from the cost table below are used: distribution board hire €20–60 per month, fixed connection including meter cabinet €1,300–4,000 (€500–1,500 plus €800–2,500).
+
+| Standing time | Site power (hire €20–60/month) | Fixed connection (one-off) |
+|---|---|---|
+| 12 months | €240–720 | €1,300–4,000 |
+| 24 months | €480–1,440 | €1,300–4,000 |
+| 36 months | €720–2,160 | €1,300–4,000 |
+| 60 months | €1,200–3,600 | €1,300–4,000 |
+
+For short standing times site power is clearly cheaper. On paper the two routes only converge after several years – but the fixed connection is then usable permanently, including for living and continuous commercial use, which a site distribution board is not intended for. If a new underground cable is needed (€2,000–8,000 and more on top of the meter cabinet), the balance shifts clearly in favour of the temporary solution. The figures are for orientation, not quotations.
+
+## From kilowatts to amps: a quick plausibility check
+
+At 230 V, roughly: current in amps = power in watts ÷ 230. A 2,000 W fan heater therefore draws about 8.7 A, two of them about 17.4 A – already more than a 16 A socket. At 3,000 W (13 A) a single 16 A socket is still within its rating but practically fully used. Anyone wanting to run fan heaters, a kettle and a coffee machine at the same time needs either the 32 A version or must use the appliances one after another. For laying out the circuits in a fitted-out container see [Electrical planning for container interiors](/en/ratgeber/container-elektroplanung-innenausbau).
 
 ## Common mistakes
 
