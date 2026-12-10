@@ -6,7 +6,7 @@ category: "Basics"
 icon: "euro"
 readingTime: 8
 published: 2026-08-01
-updated: 2026-10-11
+updated: 2026-12-10
 lead: "Whether buying or renting is better depends mainly on how long you need it, your budget and how much flexibility you want. This guide makes the difference clear."
 order: 10
 draft: false
@@ -70,6 +70,30 @@ Ignoring any resale, the break-even is at around 23 months: (€2,650 − €500
 | Refrigerated container 20 ft | approx. 32 months without resale, approx. 13–92 months depending on the quote |
 
 The figures and assumptions come from the calculation in the article [Rental prices and calculation](/en/ratgeber/container-mietpreise-kalkulation). For technically equipped containers they vary widely, and because of the lower residual value, resale shortens the break-even much less than for storage containers. Typical dimensions and types are covered in [Sizes & dimensions](/en/ratgeber/container-groessen-und-masse).
+
+## How sensitive is the calculation?
+
+The example is only a snapshot. The break-even (without resale) shifts noticeably if the purchase price or monthly rent differ. The table shows the months to break-even, in each case with €250 delivery and €250 collection for renting and €250 delivery for buying; formula: (purchase price + €250 − €500) ÷ monthly rent.
+
+| Purchase price (used, 20 ft) | Rent €70/month | Rent €95/month | Rent €130/month |
+|---|---|---|---|
+| approx. €1,800 | approx. 22 months | approx. 16 months | approx. 12 months |
+| approx. €2,400 | approx. 31 months | approx. 23 months | approx. 17 months |
+| approx. €3,000 | approx. 39 months | approx. 29 months | approx. 21 months |
+
+Three things stand out:
+
+- **Both variables shift the break-even markedly.** A rent that is €35 higher or lower changes it in the example by roughly 6 to 8 months; €600 more or less in purchase price changes it by roughly 5 to 9 months (the lower the rent, the stronger the effect).
+- **Resale is the biggest unknown.** With €1,700 proceeds and €250 collection, buying in our example would net out at approx. €1,200 after 36 months (€2,650 + €250 − €1,700) versus approx. €3,920 for renting. If proceeds fall to €1,000, it is approx. €1,900. Therefore assume proceeds cautiously and check them against [Operating costs and depreciation](/en/ratgeber/container-betriebskosten-wertverlust).
+- **Transport is a one-off item when renting.** The €500 for delivery and collection applies regardless of rental length. The longer the rental runs, the less it matters; for a very short rental (a few weeks) it makes up most of the cost. Local transport prices are in [Transport and delivery costs](/en/ratgeber/container-transport-lieferkosten).
+
+## Typical mistakes in the comparison
+
+- **Comparing only purchase price against monthly rent.** Delivery, collection and foundation belong in the calculation on both sides.
+- **Counting on resale as a given.** It is an assumption, not a promise. Always also calculate the case without proceeds.
+- **Underestimating the duration of use.** Stopgaps often last longer than planned; include a scenario with double the duration.
+- **Forgetting follow-up costs.** Buying adds rust protection, a lock, foundation and possibly insurance; renting adds a deposit and damage on return. See [Care and rust protection](/en/ratgeber/container-pflege-und-rostschutz).
+- **Ignoring the permit question.** Whether placement and use are exempt from permits depends on location, duration and use – regardless of whether you buy or rent (see [Building permits](/en/ratgeber/container-baugenehmigung), German law).
 
 ## Additional factors
 

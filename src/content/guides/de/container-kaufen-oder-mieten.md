@@ -6,7 +6,7 @@ category: "Grundlagen"
 icon: "euro"
 readingTime: 8
 published: 2026-08-01
-updated: 2026-10-11
+updated: 2026-12-10
 lead: "Ob Kauf oder Miete die bessere Wahl ist, hängt vor allem von Nutzungsdauer, Budget und Flexibilität ab. Dieser Ratgeber macht den Unterschied klar."
 order: 10
 draft: false
@@ -69,6 +69,30 @@ Ohne Berücksichtigung eines Weiterverkaufs liegt der Break-even bei rund 23 Mon
 | Kühlcontainer 20 ft | ca. 32 Monate ohne Wiederverkauf, je nach Angebot ca. 13–92 Monate |
 
 Die Werte und Annahmen stammen aus der Kalkulation im Beitrag [Mietpreise und Kalkulation](/ratgeber/container-mietpreise-kalkulation). Bei technisch ausgestatteten Containern streuen sie stark, und der Wiederverkauf verkürzt den Break-even wegen des geringeren Restwerts deutlich weniger als beim Lagercontainer. Typische Maße und Typen finden Sie unter [Größen & Maße](/ratgeber/container-groessen-und-masse).
+
+## Wie empfindlich ist die Rechnung?
+
+Das Beispiel ist nur eine Momentaufnahme. Der Break-even (ohne Wiederverkauf) verschiebt sich spürbar, wenn Kaufpreis oder Monatsmiete anders ausfallen. Die Tabelle zeigt die Monate bis zum Break-even, jeweils mit 250 € Lieferung und 250 € Abholung bei der Miete und 250 € Lieferung beim Kauf; Formel: (Kaufpreis + 250 € − 500 €) ÷ Monatsmiete.
+
+| Kaufpreis (gebraucht, 20 ft) | Miete 70 €/Monat | Miete 95 €/Monat | Miete 130 €/Monat |
+|---|---|---|---|
+| ca. 1.800 € | ca. 22 Monate | ca. 16 Monate | ca. 12 Monate |
+| ca. 2.400 € | ca. 31 Monate | ca. 23 Monate | ca. 17 Monate |
+| ca. 3.000 € | ca. 39 Monate | ca. 29 Monate | ca. 21 Monate |
+
+Daraus lassen sich drei Dinge ablesen:
+
+- **Beide Größen verschieben den Break-even deutlich.** Eine um 35 € höhere oder niedrigere Miete ändert ihn im Beispiel um rund 6 bis 8 Monate; 600 € mehr oder weniger Kaufpreis ändern ihn um rund 5 bis 9 Monate (je niedriger die Miete, desto stärker).
+- **Der Wiederverkauf ist die größte Unbekannte.** Mit 1.700 € Erlös und 250 € Abholung läge der Kauf in unserem Beispiel nach 36 Monaten netto bei ca. 1.200 € (2.650 € + 250 € − 1.700 €) gegenüber ca. 3.920 € Miete. Fällt der Erlös auf 1.000 €, sind es ca. 1.900 €. Setzen Sie den Erlös deshalb vorsichtig an und prüfen Sie ihn gegen die Hinweise in [Betriebskosten und Wertverlust](/ratgeber/container-betriebskosten-wertverlust).
+- **Transport ist bei der Miete ein Einmalposten.** Die 500 € für Lieferung und Abholung fallen unabhängig von der Mietdauer an. Je länger die Miete läuft, desto weniger fallen sie ins Gewicht; bei sehr kurzer Miete (einige Wochen) machen sie dagegen den Großteil der Kosten aus. Transportpreise für den Nahbereich finden Sie unter [Transport und Lieferkosten](/ratgeber/container-transport-lieferkosten).
+
+## Typische Denkfehler beim Vergleich
+
+- **Nur Kaufpreis gegen Monatsmiete vergleichen.** Lieferung, Abholung und Fundament gehören auf beiden Seiten in die Rechnung.
+- **Den Wiederverkauf fest einplanen.** Er ist eine Annahme, keine Zusage. Rechnen Sie immer auch den Fall ohne Erlös durch.
+- **Die Nutzungsdauer zu kurz schätzen.** Provisorien dauern erfahrungsgemäß oft länger als geplant; rechnen Sie deshalb ein Szenario mit doppelter Dauer mit.
+- **Folgekosten vergessen.** Beim Kauf kommen Rostschutz, Schloss, Fundament und ggf. Versicherung hinzu, bei der Miete Kaution und Schäden bei der Rückgabe. Eine Übersicht finden Sie in [Pflege und Rostschutz](/ratgeber/container-pflege-und-rostschutz).
+- **Die Genehmigungsfrage ausblenden.** Ob Aufstellung und Nutzung genehmigungsfrei sind, hängt von Standort, Dauer und Nutzung ab – unabhängig davon, ob gekauft oder gemietet wird (siehe [Baugenehmigung](/ratgeber/container-baugenehmigung)).
 
 ## Weitere Faktoren
 
