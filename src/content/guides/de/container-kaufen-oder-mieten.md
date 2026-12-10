@@ -82,7 +82,7 @@ Das Beispiel ist nur eine Momentaufnahme. Der Break-even (ohne Wiederverkauf) ve
 
 Daraus lassen sich drei Dinge ablesen:
 
-- **Beide Größen verschieben den Break-even deutlich.** Eine um 35 € höhere oder niedrigere Miete ändert ihn im Beispiel um rund 6 bis 8 Monate; 600 € mehr oder weniger Kaufpreis ändern ihn um rund 5 bis 9 Monate (je niedriger die Miete, desto stärker).
+- **Beide Größen verschieben den Break-even deutlich.** Der Schritt von 70 auf 95 € oder von 95 auf 130 € Monatsmiete ändert ihn in der Tabelle um rund 4 bis 10 Monate; 600 € mehr oder weniger Kaufpreis ändern ihn um rund 5 bis 9 Monate (je niedriger die Miete, desto stärker).
 - **Der Wiederverkauf ist die größte Unbekannte.** Mit 1.700 € Erlös und 250 € Abholung läge der Kauf in unserem Beispiel nach 36 Monaten netto bei ca. 1.200 € (2.650 € + 250 € − 1.700 €) gegenüber ca. 3.920 € Miete. Fällt der Erlös auf 1.000 €, sind es ca. 1.900 €. Setzen Sie den Erlös deshalb vorsichtig an und prüfen Sie ihn gegen die Hinweise in [Betriebskosten und Wertverlust](/ratgeber/container-betriebskosten-wertverlust).
 - **Transport ist bei der Miete ein Einmalposten.** Die 500 € für Lieferung und Abholung fallen unabhängig von der Mietdauer an. Je länger die Miete läuft, desto weniger fallen sie ins Gewicht; bei sehr kurzer Miete (einige Wochen) machen sie dagegen den Großteil der Kosten aus. Transportpreise für den Nahbereich finden Sie unter [Transport und Lieferkosten](/ratgeber/container-transport-lieferkosten).
 
@@ -90,7 +90,7 @@ Daraus lassen sich drei Dinge ablesen:
 
 - **Nur Kaufpreis gegen Monatsmiete vergleichen.** Lieferung, Abholung und Fundament gehören auf beiden Seiten in die Rechnung.
 - **Den Wiederverkauf fest einplanen.** Er ist eine Annahme, keine Zusage. Rechnen Sie immer auch den Fall ohne Erlös durch.
-- **Die Nutzungsdauer zu kurz schätzen.** Provisorien dauern erfahrungsgemäß oft länger als geplant; rechnen Sie deshalb ein Szenario mit doppelter Dauer mit.
+- **Die Nutzungsdauer zu kurz schätzen.** Rechnen Sie zusätzlich ein Szenario mit doppelter Dauer durch, falls der Container länger gebraucht wird als geplant.
 - **Folgekosten vergessen.** Beim Kauf kommen Rostschutz, Schloss, Fundament und ggf. Versicherung hinzu, bei der Miete Kaution und Schäden bei der Rückgabe. Eine Übersicht finden Sie in [Pflege und Rostschutz](/ratgeber/container-pflege-und-rostschutz).
 - **Die Genehmigungsfrage ausblenden.** Ob Aufstellung und Nutzung genehmigungsfrei sind, hängt von Standort, Dauer und Nutzung ab – unabhängig davon, ob gekauft oder gemietet wird (siehe [Baugenehmigung](/ratgeber/container-baugenehmigung)).
 

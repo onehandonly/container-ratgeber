@@ -83,7 +83,7 @@ The example is only a snapshot. The break-even (without resale) shifts noticeabl
 
 Three things stand out:
 
-- **Both variables shift the break-even markedly.** A rent that is €35 higher or lower changes it in the example by roughly 6 to 8 months; €600 more or less in purchase price changes it by roughly 5 to 9 months (the lower the rent, the stronger the effect).
+- **Both variables shift the break-even markedly.** Going from €70 to €95 or from €95 to €130 monthly rent changes it in the table by roughly 4 to 10 months; €600 more or less in purchase price changes it by roughly 5 to 9 months (the lower the rent, the stronger the effect).
 - **Resale is the biggest unknown.** With €1,700 proceeds and €250 collection, buying in our example would net out at approx. €1,200 after 36 months (€2,650 + €250 − €1,700) versus approx. €3,920 for renting. If proceeds fall to €1,000, it is approx. €1,900. Therefore assume proceeds cautiously and check them against [Operating costs and depreciation](/en/ratgeber/container-betriebskosten-wertverlust).
 - **Transport is a one-off item when renting.** The €500 for delivery and collection applies regardless of rental length. The longer the rental runs, the less it matters; for a very short rental (a few weeks) it makes up most of the cost. Local transport prices are in [Transport and delivery costs](/en/ratgeber/container-transport-lieferkosten).
 
@@ -91,7 +91,7 @@ Three things stand out:
 
 - **Comparing only purchase price against monthly rent.** Delivery, collection and foundation belong in the calculation on both sides.
 - **Counting on resale as a given.** It is an assumption, not a promise. Always also calculate the case without proceeds.
-- **Underestimating the duration of use.** Stopgaps often last longer than planned; include a scenario with double the duration.
+- **Underestimating the duration of use.** Also work through a scenario with double the duration, in case the container is needed for longer than planned.
 - **Forgetting follow-up costs.** Buying adds rust protection, a lock, foundation and possibly insurance; renting adds a deposit and damage on return. See [Care and rust protection](/en/ratgeber/container-pflege-und-rostschutz).
 - **Ignoring the permit question.** Whether placement and use are exempt from permits depends on location, duration and use – regardless of whether you buy or rent (see [Building permits](/en/ratgeber/container-baugenehmigung), German law).
 
