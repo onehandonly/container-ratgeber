@@ -6,7 +6,7 @@ category: "Praxis"
 icon: "lager"
 readingTime: 9
 published: 2026-10-05
-updated: 2026-10-05
+updated: 2026-12-11
 lead: "Ein Stahlcontainer ist auf dem Hof schnell aufgestellt – aber nicht für jedes Lagergut geeignet, und im Außenbereich entscheidet das Baurecht über den Betriebsbezug. Eine Entscheidungshilfe mit Rechenbeispiel und Checkliste."
 order: 115
 draft: false
@@ -47,7 +47,9 @@ Wenn es dennoch ein Container sein soll, helfen diese Maßnahmen:
 
 Der Innenraum eines 20-Fuß-Standardcontainers misst ca. 5,90 × 2,35 m, das sind rund 13,9 m² Grundfläche (5,90 × 2,35 = 13,87). Der High Cube hat bei gleicher Grundfläche mehr Höhe (ca. 2,70 statt 2,39 m).
 
-Planen Sie ein Regal-Teilelager, geht Fläche für Gänge verloren. Legen Sie auf beiden Längsseiten Regale mit 0,5 m Tiefe an, bleiben von 2,35 m Breite noch 2,35 − 1,00 = 1,35 m Gang. Die Regalfläche beträgt dann je Seite ca. 5,9 m Länge × 0,5 m Tiefe. Das ist ein Orientierungswert: Türbereich, Türflügel und Leuchten reduzieren die nutzbare Länge.
+Planen Sie ein Regal-Teilelager, geht Fläche für Gänge verloren. Legen Sie auf beiden Längsseiten Regale mit 0,5 m Tiefe an, bleiben von 2,35 m Breite noch 2,35 − 1,00 = 1,35 m Gang. Die Regalgrundfläche beträgt dann je Seite ca. 5,9 m × 0,5 m = 2,95 m², auf beiden Seiten zusammen rund 5,9 m² – bei Regalen mit mehreren Ebenen entsprechend mehr Lagerfläche. Das ist ein Orientierungswert: Türbereich, Türflügel und Leuchten reduzieren die nutzbare Länge.
+
+Auch für Paletten lässt sich rechnen. Eine Euro-Palette misst 1,2 × 0,8 m. Legt man sie mit der langen Seite in Containerlängsrichtung, passen in die Breite 2 Paletten (2,35 ÷ 0,8 ≈ 2,9) und in die Länge 4 (5,90 ÷ 1,2 ≈ 4,9), also 8 Paletten je Lage ohne Gang. Das ist eine rechnerische Obergrenze für den Standardcontainer mit 2,39 m Innenhöhe: Die hinteren Paletten sind nur nach Umräumen erreichbar, ein Stapler oder Hubwagen braucht Platz zum Rangieren, und die Bodenbelastung ist zu beachten (siehe [Container richtig beladen](/ratgeber/container-richtig-beladen)). Wer häufig an einzelne Paletten muss, nimmt weniger Paletten und lässt einen Gang.
 
 Wer nur gelegentlich Geräte abstellen will, plant dagegen keinen Gang, sondern nutzt die Türöffnung (ca. 2,34 m breit) als Ein- und Ausfahrt für kleine Geräte. Ob etwas hineinpasst, prüfen Sie am besten vorab mit den Maßen aus [Container-Größen und Maße](/ratgeber/container-groessen-und-masse): Die Türöffnung ist mit ca. 2,34 × 2,28 m (High Cube ca. 2,58 m Höhe) deutlich enger als die Außenmaße vermuten lassen. Ein Traktor mit Kabine passt meist nicht hinein. Wer Geräte ein- und ausfahren will, kann einen [Open-Side-Container](/container/open-side-container) in Betracht ziehen.
 
@@ -72,11 +74,12 @@ Ein Container als Verkaufsstelle für eigene Erzeugnisse ist verbreitet. Ob er b
 
 ## Gefahrstoffe, Kraftstoff und Dünger
 
-Hier gilt: nicht improvisieren. Wer Diesel, Öle, Pflanzenschutzmittel oder bestimmte Düngemittel lagert, unterliegt je nach Menge und Stoff Vorgaben aus dem Gefahrstoff-, Pflanzenschutz- und Wasserrecht. Beim Wasserrecht greifen das Wasserhaushaltsgesetz des Bundes, die Verordnung über Anlagen zum Umgang mit wassergefährdenden Stoffen und die Landeswassergesetze. Ein normaler Lagercontainer hat keine Auffangwanne, kein Lüftungs- und kein Brandschutzkonzept. Für solche Stoffe gibt es spezielle Ausführungen, siehe [Gefahrstoffcontainer](/container/gefahrstoffcontainer). Klären Sie Anforderungen vorab mit Landwirtschaftskammer bzw. Pflanzenschutzdienst, Wasserbehörde und Brandschutzdienststelle.
+Hier gilt: nicht improvisieren. Wer Diesel, Öle, Pflanzenschutzmittel oder bestimmte Düngemittel lagert, unterliegt je nach Menge und Stoff Vorgaben aus dem Gefahrstoff-, Pflanzenschutz- und Wasserrecht. Beim Wasserrecht greifen das Wasserhaushaltsgesetz des Bundes, die Verordnung über Anlagen zum Umgang mit wassergefährdenden Stoffen und die Landeswassergesetze. Ein normaler Lagercontainer hat keine Auffangwanne, kein Lüftungs- und kein Brandschutzkonzept. Für solche Stoffe gibt es spezielle Ausführungen, siehe [Gefahrstoffcontainer](/container/gefahrstoffcontainer). Klären Sie Anforderungen vorab mit Landwirtschaftskammer bzw. Pflanzenschutzdienst, Wasserbehörde und Brandschutzdienststelle. Das gilt auch für Akkus von Hofgeräten, E-Fahrzeugen oder Akku-Werkzeug, die im Container geladen oder gelagert werden sollen: Grundsätze dazu stehen in [Akkus und Gefahrstoffe im Container lagern](/ratgeber/container-akkus-gefahrstoffe-lagern).
 
 ## Aufstellung auf Feld und Hof
 
 - **Untergrund:** Auf weichem Boden sackt der Container ungleichmäßig ein. Die Türen klemmen, der Rahmen verzieht sich. Schotter und Punktfundamente sind der übliche Weg, siehe [Container-Fundament](/ratgeber/container-fundament).
+- **Lage zu Gewässern:** Bei Flächen in Bach- oder Flussnähe sind Hochwasser und Starkregen zu bedenken (Auftrieb, Unterspülung, Zugang), siehe [Container bei Hochwasser und Starkregen](/ratgeber/container-hochwasser-starkregen).
 - **Zufahrt:** Prüfen Sie, ob ein Lkw mit Kran oder Absetzkipper bis zum Standort kommt, und wie Boden und Tragfähigkeit der Zufahrt aussehen. Kosten und Technik: [Transport und Lieferkosten](/ratgeber/container-transport-lieferkosten).
 - **Versetzen mit eigenem Gerät:** Ein Container wird an den Eckbeschlägen oder mit Gabeltaschen und geeignetem Anschlagmittel gehoben, nicht mit improvisierten Ketten am Blech. Siehe [Container richtig anheben](/ratgeber/container-richtig-anheben).
 - **Diebstahl:** Abgelegene Standorte sind gefährdet. Hinweise gibt [Container sichern](/ratgeber/container-sichern-diebstahlschutz).

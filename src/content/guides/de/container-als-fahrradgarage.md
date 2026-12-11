@@ -6,7 +6,7 @@ category: "Praxis"
 icon: "lager"
 readingTime: 11
 published: 2026-10-03
-updated: 2026-10-03
+updated: 2026-12-11
 lead: "Ein 20-Fuß-Container fasst deutlich mehr Fahrräder, als man denkt – wenn man die Aufstellung plant. Mit Rechnung zu Stellplätzen und Kosten, Hinweisen zu Rampe, Lastenrad und E-Bike-Akkus und einer Checkliste vor der Bestellung."
 order: 114
 draft: false
@@ -47,16 +47,29 @@ Die Werte sind rechnerische Obergrenzen. Zeichnen Sie Ihre eigene Radflotte vor 
 
 ## Kosten pro Stellplatz
 
-Zur Orientierung ein Rechenbeispiel auf Basis der Preise in [Was kostet ein Container?](/ratgeber/was-kostet-ein-container): Ein gebrauchter 20-Fuß-Lagercontainer kostet ca. 1.500–3.000 €, die Anlieferung ca. 150–500 € pro Fahrt, die Kranstellung ca. 100–300 €. Zusammen sind das ca. 1.750–3.800 €, ohne Fundament, Rampe und Einbauten.
+Zur Orientierung ein Rechenbeispiel auf Basis der Preise in [Was kostet ein Container?](/ratgeber/was-kostet-ein-container) und der Transportspannen aus [Transportkosten und Lieferung](/ratgeber/container-transport-lieferkosten). Ein gebrauchter 20-Fuß-Lagercontainer kostet ca. 1.500–3.000 €. Für die einmalige Anlieferung im Nahbereich gibt es zwei Fälle:
 
-- Bei 6 Stellplätzen (Variante A): ca. 290–630 € je Platz.
-- Bei 12 Stellplätzen (angenommen, Variante B): ca. 145–315 € je Platz.
+| Fall | Fahrzeug | Anlieferung (eine Fahrt) | Container + Anlieferung |
+| --- | --- | --- | --- |
+| 1 | Abrollkipper (Hakenlift), stellt den Container ohne Kran ab | ca. 180–350 € | ca. 1.680–3.350 € |
+| 2 | Lkw mit Ladekran, präzises Absetzen | ca. 350–800 € | ca. 1.850–3.800 € |
+
+Beide Summen verstehen sich ohne Fundament, Rampe und Einbauten. Je Stellplatz ergibt das:
+
+| Stellplätze | Fall 1 (Hakenlift) | Fall 2 (Ladekran) |
+| --- | --- | --- |
+| 6 (Variante A) | ca. 280–558 € | ca. 308–633 € |
+| 12 (angenommen, Variante B) | ca. 140–279 € | ca. 154–316 € |
 
 Dazu kommen Einbauten (Halter, Beleuchtung, Schloss, Lüftung) und gegebenenfalls Fundament und Zugang. Die Beträge sind Orientierungswerte ohne Gewähr; auch Mietcontainer sind eine Option (siehe [Container kaufen oder mieten?](/ratgeber/container-kaufen-oder-mieten)).
 
+## Rechenbeispiel: Mehrfamilienhaus mit 12 Wohnungen
+
+Angenommen, das Haus hat 12 Wohnungen und die Bewohner wünschen im Schnitt 1,5 Räder je Wohnung, also 12 × 1,5 = 18 Räder (Annahme, keine Statistik). Mit Variante A (6 Plätze je Container) wären dafür drei Container nötig. Variante B bietet bis zu etwa 24 Plätze und löst den Bedarf mit einem Container, erfordert aber, dass Bewohner ihre Räder – auch E-Bikes mit ca. 25 kg – anheben oder einen Halter mit Hubhilfe nutzen. Die Kosten für Container und Anlieferung je Rad (Spanne beider Fälle oben, ohne Einbauten): 1.680 € ÷ 18 ≈ 93 € bis 3.800 € ÷ 18 ≈ 211 €, also ca. 93–211 €. Wer mehrere ältere Bewohner oder Familien mit schweren Rädern im Haus hat, plant besser eine Mischung aus Variante A und B oder einen zweiten Container, statt die Obergrenze auszureizen. Die Frage, wer den Container aufstellen darf und wer haftet, regelt die Eigentümergemeinschaft oder der Vermieter (siehe Abschnitt Rechtliche Fragen).
+
 ## Zugang: Schwelle, Rampe, Tür
 
-Der Boden eines Containers liegt konstruktionsbedingt etwas über dem Untergrund; je nach Fundament ergibt sich eine Schwelle von grob 10–20 cm, die Sie überwinden müssen. Mit einer Rampe von etwa 10 % Steigung braucht eine Schwelle von 15 cm rund 1,5 m Rampenlänge (0,15 m ÷ 0,10). Bei höheren Aufstellungen wird die Rampe entsprechend länger. Wer eine barrierearme Nutzung braucht, plant sie mit.
+Der Boden eines Containers liegt konstruktionsbedingt etwas über dem Untergrund; je nach Fundament ergibt sich eine Schwelle von grob 10–20 cm, die Sie überwinden müssen. Mit einer Rampe von etwa 10 % Steigung braucht eine Schwelle von 15 cm rund 1,5 m Rampenlänge (0,15 m ÷ 0,10); das ist mit Fahrrädern gut machbar, für Rollstuhl oder Kinderwagen aber steil. Für barrierefreie Zugänge sind flachere Neigungen üblich (die einschlägige Norm nennt für Rampen in der Regel 6 %); bei 6 % ergibt sich für dieselbe Schwelle 0,15 m ÷ 0,06 = 2,5 m Rampenlänge. Bei höheren Aufstellungen wird die Rampe entsprechend länger. Ob eine Barrierefreiheit verlangt wird, hängt von Nutzung und Landesrecht ab.
 
 Der Containerboden besteht aus Holzwerkstoff oder Hartholz und kann bei Nässe rutschen. Gebrauchte Böden können imprägniert sein; Hinweise dazu stehen in [Container-Boden sanieren](/ratgeber/container-boden-sanieren-austauschen). Eine rutschhemmende Auflage – zum Beispiel Gitterrost-Matten – hilft und schützt den Boden vor Reifenabrieb und Schmutz.
 
@@ -64,7 +77,7 @@ Zur Tür: Bei der Standard-Doppelflügeltür lassen sich die Flügel meist weit 
 
 ## E-Bike-Akkus: Laden, Lagern, Brandschutz
 
-Heute stehen in Fahrradgaragen fast immer E-Bikes. Das macht den Akku zum Sicherheitsthema. Einige Grundsätze, die sich aus den üblichen Herstellerhinweisen ableiten:
+Heute stehen in Fahrradgaragen häufig E-Bikes. Das macht den Akku zum Sicherheitsthema; ausführlicher behandelt es [Akkus und Gefahrstoffe im Container lagern](/ratgeber/container-akkus-gefahrstoffe-lagern). Einige Grundsätze, die sich aus den üblichen Herstellerhinweisen ableiten:
 
 - **Nicht unbeaufsichtigt laden**, nur mit dem zum Akku gehörenden Original-Ladegerät und an geprüften Steckdosen.
 - **Temperatur beachten.** Ein Container ohne Dämmung kann sich im Sommer stark aufheizen und im Winter stark auskühlen. Herstellerangaben zur zulässigen Lager- und Ladetemperatur gehören ausdrücklich zur Planung; manche Hersteller raten, Akkus im Gebäude zu laden und aufzubewahren.
@@ -103,4 +116,4 @@ Dieser Beitrag ist eine allgemeine Orientierung und keine Rechts- oder Brandschu
 
 ## Fazit
 
-Ein 20-Fuß-Container fasst je nach Aufstellung rund 6 bis etwa 24 Fahrräder – die Zahl hängt weniger vom Container als von Rädern, Haltern und Rangierraum ab. Wirtschaftlich liegt er mit ca. 145–630 € je Stellplatz im überschaubaren Bereich, solange kein aufwendiger Ausbau dazukommt. Entscheidend sind drei Dinge: ein Zugang ohne Kraftakt, ein durchdachtes Akku-Konzept und ein Standort, der baurechtlich geklärt ist.
+Ein 20-Fuß-Container fasst je nach Aufstellung rund 6 bis etwa 24 Fahrräder – die Zahl hängt weniger vom Container als von Rädern, Haltern und Rangierraum ab. Wirtschaftlich liegt er bei Anschaffung und einmaliger Anlieferung mit ca. 140–633 € je Stellplatz (je nach Variante und Fahrzeug) im überschaubaren Bereich, solange kein aufwendiger Ausbau dazukommt. Entscheidend sind drei Dinge: ein Zugang ohne Kraftakt, ein durchdachtes Akku-Konzept und ein Standort, der baurechtlich geklärt ist.

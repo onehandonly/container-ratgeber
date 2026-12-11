@@ -6,7 +6,7 @@ category: "Practice"
 icon: "lager"
 readingTime: 9
 published: 2026-10-05
-updated: 2026-10-05
+updated: 2026-12-11
 lead: "A steel container is quickly delivered to the farm – but it is not suitable for every kind of stored good, and in the outer zone planning law turns on the link to the farm business. A decision aid with a worked example and a checklist (German legal situation)."
 order: 115
 draft: false
@@ -47,7 +47,9 @@ If it has to be a container, these measures help:
 
 The interior of a standard 20 ft container measures approx. 5.90 × 2.35 m, around 13.9 m² of floor area (5.90 × 2.35 = 13.87). The high cube has the same floor area but more height (approx. 2.70 instead of 2.39 m).
 
-If you plan a shelved parts store, floor area is lost to aisles. With 0.5 m deep shelves on both long sides, 2.35 − 1.00 = 1.35 m of aisle remains. The shelving per side is then about 5.9 m long × 0.5 m deep. That is a guide figure: the door area, the door leaves and light fittings reduce the usable length.
+If you plan a shelved parts store, floor area is lost to aisles. With 0.5 m deep shelves on both long sides, 2.35 − 1.00 = 1.35 m of aisle remains. The shelf footprint is then about 5.9 m × 0.5 m = 2.95 m² per side, around 5.9 m² on both sides together – correspondingly more storage area with multi-level shelving. That is a guide figure: the door area, the door leaves and light fittings reduce the usable length.
+
+Pallets can be calculated too. A Euro pallet measures 1.2 × 0.8 m. Placed with the long side along the container, 2 pallets fit across the width (2.35 ÷ 0.8 ≈ 2.9) and 4 along the length (5.90 ÷ 1.2 ≈ 4.9), i.e. 8 pallets per layer without an aisle. That is a theoretical upper limit for the standard container with 2.39 m internal height: the rear pallets can only be reached after moving others, a forklift or pallet truck needs room to manoeuvre, and the floor load must be respected (see [Loading a container correctly](/en/ratgeber/container-richtig-beladen)). If you often need single pallets, take fewer pallets and leave an aisle.
 
 If you only want to park equipment now and then, you plan no aisle but use the door opening (approx. 2.34 m wide) as the way in and out for small machines. Check beforehand whether something fits, using the dimensions in [Container sizes and dimensions](/en/ratgeber/container-groessen-und-masse): the door opening, at approx. 2.34 × 2.28 m (high cube approx. 2.58 m high), is considerably tighter than the external dimensions suggest. A tractor with a cab will usually not fit. If you want to drive equipment in and out, consider an [open-side container](/en/container/open-side-container).
 
@@ -72,11 +74,12 @@ A container as a point of sale for your own produce is common. Whether it counts
 
 ## Hazardous substances, fuel and fertiliser
 
-Here the rule is: do not improvise. Anyone storing diesel, oils, plant protection products or certain fertilisers is subject, depending on quantity and substance, to hazardous-substances, plant-protection and water law. For water law, the Federal Water Resources Act, the ordinance on facilities handling water-polluting substances and the state water acts apply. An ordinary storage container has no drip tray, no ventilation concept and no fire-protection concept. Special designs exist for such substances, see [hazardous-goods containers](/en/container/gefahrstoffcontainer). Clarify the requirements beforehand with the agricultural chamber or plant protection service, the water authority and the fire protection authority.
+Here the rule is: do not improvise. Anyone storing diesel, oils, plant protection products or certain fertilisers is subject, depending on quantity and substance, to hazardous-substances, plant-protection and water law. For water law, the Federal Water Resources Act, the ordinance on facilities handling water-polluting substances and the state water acts apply. An ordinary storage container has no drip tray, no ventilation concept and no fire-protection concept. Special designs exist for such substances, see [hazardous-goods containers](/en/container/gefahrstoffcontainer). Clarify the requirements beforehand with the agricultural chamber or plant protection service, the water authority and the fire protection authority. The same applies to batteries of farm equipment, electric vehicles or cordless tools that are to be charged or stored in the container; principles are in [Storing batteries and hazardous substances in a container](/en/ratgeber/container-akkus-gefahrstoffe-lagern).
 
 ## Siting in the field and farmyard
 
 - **Ground:** on soft ground the container settles unevenly. Doors jam and the frame distorts. Gravel and pad footings are the usual answer, see [Container foundation](/en/ratgeber/container-fundament).
+- **Proximity to water:** for land near streams or rivers, consider flooding and heavy rain (buoyancy, undermining, access), see [Containers in flood and heavy-rain areas](/en/ratgeber/container-hochwasser-starkregen).
 - **Access:** check whether a lorry with a crane or a tilting hook loader can reach the site, and what the ground and load-bearing capacity of the approach are like. Costs and technique: [Transport and delivery costs](/en/ratgeber/container-transport-lieferkosten).
 - **Moving with your own equipment:** a container is lifted by the corner fittings or with fork pockets and suitable lifting gear, not with improvised chains on the sheet metal. See [Lifting a container correctly](/en/ratgeber/container-richtig-anheben).
 - **Theft:** remote sites are at risk. Advice in [Securing a container](/en/ratgeber/container-sichern-diebstahlschutz).

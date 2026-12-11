@@ -6,7 +6,7 @@ category: "Practice"
 icon: "lager"
 readingTime: 11
 published: 2026-10-03
-updated: 2026-10-03
+updated: 2026-12-11
 lead: "A 20 ft container holds considerably more bicycles than you might think – if you plan the layout. With calculations for spaces and costs, notes on ramps, cargo bikes and e-bike batteries, and a checklist before you order."
 order: 114
 draft: false
@@ -47,16 +47,29 @@ The figures are theoretical upper limits. Draw your own fleet to scale before or
 
 ## Cost per space
 
-A worked example for orientation, based on the prices in [What does a container cost?](/en/ratgeber/was-kostet-ein-container): a used 20 ft storage container costs approx. €1,500–3,000, delivery approx. €150–500 per trip, crane placement approx. €100–300. Together that is approx. €1,750–3,800, excluding foundation, ramp and fittings.
+A worked example for orientation, based on the prices in [What does a container cost?](/en/ratgeber/was-kostet-ein-container) and the transport ranges from [Container transport and delivery costs](/en/ratgeber/container-transport-lieferkosten). A used 20 ft storage container costs approx. €1,500–3,000. For the one-off local delivery there are two cases:
 
-- With 6 spaces (layout A): approx. €290–630 per space.
-- With 12 spaces (assumed, layout B): approx. €145–315 per space.
+| Case | Vehicle | Delivery (one trip) | Container + delivery |
+| --- | --- | --- | --- |
+| 1 | Hook-lift lorry, sets the container down without a crane | approx. €180–350 | approx. €1,680–3,350 |
+| 2 | Lorry with loader crane, precise placement | approx. €350–800 | approx. €1,850–3,800 |
+
+Both totals exclude foundation, ramp and fittings. Per space this gives:
+
+| Spaces | Case 1 (hook lift) | Case 2 (loader crane) |
+| --- | --- | --- |
+| 6 (layout A) | approx. €280–558 | approx. €308–633 |
+| 12 (assumed, layout B) | approx. €140–279 | approx. €154–316 |
 
 Add fittings (mounts, lighting, lock, ventilation) and, where needed, foundation and access. The amounts are orientation values without guarantee; rented containers are an option too (see [Buy or rent a container?](/en/ratgeber/container-kaufen-oder-mieten)).
 
+## Worked example: block of 12 flats
+
+Assume the building has 12 flats and residents want 1.5 bikes per flat on average, i.e. 12 × 1.5 = 18 bikes (an assumption, not a statistic). With layout A (6 spaces per container) that takes three containers. Layout B offers up to about 24 spaces and covers the demand with one container, but residents must lift their bikes – e-bikes weigh about 25 kg – or use a mount with a lifting aid. Container and delivery cost per bike (range of both cases above, excluding fittings): €1,680 ÷ 18 ≈ €93 up to €3,800 ÷ 18 ≈ €211, so approx. €93–211. If the building has several elderly residents or families with heavy bikes, plan a mix of layouts A and B or a second container rather than using the upper limit. Who may place the container and who is liable is decided by the owners' association or the landlord (see the section on legal questions).
+
 ## Access: threshold, ramp, door
 
-By design the container floor sits slightly above the ground; depending on the foundation you get a threshold of roughly 10–20 cm to overcome. With a ramp of about 10 % gradient, a 15 cm threshold needs about 1.5 m of ramp (0.15 m ÷ 0.10). For higher installations the ramp gets longer. If you need step-free use, plan for it.
+By design the container floor sits slightly above the ground; depending on the foundation you get a threshold of roughly 10–20 cm to overcome. With a ramp of about 10 % gradient, a 15 cm threshold needs about 1.5 m of ramp (0.15 m ÷ 0.10); that is manageable with bicycles but steep for wheelchairs or prams. For step-free access, flatter gradients are usual (the relevant German standard generally gives 6 % for ramps); at 6 % the same threshold needs 0.15 m ÷ 0.06 = 2.5 m of ramp. For higher installations the ramp gets longer. Whether step-free access is required depends on use and state law.
 
 The container floor is made of wood-based board or hardwood and can be slippery when wet. Used floors may be treated with preservatives; see [Repairing a container floor](/en/ratgeber/container-boden-sanieren-austauschen). A non-slip covering – for example grid mats – helps and protects the floor from tyre wear and dirt.
 
@@ -64,7 +77,7 @@ On the door: with the standard double door, the leaves can usually be opened wid
 
 ## E-bike batteries: charging, storing, fire safety
 
-Bicycle garages today nearly always hold e-bikes, which makes the battery a safety topic. Some principles that follow from typical manufacturer guidance:
+Bicycle garages today often hold e-bikes, which makes the battery a safety topic; [Storing batteries and hazardous substances in a container](/en/ratgeber/container-akkus-gefahrstoffe-lagern) covers it in more depth. Some principles that follow from typical manufacturer guidance:
 
 - **Do not charge unattended**, use only the charger belonging to the battery and tested sockets.
 - **Mind the temperature.** An uninsulated container can heat up strongly in summer and cool down strongly in winter. The manufacturer's limits for storage and charging temperature are part of the planning; some manufacturers advise charging and storing batteries inside a building.
@@ -103,4 +116,4 @@ This article is general orientation and not legal or fire-safety advice. The dim
 
 ## Conclusion
 
-Depending on layout, a 20 ft container holds roughly 6 to about 24 bicycles – the number depends less on the container than on bikes, mounts and room to manoeuvre. At about €145–630 per space it is economically manageable as long as no elaborate fit-out is added. Three things matter: access without a struggle, a thought-through battery concept and a site that has been cleared under building law.
+Depending on layout, a 20 ft container holds roughly 6 to about 24 bicycles – the number depends less on the container than on bikes, mounts and room to manoeuvre. At about €140–633 per space for purchase and one-off delivery (depending on layout and vehicle) it is economically manageable as long as no elaborate fit-out is added. Three things matter: access without a struggle, a thought-through battery concept and a site that has been cleared under building law.
