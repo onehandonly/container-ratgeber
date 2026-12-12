@@ -4,9 +4,9 @@ description: "How to keep a container in good condition long term: causes of rus
 lang: "en"
 category: "Practice"
 icon: "lager"
-readingTime: 8
+readingTime: 9
 published: 2026-08-01
-updated: 2026-10-06
+updated: 2026-12-12
 lead: "Steel containers are robust but not maintenance-free. With the right care you significantly extend their service life and prevent rust-through."
 order: 100
 draft: false
@@ -49,7 +49,30 @@ If you discover a rust spot, you should act promptly. Smaller spots can easily b
 2. **Prime / rust protection:** Apply a rust-protection primer, for example zinc- or synthetic-resin-based. The primer isolates the steel from oxygen and moisture and is the decisive layer against renewed corrosion.
 3. **Paint:** Once the primer has dried, apply a weatherproof top coat, ideally in two thin layers. It protects the primer mechanically and against UV radiation. Use compatible products from a single coating system.
 
+Which coating system suits a full recoat is covered in [Painting a container: coating system](/en/ratgeber/container-streichen-beschichtungssystem).
+
 For large-area rust-through, affected load-bearing corners or holes in the floor, a proper welding repair is required. Here you should call in a specialist, as structural safety is affected. For the floor see [Repairing or replacing a container floor](/en/ratgeber/container-boden-sanieren-austauschen).
+
+## Rust from inside: condensation, leak or stored goods?
+
+Rust inside the container has different causes from rust outside. The table helps narrow down the cause before you paint – otherwise the rust returns.
+
+| Finding inside | Likely cause | Check / action |
+| --- | --- | --- |
+| Drips and rust spots mainly on the ceiling, especially after cold nights | Condensation: warm, humid air meets cold steel | Improve ventilation, remove moisture sources (wet stored goods, ground contact); see [Ventilating a container](/en/ratgeber/container-belueftung) |
+| Wet streaks or rust concentrated at a seam, corner or under a dent in the roof | Water ingress (leak) | Check from outside in rain or with a garden hose; seal roof and seams, see [Container roof](/en/ratgeber/container-dach-abdichten-dachlast) |
+| Rust and damp at the lower wall edge, swollen floor at the edge | Water from below: splashing, waterlogging, ground contact | Correct base and siting, check the floor, see [Container foundations](/en/ratgeber/container-fundament) and [Repairing or replacing the floor](/en/ratgeber/container-boden-sanieren-austauschen) |
+| Rust patches near particular stored goods | Aggressive or damp substances (e.g. fertiliser, salt, cleaning agents) | Separate or repackage the goods, treat and coat the area |
+
+In winter the condensation problem gets worse because the steel cools down more; see [Containers in winter](/en/ratgeber/container-im-winter) for details.
+
+## Special locations
+
+The recommended inspection rhythm is a starting point. In some locations you should look more often:
+
+- **Near the coast and with road salt:** Salt accelerates corrosion considerably. Rinse salt-laden surfaces with clean water now and then and check for paint damage earlier than usual.
+- **Under trees and in shade:** Leaves, resin and permanently damp surfaces dry poorly. Clean roof and frame more often.
+- **Areas close to the ground:** Splashing water, tall grass and ground contact keep the lower edges damp. Keep vegetation back and maintain clearance from the ground.
 
 ## Prevention
 
@@ -100,6 +123,8 @@ The outer surface (without floor) of a 20 ft container can be estimated from the
 
 The corrugated profile enlarges the area actually to be painted compared with this flat calculation; an allowance of roughly 20–30% is a reasonable rough assumption, i.e. about 70–76 m². With an assumed coverage of 6–10 m² per litre per coat and two top coats, that gives roughly 14–25 litres. You will also need primer for rust spots and abrasives. The coverage stated in the product's technical data sheet is always what counts; surface roughness and application change consumption considerably.
 
+For a sense of cost: the guide [Painting a container: coating system](/en/ratgeber/container-streichen-beschichtungssystem) calculates, for the same container type, material costs of about €60–225 (roof only) to about €250–890 (whole surface, fully primed). These are calculation assumptions excluding labour, scaffolding or equipment, not market prices. A rust spot touched up in good time costs only a fraction of that.
+
 ## Checklist for the six-monthly inspection
 
 - Roof: puddles, dents, rust spots, leaves in the corrugations
@@ -114,7 +139,7 @@ The corrugated profile enlarges the area actually to be painted compared with th
 
 A well-maintained steel container easily reaches 20 to 30 years or more in stationary use. What matters is not the age but the condition of the frame, floor and coating. Neglected containers with standing water and open rust spots, on the other hand, can rust through after just a few years. The effort for care is small compared to the value it preserves.
 
-If you are considering a purchase anyway, it pays to look closely at condition and prior damage before buying. You can read what to watch out for in the guide [Buying a used container](/en/ratgeber/gebrauchten-container-kaufen).
+If you are considering a purchase anyway, it pays to look closely at condition and prior damage before buying. You can read what to watch out for in the guide [Buying a used container](/en/ratgeber/gebrauchten-container-kaufen); a template for the condition check is in [Inspection and test report](/en/ratgeber/container-besichtigung-pruefprotokoll).
 
 **More on the roof:** How to tell a leak from condensation, which waterproofing suits which case and what the roof can carry is covered in [Container roof: load capacity, drainage and waterproofing](/en/ratgeber/container-dach-abdichten-dachlast).
 

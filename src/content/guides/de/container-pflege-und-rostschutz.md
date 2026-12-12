@@ -4,9 +4,9 @@ description: "So halten Sie einen Container langfristig instand: Ursachen für R
 lang: "de"
 category: "Praxis"
 icon: "lager"
-readingTime: 8
+readingTime: 9
 published: 2026-08-01
-updated: 2026-10-06
+updated: 2026-12-12
 lead: "Stahlcontainer sind robust, aber nicht wartungsfrei. Mit der richtigen Pflege verlängern Sie die Lebensdauer deutlich und verhindern Durchrostung."
 order: 100
 draft: false
@@ -49,7 +49,30 @@ Entdecken Sie eine Roststelle, sollten Sie zeitnah handeln. Kleinere Stellen las
 2. **Grundieren / Rostschutz:** Tragen Sie eine Rostschutzgrundierung auf, etwa auf Zink- oder Kunstharzbasis. Die Grundierung isoliert den Stahl von Sauerstoff und Feuchtigkeit und ist die entscheidende Schicht gegen erneute Korrosion.
 3. **Lackieren:** Nach dem Durchtrocknen der Grundierung folgt ein wetterfester Decklack, idealerweise in zwei dünnen Schichten. Er schützt die Grundierung mechanisch und vor UV-Strahlung. Achten Sie auf passende, miteinander verträgliche Produkte eines Systems.
 
+Welches Beschichtungssystem für eine Gesamtbeschichtung passt, steht im Ratgeber [Container streichen: Beschichtungssystem](/ratgeber/container-streichen-beschichtungssystem).
+
 Bei großflächiger Durchrostung, betroffenen tragenden Ecken oder Löchern im Boden ist eine fachgerechte Schweißreparatur nötig. Hier sollten Sie einen Betrieb hinzuziehen, da die statische Sicherheit betroffen ist. Zum Boden siehe [Container-Boden sanieren oder austauschen](/ratgeber/container-boden-sanieren-austauschen).
+
+## Rost von innen: Kondensat, Leck oder Lagergut?
+
+Rost im Innenraum hat andere Ursachen als Rost außen. Die Tabelle hilft, die Ursache einzugrenzen, bevor Sie lackieren – sonst kehrt der Rost zurück.
+
+| Befund im Innenraum | Wahrscheinliche Ursache | Prüfen / Maßnahme |
+| --- | --- | --- |
+| Tropfen und Rostpunkte vor allem an der Decke, besonders nach kalten Nächten | Kondensat: warme, feuchte Luft trifft auf kalten Stahl | Belüftung verbessern, Feuchtequelle (nasses Lagergut, Erdkontakt) beseitigen; siehe [Container belüften](/ratgeber/container-belueftung) |
+| Nasse Streifen oder Rost konzentriert an einer Naht, einer Ecke oder unter einer Beule im Dach | Eindringendes Wasser (Leck) | Von außen bei Regen oder mit dem Gartenschlauch prüfen; Dach und Nähte abdichten, siehe [Containerdach](/ratgeber/container-dach-abdichten-dachlast) |
+| Rost und Feuchte am unteren Wandrand, aufgequollener Boden am Rand | Wasser von unten: Spritzwasser, Staunässe, Erdkontakt | Untergrund und Aufstellung korrigieren, Boden prüfen, siehe [Container-Fundament](/ratgeber/container-fundament) und [Boden sanieren](/ratgeber/container-boden-sanieren-austauschen) |
+| Rostflecken im Umfeld bestimmter Lagergüter | Aggressive oder feuchte Stoffe (z. B. Dünger, Salz, Reinigungsmittel) | Lagergut trennen oder anders verpacken, Stelle behandeln und beschichten |
+
+Im Winter verschärft sich das Kondensatproblem, weil der Stahl stärker auskühlt; Hinweise dazu im Ratgeber [Container im Winter](/ratgeber/container-im-winter).
+
+## Besondere Standorte
+
+Der empfohlene Kontrollrhythmus ist ein Ausgangswert. An manchen Standorten sollten Sie häufiger hinsehen:
+
+- **Küstennähe und Streusalz:** Salz beschleunigt die Korrosion deutlich. Spülen Sie salzbelastete Flächen gelegentlich mit klarem Wasser ab und kontrollieren Sie Lackschäden früher als im Normalfall.
+- **Unter Bäumen und in Schattenlagen:** Laub, Harz und dauerhaft feuchte Flächen trocknen schlecht ab. Dach und Rahmen häufiger reinigen.
+- **Bodennahe Bereiche:** Spritzwasser, hohes Gras und Erdkontakt halten die unteren Kanten feucht. Halten Sie Bewuchs zurück und sorgen Sie für Abstand zum Boden.
 
 ## Vorbeugung
 
@@ -100,6 +123,8 @@ Die Außenfläche (ohne Boden) eines 20-Fuß-Containers lässt sich aus den Auß
 
 Das Wellblechprofil vergrößert die tatsächlich zu streichende Fläche gegenüber dieser glatten Rechnung; ein Aufschlag von etwa 20–30 % ist als grobe Annahme realistisch, also rund 70–76 m². Bei einem angenommenen Ergiebigkeitswert von 6–10 m² je Liter und Schicht und zwei Schichten Decklack ergibt das rechnerisch etwa 14–25 Liter. Zusätzlich benötigen Sie Grundierung für Roststellen und Schleifmittel. Verbindlich ist immer die Ergiebigkeitsangabe im technischen Datenblatt des gewählten Produkts; Rauigkeit und Verarbeitung verändern den Verbrauch deutlich.
 
+Zur Einordnung der Kosten: Der Ratgeber [Container streichen: Beschichtungssystem](/ratgeber/container-streichen-beschichtungssystem) rechnet für denselben Containertyp mit Materialkosten von ca. 60–225 € (nur Dach) bis ca. 250–890 € (Gesamtfläche, vollflächig grundiert). Das sind Rechenannahmen ohne Arbeitszeit, Gerüst oder Gerät, keine Marktpreise. Eine rechtzeitig ausgebesserte Roststelle kostet dagegen nur einen Bruchteil davon.
+
 ## Checkliste für die halbjährliche Kontrolle
 
 - Dach: Pfützen, Beulen, Roststellen, Laub in den Vertiefungen
@@ -114,7 +139,7 @@ Das Wellblechprofil vergrößert die tatsächlich zu streichende Fläche gegenü
 
 Ein gepflegter Stahlcontainer erreicht im stationären Einsatz problemlos 20 bis 30 Jahre und mehr. Entscheidend ist nicht das Alter, sondern der Zustand von Rahmen, Boden und Beschichtung. Vernachlässigte Container mit stehendem Wasser und offenen Roststellen können dagegen schon nach wenigen Jahren durchrosten. Die genannten Jahre sind Orientierungswerte ohne Gewähr; Standort, Klima, Nutzung und Beschichtung bestimmen den Verlauf. Der Aufwand für Pflege ist gering im Verhältnis zum Werterhalt.
 
-Wenn Sie ohnehin über eine Anschaffung nachdenken, lohnt sich vor dem Kauf ein Blick auf Zustand und Vorschäden. Worauf Sie dabei achten sollten, lesen Sie im Ratgeber [Gebrauchten Container kaufen](/ratgeber/gebrauchten-container-kaufen).
+Wenn Sie ohnehin über eine Anschaffung nachdenken, lohnt sich vor dem Kauf ein Blick auf Zustand und Vorschäden. Worauf Sie dabei achten sollten, lesen Sie im Ratgeber [Gebrauchten Container kaufen](/ratgeber/gebrauchten-container-kaufen); eine Vorlage für die Zustandsprüfung bietet [Besichtigung und Prüfprotokoll](/ratgeber/container-besichtigung-pruefprotokoll).
 
 **Vertiefung zum Dach:** Wie Sie Leck und Kondensat unterscheiden, welche Abdichtung passt und was das Dach tragen darf, steht im Ratgeber [Containerdach: Dachlast, Wasserführung und Abdichten](/ratgeber/container-dach-abdichten-dachlast).
 
