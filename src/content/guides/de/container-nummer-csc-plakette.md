@@ -6,7 +6,7 @@ category: "Grundlagen"
 icon: "checklist"
 readingTime: 10
 published: 2026-09-25
-updated: 2026-09-25
+updated: 2026-12-13
 lead: "Jeder Seecontainer trägt eine Art Ausweis: Nummer, Typcode und Zulassungsplakette. Wer sie lesen kann, erkennt beim Gebrauchtkauf in zwei Minuten, ob Angebot und Container zusammenpassen."
 order: 18
 draft: false
@@ -83,7 +83,24 @@ Durchgerechnet am Beispiel **CSQU 305438**:
 
 6.185 geteilt durch 11 ergibt 562 Rest **3**. Die vollständige Nummer lautet also **CSQU 305438 3** – und genau diese 3 muss rechts neben der Seriennummer am Container stehen.
 
+**Zweites Beispiel mit Rest 10.** Die Sonderregel greift selten, daher ein erfundenes Beispiel zur Übung: **ABCU 000007**. Die Werte lauten A = 10, B = 12, C = 13, U = 32; die Nullen tragen nichts bei, die letzte 7 steht an Stelle 10 mit Faktor 512.
+
+| Zeichen | Wert | Faktor | Produkt |
+| --- | --- | --- | --- |
+| A | 10 | 1 | 10 |
+| B | 12 | 2 | 24 |
+| C | 13 | 4 | 52 |
+| U | 32 | 8 | 256 |
+| 0 (4 Stellen) | 0 | 16–128 | 0 |
+| 0 | 0 | 256 | 0 |
+| 7 | 7 | 512 | 3.584 |
+| **Summe** | | | **3.926** |
+
+3.926 geteilt durch 11 ergibt 356 Rest 10. Die Prüfziffer lautet daher **0** – nicht 10, denn es gibt nur eine Stelle. Wer bei „Rest 10" eine Zehn oder einen Fehler notiert, hat sich nur an dieser Sonderregel verrechnet.
+
 **Was Ihnen das beim Kauf bringt:** Stimmt die Prüfziffer nicht, ist entweder die Nummer im Angebot falsch abgetippt oder sie existiert so nicht. Beides ist ein Grund, nachzufragen, bevor Geld fließt. Fordern Sie beim Gebrauchtkauf immer ein Foto, auf dem die Nummer des konkreten Containers lesbar ist, und rechnen Sie sie nach. Mehr zur Prüfung vor dem Kauf im Beitrag [Gebrauchten Container kaufen](/ratgeber/gebrauchten-container-kaufen).
+
+**Die Grenzen der Prüfziffer.** Eine korrekte Prüfziffer beweist nur, dass die Nummer formal stimmig ist – nicht, dass der Container existiert, Ihnen angeboten werden darf oder zum Foto passt. Da es elf mögliche Reste gibt, passt außerdem eine zufällig erfundene Nummer mit einer Wahrscheinlichkeit von rund 1 zu 11 formal trotzdem. Ein Betrüger kann zudem die Nummer eines echten Containers verwenden. Die Rechnung ersetzt deshalb weder die Besichtigung noch die Prüfung des Anbieters; Hinweise dazu finden Sie unter [Fake-Containerhändler und Vorkasse-Betrug](/ratgeber/fake-containerhaendler-vorkasse-betrug) und in der [Besichtigungs- und Prüfliste](/ratgeber/container-besichtigung-pruefprotokoll).
 
 ## Der Größen- und Typcode
 
@@ -152,6 +169,18 @@ Die wichtigsten Angaben darauf:
 
 **Der Prüfstatus** ist nur relevant, wenn der Container tatsächlich noch auf See oder im internationalen Verkehr eingesetzt werden soll. Nach dem Übereinkommen muss ein Container regelmäßig untersucht werden: die erste Prüfung spätestens fünf Jahre nach Herstellung, danach in Abständen von höchstens 30 Monaten. Alternativ kann der Eigentümer an einem genehmigten fortlaufenden Prüfprogramm teilnehmen, erkennbar am Vermerk **ACEP** auf der Plakette.
 
+## Gewichtsangaben: Tara, Nutzlast, Bruttogewicht
+
+An der Tür stehen neben der Plakette meist weitere Gewichtsangaben, in der Regel in kg und in lb. Verwechselt werden sie häufig – auch in Angeboten:
+
+| Angabe | Bedeutung | Richtwert 20 Fuß | Richtwert 40 Fuß |
+| --- | --- | --- | --- |
+| Tara | Leergewicht des Containers | ca. 2.200–2.300 kg | ca. 3.700–3.800 kg |
+| Nutzlast (Payload) | maximale Zuladung | ca. 28.000 kg | ca. 26.500 kg |
+| Max. Bruttogewicht | Tara plus Ladung | ca. 30.480 kg | ca. 30.480 kg |
+
+Das Bruttogewicht ist die Obergrenze für Container und Ladung zusammen; die Nutzlast ist nur der Anteil für die Ladung. Wer „30 Tonnen Zuladung" liest, hat Bruttogewicht und Nutzlast verwechselt. Für Kran, Lkw und Untergrund zählt das **tatsächliche** Gewicht – bei einem leeren 20-Fuß-Container also die Tara, bei einem beladenen Container Tara plus Inhalt. Die Werte sind Richtwerte; verbindlich sind die Angaben am konkreten Container. Zur Hebe- und Ladungssicherung siehe [Container richtig beladen](/ratgeber/container-richtig-beladen) und [Container transportieren](/ratgeber/container-transportieren).
+
 ## Was das für Ihre Kaufentscheidung bedeutet
 
 Für die allermeisten Käufer in Deutschland ist die CSC-Zulassung ohne Bedeutung. Ein Container, der als Lager, Werkstatt oder Gartenhaus stationär auf einem Grundstück steht, braucht keine gültige Plakette. Das ist der Grund, warum die Zustandsklasse „wind- und wasserdicht" günstiger ist als „Cargo Worthy": Der Container ist dicht, aber nicht mehr für den Seetransport zertifiziert.
@@ -172,7 +201,7 @@ Wenn Sie einen Container besichtigen oder Fotos anfordern, prüfen Sie diese fü
 
 1. **Nummer vollständig und lesbar?** Elf Zeichen, Position vier ist U, J oder Z.
 2. **Prüfziffer nachgerechnet?** Stimmt sie, ist die Nummer zumindest formal korrekt.
-3. **Nummer überall gleich?** Stirnseite, Längsseite und Plakette sollten dieselbe Nummer zeigen. Abweichungen deuten auf einen umlackierten oder aus Teilen zusammengesetzten Container hin.
+3. **Nummer überall gleich?** Stirnseite, Längsseite, Dach und Plakette sollten dieselbe Nummer zeigen. Abweichungen sind ein Grund zur Nachfrage: Mögliche Ursachen reichen von Übermalung oder Tippfehlern bis zu einem Container, der nicht dem Angebot entspricht.
 4. **Typcode passt zum Angebot?** Insbesondere High Cube (5 an zweiter Stelle) gegen Standardhöhe (2).
 5. **Herstellungsdatum auf der Plakette?** Das ist das tatsächliche Alter – vergleichen Sie es mit der Angabe im Angebot.
 
@@ -184,6 +213,6 @@ Fehlen Nummer oder Plakette ganz, ist das nicht automatisch ein Ausschlusskriter
 
 ## Fazit
 
-Container-Nummer, Typcode und CSC-Plakette sind der Ausweis eines Seecontainers, und sie lassen sich ohne Fachkenntnis lesen. Mit der Prüfziffer erkennen Sie falsche oder erfundene Nummern, mit dem Typcode prüfen Sie, ob wirklich ein High Cube vor Ihnen steht, und mit dem Herstellungsdatum auf der Plakette erfahren Sie das echte Alter. Die CSC-Zulassung selbst brauchen Sie nur, wenn der Container wieder auf See gehen soll – für die stationäre Nutzung ist sie verzichtbar.
+Container-Nummer, Typcode und CSC-Plakette sind der Ausweis eines Seecontainers, und sie lassen sich ohne Fachkenntnis lesen. Mit der Prüfziffer erkennen Sie Tippfehler und viele falsche Nummern (sie ersetzt aber keine Besichtigung), mit dem Typcode prüfen Sie, ob wirklich ein High Cube vor Ihnen steht, und mit dem Herstellungsdatum auf der Plakette erfahren Sie das echte Alter. Die CSC-Zulassung selbst brauchen Sie nur, wenn der Container wieder auf See gehen soll – für die stationäre Nutzung ist sie verzichtbar.
 
-Weiterführend: [Gebrauchten Container kaufen](/ratgeber/gebrauchten-container-kaufen), [Seecontainer-Typen](/ratgeber/seecontainer-typen) und [Angebote vergleichen und Preise verhandeln](/ratgeber/container-angebote-vergleichen).
+Weiterführend: [Gebrauchten Container kaufen](/ratgeber/gebrauchten-container-kaufen), [Anlieferung und Abnahmeprotokoll](/ratgeber/container-anlieferung-abnahmeprotokoll), [Seecontainer-Typen](/ratgeber/seecontainer-typen) und [Angebote vergleichen und Preise verhandeln](/ratgeber/container-angebote-vergleichen).

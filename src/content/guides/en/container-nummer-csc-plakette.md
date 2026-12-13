@@ -6,7 +6,7 @@ category: "Basics"
 icon: "checklist"
 readingTime: 10
 published: 2026-09-25
-updated: 2026-09-25
+updated: 2026-12-13
 lead: "Every shipping container carries a kind of ID card: number, type code and approval plate. If you can read them, you can tell within two minutes whether a used container matches its listing."
 order: 18
 draft: false
@@ -83,7 +83,24 @@ Worked through for **CSQU 305438**:
 
 6,185 divided by 11 is 562 remainder **3**. The complete number is therefore **CSQU 305438 3** – and that 3 must appear to the right of the serial number on the container.
 
+**A second example with remainder 10.** The special rule rarely applies, so here is a made-up number for practice: **ABCU 000007**. Values: A = 10, B = 12, C = 13, U = 32; the zeros contribute nothing, and the final 7 sits in position 10 with weight 512.
+
+| Character | Value | Weight | Product |
+| --- | --- | --- | --- |
+| A | 10 | 1 | 10 |
+| B | 12 | 2 | 24 |
+| C | 13 | 4 | 52 |
+| U | 32 | 8 | 256 |
+| 0 (four positions) | 0 | 16–128 | 0 |
+| 0 | 0 | 256 | 0 |
+| 7 | 7 | 512 | 3,584 |
+| **Total** | | | **3,926** |
+
+3,926 divided by 11 is 356 remainder 10. The check digit is therefore **0** – not 10, as there is only one position. Anyone who writes down a ten, or flags an error, has simply tripped over this special rule.
+
 **What this does for you when buying:** if the check digit does not match, either the number in the listing was mistyped or it does not exist in that form. Either way, ask before any money changes hands. When buying used, always request a photo in which the number of the specific container is legible, and check it. More on pre-purchase inspection in [Buying a used container](/en/ratgeber/gebrauchten-container-kaufen).
+
+**The limits of the check digit.** A correct check digit only proves that the number is formally consistent – not that the container exists, may be offered to you, or matches the photo. Since there are eleven possible remainders, a randomly invented number will still pass with a probability of roughly 1 in 11. A fraudster can also simply use the number of a real container. The calculation therefore replaces neither an inspection nor checking the seller; see [Fake container dealers and advance-payment fraud](/en/ratgeber/fake-containerhaendler-vorkasse-betrug) and the [inspection and checklist guide](/en/ratgeber/container-besichtigung-pruefprotokoll).
 
 ## The size and type code
 
@@ -152,6 +169,18 @@ The most important details on it:
 
 **Inspection status** only matters if the container is actually going to be used at sea or in international traffic again. Under the convention a container must be examined periodically: the first examination no later than five years after manufacture, then at intervals of no more than 30 months. Alternatively the owner can participate in an approved continuous examination programme, indicated by **ACEP** on the plate.
 
+## Weight markings: tare, payload, gross mass
+
+Besides the plate, the door usually carries further weight markings, normally in kg and lb. They are often mixed up – including in listings:
+
+| Item | Meaning | Guide value 20 ft | Guide value 40 ft |
+| --- | --- | --- | --- |
+| Tare | empty weight of the container | approx. 2,200–2,300 kg | approx. 3,700–3,800 kg |
+| Payload | maximum cargo | approx. 28,000 kg | approx. 26,500 kg |
+| Max. gross mass | tare plus cargo | approx. 30,480 kg | approx. 30,480 kg |
+
+Gross mass is the upper limit for container and cargo together; payload is only the share available for cargo. Anyone reading "30 tonnes payload" has confused gross mass and payload. For crane, truck and ground, the **actual** weight counts – for an empty 20 ft container that is the tare, for a loaded one tare plus contents. The values are guide figures; the markings on the specific container are binding. For loading and securing see [Loading a container correctly](/en/ratgeber/container-richtig-beladen) and [Transporting a container](/en/ratgeber/container-transportieren).
+
 ## What this means for your buying decision
 
 For most buyers the CSC approval is irrelevant. A container standing on a plot as a store, workshop or garden room does not need a valid plate. That is why the "wind and watertight" grade is cheaper than "cargo worthy": the container is tight, but no longer certified for sea transport.
@@ -172,7 +201,7 @@ When inspecting a container or requesting photos, check these five points:
 
 1. **Number complete and legible?** Eleven characters, position four is U, J or Z.
 2. **Check digit verified?** If it matches, the number is at least formally correct.
-3. **Same number everywhere?** End wall, side wall and plate should show the same number. Discrepancies point to a repainted container or one assembled from parts.
+3. **Same number everywhere?** End wall, side wall, roof and plate should show the same number. Discrepancies are a reason to ask questions: possible causes range from repainting or typos to a container that does not match the listing.
 4. **Type code matches the listing?** Especially high cube (5 in second position) versus standard height (2).
 5. **Date of manufacture on the plate?** That is the actual age – compare it with the listing.
 
@@ -184,6 +213,6 @@ A missing number or plate is not automatically a deal-breaker. Older containers 
 
 ## Conclusion
 
-Container number, type code and CSC plate are a shipping container's ID card, and they can be read without specialist knowledge. The check digit exposes wrong or invented numbers, the type code tells you whether you are really looking at a high cube, and the date of manufacture on the plate gives the true age. You only need the CSC approval itself if the container is going back to sea – for stationary use it is dispensable.
+Container number, type code and CSC plate are a shipping container's ID card, and they can be read without specialist knowledge. The check digit exposes typos and many wrong numbers (but does not replace an inspection), the type code tells you whether you are really looking at a high cube, and the date of manufacture on the plate gives the true age. You only need the CSC approval itself if the container is going back to sea – for stationary use it is dispensable.
 
-Further reading: [Buying a used container](/en/ratgeber/gebrauchten-container-kaufen), [Shipping container types](/en/ratgeber/seecontainer-typen) and [Comparing quotes and negotiating prices](/en/ratgeber/container-angebote-vergleichen).
+Further reading: [Buying a used container](/en/ratgeber/gebrauchten-container-kaufen), [Delivery and acceptance report](/en/ratgeber/container-anlieferung-abnahmeprotokoll), [Shipping container types](/en/ratgeber/seecontainer-typen) and [Comparing quotes and negotiating prices](/en/ratgeber/container-angebote-vergleichen).
