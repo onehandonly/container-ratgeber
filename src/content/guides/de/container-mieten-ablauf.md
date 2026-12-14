@@ -6,7 +6,7 @@ category: "Grundlagen"
 icon: "euro"
 readingTime: 10
 published: 2026-08-01
-updated: 2026-10-08
+updated: 2026-12-14
 lead: "Wer nur zeitweise Platz braucht, mietet. Wie der Ablauf aussieht, worauf Sie im Mietvertrag achten sollten und welche Kosten anfallen."
 order: 15
 draft: false
@@ -85,7 +85,14 @@ Ein 20-Fuß-Lagercontainer, gebraucht, wird für sechs Wochen als Zwischenlager 
 | Davon tatsächlich genutzte Mietzeit | 6 Wochen ≈ 1,5 Monate ≈ ca. 140 € | |
 | Kaution (separat, wird erstattet) | | ca. 300 – 800 € |
 
-Der Container steht also rund sieben Wochen länger bezahlt als genutzt, und fast zwei Drittel der Kosten (500 von 785 €) entfallen auf Transport. Bei einem Anbieter, der tagesgenau abrechnet, aber höhere Tagessätze berechnet, kann das Ergebnis anders ausfallen – deshalb zählt die Gesamtsumme für Ihren Zeitraum. Zum Vergleich: Der Kauf eines gebrauchten Lagercontainers lohnt sich bei solch kurzer Nutzung kaum, weil Transport und Wiederverkauf zusätzlich anfallen.
+Der Container steht also rund sieben Wochen länger bezahlt als genutzt, und fast zwei Drittel der Kosten (500 von 785 €) entfallen auf Transport. Bei einem Anbieter mit wochenweiser Abrechnung kann das Ergebnis anders ausfallen. Angenommen, er verlangt ca. 35 € pro Woche ohne Mindestlaufzeit, bei gleichen Transportkosten:
+
+| Anbieter | Mietanteil | Transport | Gesamt |
+|---|---|---|---|
+| A: Mindestlaufzeit 3 Monate, ca. 95 €/Monat | ca. 285 € | ca. 500 € | ca. 785 € |
+| B: wochenweise, ca. 35 €/Woche (Annahme) | 6 × 35 € = ca. 210 € | ca. 500 € | ca. 710 € |
+
+B ist hier um ca. 75 € günstiger, obwohl der Wochenpreis hochgerechnet (35 € × 52 ÷ 12 ≈ 152 € pro Monat) deutlich über der Monatsmiete von A liegt. Bei längerer Mietdauer dreht sich das um: Ab der neunten Woche liegt B bei 315 € Miete und damit über A (Gleichstand bei gut 8 Wochen). Deshalb zählt die Gesamtsumme für Ihren Zeitraum, nicht der Einzelpreis. Zum Vergleich: Der Kauf eines gebrauchten Lagercontainers lohnt sich bei solch kurzer Nutzung kaum, weil Transport und Wiederverkauf zusätzlich anfallen.
 
 ## Kostenbestandteile im Überblick
 

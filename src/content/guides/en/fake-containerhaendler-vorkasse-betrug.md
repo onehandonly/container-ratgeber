@@ -6,7 +6,7 @@ category: "Buying advice"
 icon: "permit"
 readingTime: 11
 published: 2026-09-25
-updated: 2026-09-25
+updated: 2026-12-14
 lead: "Prepayment is standard in the container trade – and that is exactly what fraudsters exploit. They appear with professional websites, often copies of real dealers, collect the purchase price and vanish. If you cannot see the container yourself, ask for a bank guarantee before paying."
 order: 43
 draft: false
@@ -20,8 +20,6 @@ After payment, no container arrives. First there are excuses about the delivery 
 
 The reason this works so well with containers lies in the trade itself: **prepayment is normal here.** A container is delivered by a haulier, often from a depot far away, so many reputable dealers ask for payment before dispatch. The fraudsters need not ask for anything unusual – they fit the familiar picture perfectly.
 
-> **From practice:** the operator of this site worked in the container trade for a time. Calls from customers who had accepted a supposedly cheap offer, paid in advance and then been left without a container were a regular part of daily business there.
-
 ## How the sham companies operate
 
 The methods are similar from case to case. Knowing them helps you recognise the warning signs earlier.
@@ -32,7 +30,7 @@ The methods are similar from case to case. Knowing them helps you recognise the 
 
 **Short lifespan.** The sites are often online for only a few weeks or months. As soon as complaints pile up, the site vanishes and reappears under a new name.
 
-**Price just below market.** Prices are set to look attractive but not absurd. An offer far below market arouses suspicion; one ten to twenty per cent below arouses the urge to buy.
+**Price just below market.** Prices look attractive but not absurd. An offer extremely far below market arouses suspicion; a noticeable but plausible-looking discount is easier to sell as a bargain. The calculation follows further down.
 
 **Time pressure.** "Only two containers left at this price", "price rise from next week", "reservation only with payment by Friday" – pressure is meant to stop you checking more closely.
 
@@ -61,7 +59,7 @@ A single warning sign does not make a fraud – many reputable dealers also ask 
 3. **Cross-check texts and photos.** Put a distinctive sentence from the website in quotation marks into a search engine, and run the container photos through a reverse image search. If the same content appears at another company, that is a strong warning sign.
 4. **Look at the address.** A map view shows whether there really is a depot at the address given – or a residential house, an office block full of letterbox companies, or nothing at all.
 5. **Ask for the container number and check it.** Get the number of the specific container and a current photo on which it is legible. You can calculate the check digit yourself – see [Reading the container number and CSC plate](/en/ratgeber/container-nummer-csc-plakette).
-6. **Take payee verification seriously.** Since October 2025, banks in the EU compare the payee's name with the IBAN on transfers and warn if they do not match. If you get such a warning, stop the payment and clarify the reason – yourself, not via the seller.
+6. **Take payee verification seriously.** Since October 2025, banks in the EU compare the payee's name with the IBAN on transfers and warn if they do not match. If you get such a warning, stop the payment and clarify the reason – yourself, not via the seller. Conversely, a match is no proof of honesty: it only confirms that name and IBAN belong together, not that the payee will deliver. An account in the name of a sham company passes this check.
 
 ## The most effective protection: a bank guarantee
 
@@ -69,9 +67,9 @@ If you **cannot inspect the container yourself** and the seller will **not show 
 
 **How it works:** the seller has their bank issue an **advance payment guarantee** in your favour. In it, the bank undertakes to repay the amount you prepaid if the seller does not deliver. You only transfer the money once the guarantee is in hand and verified.
 
-**Why it filters out sham companies:** a bank only issues a guarantee for a real, vetted customer. A sham company cannot get one – a reputable dealer can. Simply asking for one therefore often separates the wheat from the chaff.
+**Why it filters out sham companies:** a bank only issues a guarantee for a vetted customer, and it usually requires some consideration or security in return. A sham company will hardly obtain one; a solvent dealer usually can. Simply asking for one therefore often separates the wheat from the chaff. A small but reputable seller may struggle with it, though – then payment on collection or delivery, or an inspection, is the alternative.
 
-**What it costs:** for a short term and a sum of a few thousand euros, the cost is modest. From experience in the trade it is usually no more than around €75; the exact fee depends on the bank and the amount. Feel free to offer to cover the cost yourself – then a genuine dealer has no reason to refuse. Measured against a purchase price of €2,000 to €5,000, it is very cheap insurance.
+**What it costs:** the bank charges the fee to the seller; it is usually a small percentage of the guarantee amount and depends on term, bank and the seller's creditworthiness, sometimes with a minimum fee. Only the bank or the seller can give binding figures. Offer to cover the cost yourself – that removes a common objection. The following example shows how small the item is relative to the risk.
 
 **What to check in the guarantee:**
 
@@ -85,6 +83,20 @@ If you **cannot inspect the container yourself** and the seller will **not show 
 | Authenticity | confirmed directly with the issuing bank – using the phone number on its official website, not details on the document |
 
 The last point matters, because guarantee documents can be forged too. A genuine guarantee stands up to a query at the bank; a forged one does not.
+
+## Worked example: price advantage versus risk
+
+Assume a used 20-foot storage container costs €3,000 at comparable dealers. An unknown seller asks 15% less and wants prepayment. The figures are assumptions for illustration, not market prices:
+
+| Item | Calculation | Result |
+|---|---|---|
+| Comparison price | assumption | €3,000 |
+| Offer price | €3,000 × 0.85 | €2,550 |
+| Price advantage | €3,000 − €2,550 | €450 |
+| Lost unsecured in a fraud | entire prepayment | €2,550 (more than five times the advantage) |
+| Guarantee fee, assumed 1–2% of the amount | €2,550 × 0.01 to 0.02 | approx. €25.50–51 |
+
+The fee would eat only a small part of the price advantage (€51 of €450 is about 11%), whereas the unsecured risk exceeds it many times over. The saving is therefore only worthwhile if the payment is secured or you have seen the container yourself before paying. In a fraud there are also follow-on costs: replacement at market price, lost time and possibly a transport already booked. What to check at an inspection is covered in the [inspection protocol](/en/ratgeber/container-besichtigung-pruefprotokoll). German law and banking practice are assumed throughout.
 
 ## Other ways to pay safely
 
@@ -128,6 +140,6 @@ Act immediately – every hour counts.
 
 ## Conclusion
 
-Sham companies in the container trade look professional because they often copy real firms, and they succeed because prepayment is customary in the trade. Protect yourself in three steps: check the seller using independent contact details, see the specific container – on site or live on video – and, if that is not possible, ask for an advance payment guarantee before paying. A genuine dealer can obtain one; a sham company cannot.
+Sham companies in the container trade look professional because they often copy real firms, and they succeed because prepayment is customary in the trade. Protect yourself in three steps: check the seller using independent contact details, see the specific container – on site or live on video – and, if that is not possible, ask for an advance payment guarantee before paying. A solvent dealer can usually obtain one; a sham company hardly can. If a seller cannot or will not allow a guarantee, an inspection or payment on delivery, walking away is the safe decision.
 
-Further reading: [Buying a used container](/en/ratgeber/gebrauchten-container-kaufen), [Common mistakes when buying a container](/en/ratgeber/container-kaufberatung-haeufige-fehler) and [Purchase contract and warranty](/en/ratgeber/container-kaufvertrag-gewaehrleistung).
+After a successful purchase comes delivery: how to check and document it is covered in [Delivery and acceptance protocol](/en/ratgeber/container-anlieferung-abnahmeprotokoll). Further reading: [Buying a used container](/en/ratgeber/gebrauchten-container-kaufen), [Common mistakes when buying a container](/en/ratgeber/container-kaufberatung-haeufige-fehler) and [Purchase contract and warranty](/en/ratgeber/container-kaufvertrag-gewaehrleistung).

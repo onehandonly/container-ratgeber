@@ -6,7 +6,7 @@ category: "Basics"
 icon: "euro"
 readingTime: 10
 published: 2026-08-01
-updated: 2026-10-08
+updated: 2026-12-14
 lead: "If you only need space temporarily, renting is the answer. How the process works, what to watch for in the rental contract and which costs to expect."
 order: 15
 draft: false
@@ -85,7 +85,14 @@ A used 20 ft storage container is needed for six weeks as interim storage during
 | Of which rent for time actually used | 6 weeks ≈ 1.5 months ≈ approx. €140 | |
 | Deposit (separate, refunded) | | approx. €300 – €800 |
 
-So the container is paid for about seven weeks longer than used, and almost two thirds of the cost (€500 of €785) is transport. With a provider who bills by the day but charges higher daily rates, the result can differ – which is why the total for your period is what counts. For comparison: buying a used storage container hardly pays off for such short use, because transport and resale come on top.
+So the container is paid for about seven weeks longer than used, and almost two thirds of the cost (€500 of €785) is transport. With a provider billing by the week the result can differ. Assume he charges about €35 per week with no minimum term, at the same transport cost:
+
+| Provider | Rent share | Transport | Total |
+|---|---|---|---|
+| A: 3-month minimum, approx. €95/month | approx. €285 | approx. €500 | approx. €785 |
+| B: weekly, approx. €35/week (assumption) | 6 × €35 = approx. €210 | approx. €500 | approx. €710 |
+
+B is about €75 cheaper here, even though its weekly price extrapolated (€35 × 52 ÷ 12 ≈ €152 per month) is well above A's monthly rent. With a longer rental the picture reverses: from the ninth week B reaches €315 in rent and is therefore above A (break-even at just over 8 weeks). That is why the total for your period counts, not the single price. For comparison: buying a used storage container hardly pays off for such short use, because transport and resale come on top.
 
 ## Cost components at a glance
 
