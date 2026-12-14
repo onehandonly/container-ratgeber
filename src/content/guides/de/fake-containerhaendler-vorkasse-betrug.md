@@ -30,6 +30,8 @@ Die Methoden ähneln sich von Fall zu Fall. Wer sie kennt, erkennt die Warnzeich
 
 **Kurze Lebensdauer.** Die Seiten sind oft nur einige Wochen oder Monate online. Sobald sich Beschwerden häufen, verschwindet der Auftritt und taucht unter neuem Namen wieder auf.
 
+> **Aus der Praxis:** Der Betreiber dieser Seite hat selbst eine Zeit lang in der Containerbranche gearbeitet. Anrufe von Kunden, die auf ein vermeintlich günstiges Angebot eingegangen waren, im Voraus bezahlt hatten und dann ohne Container dastanden, gehörten dort regelmäßig zum Alltag.
+
 **Preis knapp unter dem Markt.** Die Preise wirken attraktiv, aber nicht absurd. Ein Angebot, das extrem weit unter dem Marktniveau liegt, weckt Misstrauen; ein spürbarer, aber plausibel wirkender Abschlag lässt sich leichter als „Schnäppchen“ verkaufen. Die Rechnung dazu finden Sie weiter unten.
 
 **Zeitdruck.** „Nur noch zwei Container zu diesem Preis", „Preiserhöhung ab nächster Woche", „Reservierung nur bei Zahlung bis Freitag" – Druck soll verhindern, dass Sie genauer prüfen.
@@ -69,7 +71,7 @@ Wenn Sie den Container **nicht selbst besichtigen können** und der Verkäufer i
 
 **Warum das Scheinfirmen aussortiert:** Eine Bank stellt eine Bürgschaft nur für einen geprüften Kunden aus, und sie lässt sich dafür in der Regel eine Gegenleistung oder Sicherheit geben. Eine Scheinfirma wird kaum eine bekommen; ein solventer Händler dagegen in der Regel schon. Die bloße Frage danach trennt deshalb oft die Spreu vom Weizen. Ein kleiner, seriöser Anbieter kann allerdings Schwierigkeiten damit haben – dann sind Zahlung bei Abholung oder Lieferung oder eine Besichtigung die Alternative.
 
-**Was sie kostet:** Die Gebühr stellt die Bank dem Verkäufer in Rechnung; sie bemisst sich meist als kleiner Prozentsatz der Bürgschaftssumme und hängt von Laufzeit, Bank und Bonität des Verkäufers ab, teils mit Mindestgebühr. Verbindliche Zahlen können nur die Bank oder der Verkäufer nennen. Bieten Sie an, die Kosten selbst zu übernehmen – das räumt einen häufigen Einwand aus. Wie klein der Posten im Verhältnis zum Risiko ist, zeigt das folgende Beispiel.
+**Was sie kostet:** Die Gebühr stellt die Bank dem Verkäufer in Rechnung; sie bemisst sich meist als kleiner Prozentsatz der Bürgschaftssumme und hängt von Laufzeit, Bank und Bonität des Verkäufers ab, teils mit Mindestgebühr. Aus der Branchenerfahrung des Betreibers lag sie für eine kurze Laufzeit und eine Summe von einigen tausend Euro meist bei nicht mehr als rund 75 €; verbindliche Zahlen können nur die Bank oder der Verkäufer nennen. Bieten Sie an, die Kosten selbst zu übernehmen – das räumt einen häufigen Einwand aus. Wie klein der Posten im Verhältnis zum Risiko ist, zeigt das folgende Beispiel.
 
 **Worauf Sie bei der Bürgschaft achten sollten:**
 

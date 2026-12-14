@@ -30,6 +30,8 @@ The methods are similar from case to case. Knowing them helps you recognise the 
 
 **Short lifespan.** The sites are often online for only a few weeks or months. As soon as complaints pile up, the site vanishes and reappears under a new name.
 
+> **From practice:** the operator of this site worked in the container trade for a time. Calls from customers who had accepted a supposedly cheap offer, paid in advance and then been left without a container were a regular part of daily business there.
+
 **Price just below market.** Prices look attractive but not absurd. An offer extremely far below market arouses suspicion; a noticeable but plausible-looking discount is easier to sell as a bargain. The calculation follows further down.
 
 **Time pressure.** "Only two containers left at this price", "price rise from next week", "reservation only with payment by Friday" – pressure is meant to stop you checking more closely.
@@ -69,7 +71,7 @@ If you **cannot inspect the container yourself** and the seller will **not show 
 
 **Why it filters out sham companies:** a bank only issues a guarantee for a vetted customer, and it usually requires some consideration or security in return. A sham company will hardly obtain one; a solvent dealer usually can. Simply asking for one therefore often separates the wheat from the chaff. A small but reputable seller may struggle with it, though – then payment on collection or delivery, or an inspection, is the alternative.
 
-**What it costs:** the bank charges the fee to the seller; it is usually a small percentage of the guarantee amount and depends on term, bank and the seller's creditworthiness, sometimes with a minimum fee. Only the bank or the seller can give binding figures. Offer to cover the cost yourself – that removes a common objection. The following example shows how small the item is relative to the risk.
+**What it costs:** the bank charges the fee to the seller; it is usually a small percentage of the guarantee amount and depends on term, bank and the seller's creditworthiness, sometimes with a minimum fee. From the operator's experience in the trade, for a short term and a sum of a few thousand euros it was usually no more than around €75; only the bank or the seller can give binding figures. Offer to cover the cost yourself – that removes a common objection. The following example shows how small the item is relative to the risk.
 
 **What to check in the guarantee:**
 
