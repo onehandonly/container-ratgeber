@@ -4,9 +4,9 @@ description: "Ein Arbeitsplatz im Garten: Wann sich ein Container als Homeoffice
 lang: "de"
 category: "Praxis"
 icon: "buero"
-readingTime: 9
+readingTime: 11
 published: 2026-10-07
-updated: 2026-10-07
+updated: 2026-12-15
 lead: "Ein Container im Garten trennt Arbeit und Privatleben räumlich – kostet als gedämmtes, beheiztes Büro aber schnell fünfstellig. Entscheidend sind Nutzungsdauer, Standort und Ihre Alternativen."
 order: 116
 draft: false
@@ -61,7 +61,17 @@ Nicht enthalten sind die Zuleitung vom Haus (hängt stark von der Länge ab), M�
 
 **Laufende Kosten:** Für einen gedämmten Bürocontainer mit Split-Wärmepumpe und ganzjähriger Nutzung nennt der Ratgeber [Betriebskosten und Wertverlust](/ratgeber/container-betriebskosten-wertverlust) ca. 1.500–3.000 kWh bzw. 450–900 € Strom pro Jahr. Dazu kommen Pflege (siehe [Pflege und Rostschutz](/ratgeber/container-pflege-und-rostschutz)) und Versicherung.
 
-**Monatsrechnung über 10 Jahre:** Die Anschaffung von 14.460 – 29.660 € ergibt verteilt auf 120 Monate ca. 121 – 247 € pro Monat. Hinzu kommen Strom mit ca. 38 – 75 € pro Monat. Ihr Büro kostet damit grob **ca. 160 – 320 € im Monat**, ohne Pflege, Versicherung und Zuleitung. Setzen Sie diese Spanne in Ihre eigene Rechnung ein, etwa gegen die Miete eines Arbeitsplatzes außer Haus oder eines zusätzlichen Zimmers.
+**Monatsrechnung nach Nutzungsdauer:** Die Anschaffung von 14.460 – 29.660 € wird auf die Nutzungsdauer verteilt; der Strom (450 – 900 € pro Jahr, also ca. 37,5 – 75 € im Monat) kommt hinzu. Ein Wiederverkaufserlös ist nicht abgezogen.
+
+| Nutzungsdauer | Anschaffung pro Monat | plus Strom: gesamt pro Monat (gerundet) |
+|---|---|---|
+| 5 Jahre (60 Monate) | ca. 241 – 494 € | ca. 280 – 570 € |
+| 10 Jahre (120 Monate) | ca. 120 – 247 € | ca. 160 – 320 € |
+| 15 Jahre (180 Monate) | ca. 80 – 165 € | ca. 120 – 240 € |
+
+Ihr Büro kostet bei zehnjähriger Nutzung damit grob **ca. 160 – 320 € im Monat**, ohne Pflege, Versicherung und Zuleitung. Die Tabelle zeigt vor allem, wie stark die Nutzungsdauer den Monatswert bestimmt: Wer den Container nur fünf Jahre braucht, sollte den Wiederverkauf oder eine Miete mitrechnen ([Kaufen oder mieten?](/ratgeber/container-kaufen-oder-mieten)). Setzen Sie die Spanne in Ihre eigene Rechnung ein, etwa gegen die Miete eines Arbeitsplatzes außer Haus oder eines zusätzlichen Zimmers.
+
+**Wo sich sparen lässt:** Am meisten Spielraum liegt bei Dämmung und Verkleidung (zusammen ca. 5.510 – 9.860 € im Beispiel), die sich teilweise in Eigenleistung ausführen lassen, sowie beim Verzicht auf das Klimagerät, wenn Beschattung und Dachdämmung ausreichen. Die Elektroinstallation und die Fensteröffnungen (Schweißarbeiten, Statik) gehören dagegen in Fachhand, siehe [Fenster und Türen nachrüsten](/ratgeber/container-fenster-tueren-nachruesten).
 
 ## Entscheidungshilfe: Container, Gartenhaus, Anbau oder externe Lösung
 

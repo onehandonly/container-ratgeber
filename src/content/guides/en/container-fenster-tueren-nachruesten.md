@@ -4,9 +4,9 @@ description: "How window and door openings are properly cut into the steel wall,
 lang: "en"
 category: "Living"
 icon: "ruler"
-readingTime: 11
+readingTime: 13
 published: 2026-09-28
-updated: 2026-10-15
+updated: 2026-12-15
 lead: "A shipping container arrives with no windows and a single door. How a closed steel box becomes a space with daylight and more than one way in, without compromising its strength."
 order: 70
 draft: false
@@ -62,6 +62,8 @@ The following figures are **rough guide ranges only, without guarantee**, and de
 | Reveal insulation per opening | €50–200 |
 | Extra structural reinforcement for several/large openings | €500–2,000 depending on scope |
 
+**What does the price include?** The cut-out prices above cover cutting, the welded-in frame, corrosion protection of the edges and sealing – the window or door unit itself may be priced separately depending on the quote. A standard window (about 1 × 1 m) fully installed comes to roughly €900–1,800 each; the guide [Home office in a container](/en/ratgeber/homeoffice-im-container) uses the same order of magnitude. Ask for a quote that itemises cut-out, frame, coating and the unit separately.
+
 ## Worked example: 20-foot office with two windows and an access door
 
 Suppose a 20-foot container (standard height, internal height about 2.39 m) is used as an office and gets two standard windows (about 1 × 1 m) and an additional door in the long wall. Using the ranges from the table above:
@@ -73,7 +75,33 @@ Suppose a 20-foot container (standard height, internal height about 2.39 m) is u
 | Reveal insulation, 3 openings (€50–200 each) | €150–600 | €150–600 |
 | **Total (approx.)** | **€2,250–5,600** | **€3,150–7,100** |
 
-Not included are any additional structural reinforcement (about €500–2,000), ventilation, and the cost of the window and door units themselves where they are not part of the cut-out price – check exactly what a quote covers. A combined window area of about 2 m² on just under 14 m² of floor area (about 5.90 × 2.35 m internally) is roughly 14 % – a workable starting point for daylight at a workstation; actual requirements depend on use and regulations.
+Not included are any additional structural reinforcement (about €500–2,000), ventilation, and the cost of the window and door units themselves where they are not part of the cut-out price (see the box above) – check exactly what a quote covers. If the two windows are counted fully installed at roughly €900–1,800 each, the window share rises from €1,200–3,000 to about €1,800–3,600. A combined window area of about 2 m² on just under 14 m² of floor area (about 5.90 × 2.35 m internally) is roughly 14 % – a workable starting point for daylight at a workstation; actual requirements depend on use and regulations.
+
+## Where to put the openings: a decision aid
+
+Not every wall suits an opening equally well. The overview below is a planning aid, not a structural statement – the final position is set by the specialist workshop together with your floor plan.
+
+| Position | Advantages | Points to note |
+| --- | --- | --- |
+| Long wall (side wall) | Large wall area, daylight spread well across the depth of the room | The corrugated wall contributes to stiffness; several openings side by side weaken the wall panel more than single ones |
+| End wall without door | Light from the narrow side, a window strip above a desk is possible | Small wall area, openings sit close to the corner posts |
+| End wall with the existing double door | Access is already there; no cut for the main door | The original double doors insulate and seal poorly; for permanent use they are often converted or replaced by a door or glazed front – a case for a [custom build](/en/ratgeber/container-sonderanfertigung) |
+| Roof (roof window, rooflight) | Light without overlooking, no wall area used | The roof carries snow and installation loads; sealing is delicate, see [Sealing a container roof](/en/ratgeber/container-dach-abdichten-dachlast) |
+
+A simple order helps with planning: first fix entrances and escape routes, then windows for daylight, and last ventilation openings and cable penetrations ([Electrical planning](/en/ratgeber/container-elektroplanung-innenausbau)).
+
+## Windows and burglary protection
+
+Every window is also a weak point. The burglary-resistance standard series (DIN EN 1627) applies to windows as well as doors, so a tested resistance class can also be chosen for a ground-level window. Bars, roller shutters or security film are alternatives or additions. Which measure makes sense depends on location, use and contents; more in [Theft protection for containers](/en/ratgeber/container-sichern-diebstahlschutz). A high-grade window helps little if the welded-in frame or the fixing is weaker than the unit itself.
+
+## Questions for the quote
+
+1. Are reinforcement frame, corrosion protection and sealing included in the price – and who supplies the window and door?
+2. Is a structural assessment available, especially for several openings in one wall?
+3. Which coating build-up is used on cut edges and welds (see [Coating systems](/en/ratgeber/container-streichen-beschichtungssystem))?
+4. How is the reveal insulated and how is the thermal bridge at the frame treated?
+5. What warranty applies to installation and sealing?
+6. How long does the conversion take, and does the container have to go to the workshop – with transport ([Transporting a container](/en/ratgeber/container-transportieren))?
 
 ## Permits, escape routes and ventilation
 

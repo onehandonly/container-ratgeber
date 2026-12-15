@@ -4,9 +4,9 @@ description: "A workplace in the garden: when a container makes sense as a home 
 lang: "en"
 category: "Practice"
 icon: "buero"
-readingTime: 9
+readingTime: 11
 published: 2026-10-07
-updated: 2026-10-07
+updated: 2026-12-15
 lead: "A garden container separates work from private life – but as an insulated, heated office it quickly costs five figures. What matters is how long you will use it, where it stands and what your alternatives are."
 order: 116
 draft: false
@@ -61,7 +61,17 @@ Not included are the supply cable from the house (depends strongly on length), f
 
 **Running costs:** For an insulated office container with a split heat pump used all year, [Running costs and depreciation](/en/ratgeber/container-betriebskosten-wertverlust) gives roughly 1,500–3,000 kWh, or €450–900 of electricity per year. Maintenance (see [Maintenance and rust protection](/en/ratgeber/container-pflege-und-rostschutz)) and insurance come on top.
 
-**Monthly view over 10 years:** €14,460 – 29,660 spread over 120 months is about €121 – 247 per month. Electricity adds about €38 – 75 per month. Your office therefore costs roughly **€160 – 320 per month**, excluding maintenance, insurance and the supply cable. Put this range into your own comparison, for example against renting a workspace elsewhere or an extra room.
+**Monthly view by period of use:** The purchase and fit-out cost of €14,460 – 29,660 is spread over the period of use; electricity (€450 – 900 per year, i.e. about €37.50 – 75 per month) is added. No resale proceeds are deducted.
+
+| Period of use | Purchase per month | plus electricity: total per month (rounded) |
+|---|---|---|
+| 5 years (60 months) | approx. €241 – 494 | approx. €280 – 570 |
+| 10 years (120 months) | approx. €120 – 247 | approx. €160 – 320 |
+| 15 years (180 months) | approx. €80 – 165 | approx. €120 – 240 |
+
+Over ten years your office therefore costs roughly **€160 – 320 per month**, excluding maintenance, insurance and the supply cable. The table mainly shows how strongly the period of use drives the monthly figure: if you only need the container for five years, factor in resale or renting ([Buy or rent?](/en/ratgeber/container-kaufen-oder-mieten)). Put the range into your own comparison, for example against renting a workspace elsewhere or an extra room.
+
+**Where savings are possible:** The most room lies in insulation and lining (together about €5,510 – 9,860 in the example), which can partly be done yourself, and in skipping the air-conditioning unit if shading and roof insulation are enough. The electrical installation and the window openings (welding, structure) belong in specialist hands, see [Retrofitting windows and doors](/en/ratgeber/container-fenster-tueren-nachruesten).
 
 ## Decision aid: container, garden shed, extension or external workspace
 
