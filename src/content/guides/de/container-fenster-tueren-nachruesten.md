@@ -62,7 +62,7 @@ Die folgenden Werte sind **grobe Orientierungsspannen ohne Gewähr** und hängen
 | Laibungsdämmung je Öffnung | 50–200 € |
 | Statische Zusatzverstärkung bei mehreren/großen Öffnungen | 500–2.000 € je nach Umfang |
 
-**Was ist im Preis enthalten?** Die Einschnittpreise oben umfassen Trennschnitt, eingeschweißten Rahmen, Korrosionsschutz der Kanten und Abdichtung – das Fenster- oder Türelement selbst ist je nach Angebot getrennt zu betrachten. Rechnet man ein Standardfenster (ca. 1 × 1 m) komplett eingebaut, ergibt sich grob ca. 900–1.800 € je Fenster; mit dieser Größenordnung kalkuliert auch der Ratgeber [Homeoffice im Container](/ratgeber/homeoffice-im-container). Verlangen Sie im Angebot eine Aufstellung, die Einschnitt, Rahmen, Beschichtung und Bauteil getrennt ausweist.
+**Was ist im Preis enthalten?** Die Einschnittpreise oben umfassen Trennschnitt, eingeschweißten Rahmen, Korrosionsschutz der Kanten und Abdichtung – das Fenster- oder Türelement selbst ist je nach Angebot getrennt zu betrachten. Rechnet man ein Standardfenster (ca. 1 × 1 m) komplett eingebaut – Einschnitt mit Rahmen (600–1.500 €) plus Kunststofffenster mit 2-fach-Verglasung (ca. 500–900 €, siehe [Ausbaukosten nach Gewerken](/ratgeber/container-ausbaukosten-gewerke)) –, ergibt sich grob ca. 1.100–2.400 € je Fenster; mit dieser Größenordnung kalkuliert auch der Ratgeber [Homeoffice im Container](/ratgeber/homeoffice-im-container). Verlangen Sie im Angebot eine Aufstellung, die Einschnitt, Rahmen, Beschichtung und Bauteil getrennt ausweist.
 
 ## Rechenbeispiel: 20-Fuß-Büro mit zwei Fenstern und Zugangstür
 
@@ -75,7 +75,7 @@ Angenommen, ein 20-Fuß-Container (Standardhöhe, Innenhöhe ca. 2,39 m) wird al
 | Laibungsdämmung, 3 Öffnungen (je 50–200 €) | 150–600 € | 150–600 € |
 | **Summe (ca.)** | **2.250–5.600 €** | **3.150–7.100 €** |
 
-Nicht enthalten sind eine mögliche statische Zusatzverstärkung (ca. 500–2.000 €), Lüftung und die Kosten für die Fenster- und Türelemente selbst, soweit sie nicht im Einschnittpreis stehen (siehe Kasten oben) – klären Sie im Angebot genau, was enthalten ist. Rechnet man die beiden Fenster komplett eingebaut mit ca. 900–1.800 € je Stück, steigt der Fensteranteil von 1.200–3.000 € auf ca. 1.800–3.600 €. Die Fensterfläche von zusammen ca. 2 m² entspricht bei knapp 14 m² Grundfläche (ca. 5,90 × 2,35 m innen) rund 14 % – für Tageslicht am Arbeitsplatz ist das ein brauchbarer Ausgangspunkt, die tatsächlichen Anforderungen hängen von Nutzung und Vorschriften ab.
+Nicht enthalten sind eine mögliche statische Zusatzverstärkung (ca. 500–2.000 €), Lüftung und die Kosten für die Fenster- und Türelemente selbst, soweit sie nicht im Einschnittpreis stehen (siehe Kasten oben) – klären Sie im Angebot genau, was enthalten ist. Rechnet man die beiden Fenster komplett eingebaut mit ca. 1.100–2.400 € je Stück, steigt der Fensteranteil von 1.200–3.000 € auf ca. 2.200–4.800 €. Die Fensterfläche von zusammen ca. 2 m² entspricht bei knapp 14 m² Grundfläche (ca. 5,90 × 2,35 m innen) rund 14 % – für Tageslicht am Arbeitsplatz ist das ein brauchbarer Ausgangspunkt, die tatsächlichen Anforderungen hängen von Nutzung und Vorschriften ab.
 
 ## Wohin mit den Öffnungen? Entscheidungshilfe
 

@@ -108,15 +108,15 @@ Die Kosten hängen stark von Zustand, Größe und Ausbaustandard ab. Die folgend
 | Gebrauchter Container | 2.000 – 3.500 € |
 | Lieferung und Kran | 250 – 800 € |
 | Punktfundamente | 600 – 2.000 € |
-| Zwei Fenster inkl. Öffnung | 1.800 – 3.600 € |
+| Zwei Fenster inkl. Öffnung | 2.200 – 4.800 € |
 | Innendämmung Mineralwolle (ca. 58 m²) | 3.480 – 6.380 € |
 | Innenverkleidung Gipskarton (ca. 58 m²) | 2.030 – 3.480 € |
 | Elektro-Grundinstallation mit Unterverteilung | 2.200 – 4.900 € |
 | Split-Klimagerät mit Heizfunktion | 1.500 – 3.500 € |
 | Bodenaufbau und Belag | 600 – 1.500 € |
-| **Summe** | **ca. 14.460 – 29.660 €** |
+| **Summe** | **ca. 14.860 – 30.860 €** |
 
-Der Unterschied zeigt, wo das Geld bleibt: Beim Lager macht der Container selbst grob die Hälfte aus, beim Gartenbüro nur etwa ein Achtel bis ein Siebtel – den Rest verschlingt der Ausbau. Wer viel in Eigenleistung erledigt, spart vor allem bei Verkleidung, Boden und Anstrich; Elektrik und Einschnitte in die Stahlwand gehören in Fachhände. Eine Sauna oder ein Gästezimmer mit Minibad liegt wegen Feuchtraumtechnik, Wasser und Abwasser ([Wasseranschluss und Abwasser](/ratgeber/container-wasseranschluss-abwasser)) eher über Beispiel B. Laufende Kosten und Wertverlust betrachtet der Beitrag [Betriebskosten und Wertverlust](/ratgeber/container-betriebskosten-wertverlust).
+Der Unterschied zeigt, wo das Geld bleibt: Beim Lager macht der Container selbst grob die Hälfte aus, beim Gartenbüro nur etwa ein Neuntel bis ein Siebtel – den Rest verschlingt der Ausbau. Wer viel in Eigenleistung erledigt, spart vor allem bei Verkleidung, Boden und Anstrich; Elektrik und Einschnitte in die Stahlwand gehören in Fachhände. Eine Sauna oder ein Gästezimmer mit Minibad liegt wegen Feuchtraumtechnik, Wasser und Abwasser ([Wasseranschluss und Abwasser](/ratgeber/container-wasseranschluss-abwasser)) eher über Beispiel B. Laufende Kosten und Wertverlust betrachtet der Beitrag [Betriebskosten und Wertverlust](/ratgeber/container-betriebskosten-wertverlust).
 
 > Hinweis: Alle Preise sind unverbindliche Circa-Werte (Stand 2026) und können regional sowie je nach Marktlage stark schwanken. Holen Sie mehrere Angebote ein ([Angebote vergleichen](/ratgeber/container-angebote-vergleichen)).
 

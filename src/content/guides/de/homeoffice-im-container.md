@@ -49,27 +49,27 @@ Für die Dämmfläche gilt: Zwei Längs- und zwei Stirnwände ergeben beim High 
 | Gebrauchter 20-Fuß-Container | Kaufpreis | 2.000 – 3.500 € |
 | Lieferung und Kran | je Fahrt bzw. Einsatz | 250 – 800 € |
 | Punktfundamente | Beton | 600 – 2.000 € |
-| Zwei Fenster inkl. Öffnung | 2 × (900 – 1.800 €) | 1.800 – 3.600 € |
+| Zwei Fenster inkl. Öffnung | 2 × (1.100 – 2.400 €) | 2.200 – 4.800 € |
 | Innendämmung Mineralwolle | 58 m² × 60 – 110 € | 3.480 – 6.380 € |
 | Innenverkleidung Gipskarton | 58 m² × 35 – 60 € | 2.030 – 3.480 € |
 | Grundinstallation plus Unterverteilung | Fachbetrieb | 2.200 – 4.900 € |
 | Split-Klimagerät mit Heizfunktion | inkl. Montage | 1.500 – 3.500 € |
 | Bodenaufbau und Belag | Schätzwert | 600 – 1.500 € |
-| **Summe** | | **ca. 14.460 – 29.660 €** |
+| **Summe** | | **ca. 14.860 – 30.860 €** |
 
 Nicht enthalten sind die Zuleitung vom Haus (hängt stark von der Länge ab), Möbel, Netzwerktechnik und eine eventuelle Baugenehmigung. Bei Eigenleistung bei Dämmung und Verkleidung sinkt die Summe, die Elektroinstallation gehört dagegen in Fachhand.
 
 **Laufende Kosten:** Für einen gedämmten Bürocontainer mit Split-Wärmepumpe und ganzjähriger Nutzung nennt der Ratgeber [Betriebskosten und Wertverlust](/ratgeber/container-betriebskosten-wertverlust) ca. 1.500–3.000 kWh bzw. 450–900 € Strom pro Jahr. Dazu kommen Pflege (siehe [Pflege und Rostschutz](/ratgeber/container-pflege-und-rostschutz)) und Versicherung.
 
-**Monatsrechnung nach Nutzungsdauer:** Die Anschaffung von 14.460 – 29.660 € wird auf die Nutzungsdauer verteilt; der Strom (450 – 900 € pro Jahr, also ca. 37,5 – 75 € im Monat) kommt hinzu. Ein Wiederverkaufserlös ist nicht abgezogen.
+**Monatsrechnung nach Nutzungsdauer:** Die Anschaffung von 14.860 – 30.860 € wird auf die Nutzungsdauer verteilt; der Strom (450 – 900 € pro Jahr, also ca. 37,5 – 75 € im Monat) kommt hinzu. Ein Wiederverkaufserlös ist nicht abgezogen.
 
 | Nutzungsdauer | Anschaffung pro Monat | plus Strom: gesamt pro Monat (gerundet) |
 |---|---|---|
-| 5 Jahre (60 Monate) | ca. 241 – 494 € | ca. 280 – 570 € |
-| 10 Jahre (120 Monate) | ca. 120 – 247 € | ca. 160 – 320 € |
-| 15 Jahre (180 Monate) | ca. 80 – 165 € | ca. 120 – 240 € |
+| 5 Jahre (60 Monate) | ca. 248 – 514 € | ca. 290 – 590 € |
+| 10 Jahre (120 Monate) | ca. 124 – 257 € | ca. 160 – 330 € |
+| 15 Jahre (180 Monate) | ca. 83 – 171 € | ca. 120 – 250 € |
 
-Ihr Büro kostet bei zehnjähriger Nutzung damit grob **ca. 160 – 320 € im Monat**, ohne Pflege, Versicherung und Zuleitung. Die Tabelle zeigt vor allem, wie stark die Nutzungsdauer den Monatswert bestimmt: Wer den Container nur fünf Jahre braucht, sollte den Wiederverkauf oder eine Miete mitrechnen ([Kaufen oder mieten?](/ratgeber/container-kaufen-oder-mieten)). Setzen Sie die Spanne in Ihre eigene Rechnung ein, etwa gegen die Miete eines Arbeitsplatzes außer Haus oder eines zusätzlichen Zimmers.
+Ihr Büro kostet bei zehnjähriger Nutzung damit grob **ca. 160 – 330 € im Monat**, ohne Pflege, Versicherung und Zuleitung. Die Tabelle zeigt vor allem, wie stark die Nutzungsdauer den Monatswert bestimmt: Wer den Container nur fünf Jahre braucht, sollte den Wiederverkauf oder eine Miete mitrechnen ([Kaufen oder mieten?](/ratgeber/container-kaufen-oder-mieten)). Setzen Sie die Spanne in Ihre eigene Rechnung ein, etwa gegen die Miete eines Arbeitsplatzes außer Haus oder eines zusätzlichen Zimmers.
 
 **Wo sich sparen lässt:** Am meisten Spielraum liegt bei Dämmung und Verkleidung (zusammen ca. 5.510 – 9.860 € im Beispiel), die sich teilweise in Eigenleistung ausführen lassen, sowie beim Verzicht auf das Klimagerät, wenn Beschattung und Dachdämmung ausreichen. Die Elektroinstallation und die Fensteröffnungen (Schweißarbeiten, Statik) gehören dagegen in Fachhand, siehe [Fenster und Türen nachrüsten](/ratgeber/container-fenster-tueren-nachruesten).
 

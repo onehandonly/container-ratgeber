@@ -49,27 +49,27 @@ For the insulated area: two long and two end walls of a high cube with about 2.7
 | Used 20 ft container | purchase price | €2,000 – 3,500 |
 | Delivery and crane | per trip / call-out | €250 – 800 |
 | Pad foundations | concrete | €600 – 2,000 |
-| Two windows incl. openings | 2 × (€900 – 1,800) | €1,800 – 3,600 |
+| Two windows incl. openings | 2 × (€1,100 – 2,400) | €2,200 – 4,800 |
 | Internal insulation, mineral wool | 58 m² × €60 – 110 | €3,480 – 6,380 |
 | Plasterboard lining | 58 m² × €35 – 60 | €2,030 – 3,480 |
 | Basic installation plus sub-distribution | specialist firm | €2,200 – 4,900 |
 | Split unit with heating function | incl. installation | €1,500 – 3,500 |
 | Floor build-up and covering | estimate | €600 – 1,500 |
-| **Total** | | **approx. €14,460 – 29,660** |
+| **Total** | | **approx. €14,860 – 30,860** |
 
 Not included are the supply cable from the house (depends strongly on length), furniture, network equipment and any building permit. If you do the insulation and lining yourself the total falls; the electrical installation belongs in professional hands.
 
 **Running costs:** For an insulated office container with a split heat pump used all year, [Running costs and depreciation](/en/ratgeber/container-betriebskosten-wertverlust) gives roughly 1,500–3,000 kWh, or €450–900 of electricity per year. Maintenance (see [Maintenance and rust protection](/en/ratgeber/container-pflege-und-rostschutz)) and insurance come on top.
 
-**Monthly view by period of use:** The purchase and fit-out cost of €14,460 – 29,660 is spread over the period of use; electricity (€450 – 900 per year, i.e. about €37.50 – 75 per month) is added. No resale proceeds are deducted.
+**Monthly view by period of use:** The purchase and fit-out cost of €14,860 – 30,860 is spread over the period of use; electricity (€450 – 900 per year, i.e. about €37.50 – 75 per month) is added. No resale proceeds are deducted.
 
 | Period of use | Purchase per month | plus electricity: total per month (rounded) |
 |---|---|---|
-| 5 years (60 months) | approx. €241 – 494 | approx. €280 – 570 |
-| 10 years (120 months) | approx. €120 – 247 | approx. €160 – 320 |
-| 15 years (180 months) | approx. €80 – 165 | approx. €120 – 240 |
+| 5 years (60 months) | approx. €248 – 514 | approx. €290 – 590 |
+| 10 years (120 months) | approx. €124 – 257 | approx. €160 – 330 |
+| 15 years (180 months) | approx. €83 – 171 | approx. €120 – 250 |
 
-Over ten years your office therefore costs roughly **€160 – 320 per month**, excluding maintenance, insurance and the supply cable. The table mainly shows how strongly the period of use drives the monthly figure: if you only need the container for five years, factor in resale or renting ([Buy or rent?](/en/ratgeber/container-kaufen-oder-mieten)). Put the range into your own comparison, for example against renting a workspace elsewhere or an extra room.
+Over ten years your office therefore costs roughly **€160 – 330 per month**, excluding maintenance, insurance and the supply cable. The table mainly shows how strongly the period of use drives the monthly figure: if you only need the container for five years, factor in resale or renting ([Buy or rent?](/en/ratgeber/container-kaufen-oder-mieten)). Put the range into your own comparison, for example against renting a workspace elsewhere or an extra room.
 
 **Where savings are possible:** The most room lies in insulation and lining (together about €5,510 – 9,860 in the example), which can partly be done yourself, and in skipping the air-conditioning unit if shading and roof insulation are enough. The electrical installation and the window openings (welding, structure) belong in specialist hands, see [Retrofitting windows and doors](/en/ratgeber/container-fenster-tueren-nachruesten).
 

@@ -108,15 +108,15 @@ Costs depend strongly on condition, size and fit-out standard. The following fig
 | Used container | €2,000 – 3,500 |
 | Delivery and crane | €250 – 800 |
 | Point foundations | €600 – 2,000 |
-| Two windows incl. openings | €1,800 – 3,600 |
+| Two windows incl. openings | €2,200 – 4,800 |
 | Interior insulation, mineral wool (approx. 58 m²) | €3,480 – 6,380 |
 | Interior plasterboard lining (approx. 58 m²) | €2,030 – 3,480 |
 | Basic electrical installation with sub-distribution | €2,200 – 4,900 |
 | Split air conditioner with heating function | €1,500 – 3,500 |
 | Floor build-up and covering | €600 – 1,500 |
-| **Total** | **approx. €14,460 – 29,660** |
+| **Total** | **approx. €14,860 – 30,860** |
 
-The difference shows where the money goes: for storage the container itself makes up roughly half, for the garden office only about an eighth to a seventh – the rest goes into the fit-out. If you do a lot yourself, you save mainly on lining, flooring and painting; electrics and cuts into the steel wall belong in professional hands. A sauna or a guest room with a mini bathroom will tend to exceed Example B because of wet-room fittings, water and wastewater ([Water Supply and Wastewater](/en/ratgeber/container-wasseranschluss-abwasser)). Running costs and loss of value are covered in [Running Costs and Depreciation](/en/ratgeber/container-betriebskosten-wertverlust).
+The difference shows where the money goes: for storage the container itself makes up roughly half, for the garden office only about a ninth to a seventh – the rest goes into the fit-out. If you do a lot yourself, you save mainly on lining, flooring and painting; electrics and cuts into the steel wall belong in professional hands. A sauna or a guest room with a mini bathroom will tend to exceed Example B because of wet-room fittings, water and wastewater ([Water Supply and Wastewater](/en/ratgeber/container-wasseranschluss-abwasser)). Running costs and loss of value are covered in [Running Costs and Depreciation](/en/ratgeber/container-betriebskosten-wertverlust).
 
 > Note: All prices are non-binding approximate values (as of 2026) and can vary strongly by region and market situation. Obtain several quotes ([Comparing Quotes](/en/ratgeber/container-angebote-vergleichen)).
 

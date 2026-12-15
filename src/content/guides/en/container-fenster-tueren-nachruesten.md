@@ -62,7 +62,7 @@ The following figures are **rough guide ranges only, without guarantee**, and de
 | Reveal insulation per opening | €50–200 |
 | Extra structural reinforcement for several/large openings | €500–2,000 depending on scope |
 
-**What does the price include?** The cut-out prices above cover cutting, the welded-in frame, corrosion protection of the edges and sealing – the window or door unit itself may be priced separately depending on the quote. A standard window (about 1 × 1 m) fully installed comes to roughly €900–1,800 each; the guide [Home office in a container](/en/ratgeber/homeoffice-im-container) uses the same order of magnitude. Ask for a quote that itemises cut-out, frame, coating and the unit separately.
+**What does the price include?** The cut-out prices above cover cutting, the welded-in frame, corrosion protection of the edges and sealing – the window or door unit itself may be priced separately depending on the quote. A standard window (about 1 × 1 m) fully installed – cut-out with frame (€600–1,500) plus a uPVC double-glazed window (about €500–900, see [Fit-out costs by trade](/en/ratgeber/container-ausbaukosten-gewerke)) – comes to roughly €1,100–2,400 each; the guide [Home office in a container](/en/ratgeber/homeoffice-im-container) uses the same order of magnitude. Ask for a quote that itemises cut-out, frame, coating and the unit separately.
 
 ## Worked example: 20-foot office with two windows and an access door
 
@@ -75,7 +75,7 @@ Suppose a 20-foot container (standard height, internal height about 2.39 m) is u
 | Reveal insulation, 3 openings (€50–200 each) | €150–600 | €150–600 |
 | **Total (approx.)** | **€2,250–5,600** | **€3,150–7,100** |
 
-Not included are any additional structural reinforcement (about €500–2,000), ventilation, and the cost of the window and door units themselves where they are not part of the cut-out price (see the box above) – check exactly what a quote covers. If the two windows are counted fully installed at roughly €900–1,800 each, the window share rises from €1,200–3,000 to about €1,800–3,600. A combined window area of about 2 m² on just under 14 m² of floor area (about 5.90 × 2.35 m internally) is roughly 14 % – a workable starting point for daylight at a workstation; actual requirements depend on use and regulations.
+Not included are any additional structural reinforcement (about €500–2,000), ventilation, and the cost of the window and door units themselves where they are not part of the cut-out price (see the box above) – check exactly what a quote covers. If the two windows are counted fully installed at roughly €1,100–2,400 each, the window share rises from €1,200–3,000 to about €2,200–4,800. A combined window area of about 2 m² on just under 14 m² of floor area (about 5.90 × 2.35 m internally) is roughly 14 % – a workable starting point for daylight at a workstation; actual requirements depend on use and regulations.
 
 ## Where to put the openings: a decision aid
 
