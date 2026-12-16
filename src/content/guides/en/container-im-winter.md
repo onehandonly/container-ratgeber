@@ -1,13 +1,13 @@
 ---
 title: "Containers in winter: frost, condensation, heating and a winterising checklist"
-description: "What really happens to a container in winter: avoiding frost damage, estimating heat load with a worked example, controlling moisture from heating and preparing the container before the first frost."
+description: "What really happens to a container in winter: avoiding frost damage, estimating heat load and seasonal heating costs with worked examples, understanding condensation via the dew point and preparing the container before the first frost."
 lang: "en"
 category: "Practice"
 icon: "wohn"
 readingTime: 11
 published: 2026-09-29
-updated: 2026-09-29
-lead: "Frost, snow and condensation affect containers differently from a masonry building. A worked heat-load example, the typical winter problems by use, and an autumn checklist."
+updated: 2026-12-16
+lead: "Frost, snow and condensation affect containers differently from a masonry building. Worked examples for heat load, heating costs over a winter and dew point, the typical winter problems by use, and an autumn checklist."
 order: 112
 draft: false
 ---
@@ -29,7 +29,7 @@ An unheated container cools down to the outside temperature – delayed by the t
 | Office, living, workshop | yes | heat load, ventilation, thermal bridges |
 | Utility room with water or cooling circuits | yes | frost protection for pipes |
 
-For storage, the key question is whether the goods tolerate frost or moisture worse. Neither can be ruled out without effort; anyone storing really sensitive goods should consider a heated or climate-controlled space rather than a single measure. Storage advice is in [Using a storage container properly](/en/ratgeber/lagercontainer-richtig-nutzen).
+For storage, the key question is whether the goods tolerate frost or moisture worse. Neither can be ruled out without effort; anyone storing really sensitive goods should consider a heated or climate-controlled space rather than a single measure. Storage advice is in [Using a storage container properly](/en/ratgeber/lagercontainer-richtig-nutzen); for batteries, paint and other sensitive or flammable materials see [Storing batteries and hazardous materials in a container](/en/ratgeber/container-akkus-gefahrstoffe-lagern).
 
 ## Cold in the structure: where frost causes real damage
 
@@ -68,6 +68,18 @@ The figures are deliberately rough: the floor often borders soil or air near the
 - A small 2 kW fan heater copes on paper with moderate insulation – with a poor shell it lacks output and runs constantly.
 - A heat pump (split air conditioner) delivering on average about three times as much heat as the electricity it uses would cut the electricity costs in the table to roughly a third. The figure varies strongly with outdoor temperature.
 
+### From output to season: heating costs over a winter
+
+The weekly figures above describe a cold spell. For a rough seasonal estimate the following **assumption** applies (not a measurement): an average temperature difference of 10 K over 150 heating days, i.e. 3,600 hours, with no deduction for sun or occupants' heat, envelope area 74 m², ventilation loss as above (0.5 per hour). Ventilation then adds about 5.6 W per kelvin.
+
+| Condition of the shell (assumption) | Loss per kelvin (shell + ventilation) | Heat demand per season | Electricity cost, direct heating (€0.30/kWh) | Electricity cost, heat pump (factor 3, assumption) |
+| --- | --- | --- | --- | --- |
+| barely insulated (1.5 W/(m²·K)) | approx. 117 W/K | approx. 4,200 kWh | approx. €1,260 | approx. €420 |
+| moderately insulated (0.5 W/(m²·K)) | approx. 43 W/K | approx. 1,530 kWh | approx. €460 | approx. €150 |
+| well insulated (0.25 W/(m²·K)) | approx. 24 W/K | approx. 870 kWh | approx. €260 | approx. €90 |
+
+The gap between barely and well insulated is around €1,000 per season with direct heating. This is a guide value: continuous heating to 20 °C in a region with a longer winter can come out considerably higher, and a workshop used only now and then considerably lower. Anyone retrofitting insulation can use the difference between the rows to check roughly when material and labour pay back; insulation costs are in [Fit-out costs by trade](/en/ratgeber/container-ausbaukosten-gewerke) and [Running costs and depreciation](/en/ratgeber/container-betriebskosten-wertverlust).
+
 For heating options on and off the grid see [Off-grid living in a container](/en/ratgeber/autarkes-wohnen-im-container); for the connection itself [Power supply for a container](/en/ratgeber/container-stromanschluss). A 2 kW heater together with other loads needs a suitably sized supply cable.
 
 ## Heating creates moisture – and it condenses
@@ -78,14 +90,24 @@ The biggest winter problem of heated containers is not the cold but what heating
 - At 10 °C this air can hold at most about 310 g of water vapour, at 20 °C about 570 g (saturation values of roughly 9.4 and 17.3 g/m³).
 - Every extra litre of water released into the air has to go somewhere – usually to the coldest spot.
 
-**Heaters without a flue are particularly critical.** Burning natural gas or propane produces roughly 0.13 to 0.16 kg of water per kilowatt-hour of heating value. A gas heater delivering two kilowatts of heat for an hour thus releases about 0.3 kg of water – about as much as the entire room air can hold at 10 °C. Carbon monoxide comes on top. Open, unvented gas heaters, paraffin stoves and barbecues have no place in a closed steel space.
+Whether a wall actually gets wet is decided by the **dew point**: if room air cools below this temperature at a surface, water drops out. For room air at 20 °C (rounded table values):
+
+| relative humidity at 20 °C | dew point | condensation on surfaces below … |
+| --- | --- | --- |
+| 50 % | approx. 9 °C | approx. 9 °C |
+| 60 % | approx. 12 °C | approx. 12 °C |
+| 70 % | approx. 14 °C | approx. 14 °C |
+
+An uninsulated steel wall at −5 °C outside is far below that; it mists up even at normal indoor humidity. This explains why mould in containers almost always starts at thermal bridges and poorly insulated corners, where the inside surface stays colder than the rest of the wall. The hygrometer from the list below shows how close you are to the dew point.
+
+**Heaters without a flue are particularly critical.** Burning natural gas or propane produces roughly 0.13 to 0.16 kg of water per kilowatt-hour of heating value. A gas heater delivering two kilowatts of heat for an hour thus releases about 0.3 kg of water – about as much as the entire room air can hold at 10 °C. Carbon monoxide comes on top. Open, unvented gas heaters, paraffin stoves and barbecues have no place in a closed steel space; for heaters and fire safety see [Fire safety in containers](/en/ratgeber/container-brandschutz-vorschriften).
 
 Other winter moisture sources: wet clothing, drying laundry, cooking and showering, damp stored goods, snow carried in on boots.
 
 **What helps?**
 
 1. If the container is heated, heat it evenly, not in bursts. Anyone heating from 0 to 22 °C every two weeks creates condensation every time, because the steel walls warm up more slowly than the air.
-2. A constant base temperature of about 10 to 12 °C (frost-protection level) is often better for fitted-out rooms than "switch off and heat up later".
+2. An even base temperature of about 10 to 12 °C (frost-protection level) can make sense for fitted-out rooms because it avoids bursts of condensation when heating up. It does cost energy, though, and mainly pays off with water pipes, sensitive contents or frequent use; for rare use, draining and ventilating is often the simpler solution.
 3. Measure humidity: a hygrometer costing a few euros shows whether relative humidity stays above about 60 per cent. Above that, mould risk on cold surfaces rises.
 4. Burst-ventilate instead of leaving windows tilted – permanent tilting cools frames and reveals.
 5. For airtight, well insulated fit-outs, controlled ventilation, see [Ventilating a container](/en/ratgeber/container-belueftung).
