@@ -6,7 +6,7 @@ category: "Technik"
 icon: "checklist"
 readingTime: 11
 published: 2026-09-29
-updated: 2026-09-29
+updated: 2026-12-17
 lead: "Ein Containerdach ist eine ebene, freie Fläche – und trotzdem kein Selbstläufer für Solarmodule. Drei Lösungswege, eine Ertrags- und Amortisationsrechnung und die Punkte, an denen Montage und Anmeldung scheitern."
 order: 93
 draft: false
@@ -47,8 +47,10 @@ Die Dachfläche eines 20-Fuß-Containers beträgt außen etwa 6,06 × 2,44 m, al
 
 | Container | Modulanordnung (Annahme: Modul 1,75 × 1,13 m) | Modulzahl | Leistung bei 400 Wp je Modul |
 | --- | --- | --- | --- |
-| 20 Fuß | hochkant in zwei Reihen längs (3 × 2) | 6 | ca. 2,4 kWp |
-| 40 Fuß | hochkant in zwei Reihen längs (6 × 2) | 12 | ca. 4,8 kWp |
+| 20 Fuß | quer liegend, Modullängsseite parallel zur Containerlänge: 3 Module hintereinander, 2 Reihen nebeneinander (3 × 2) | 6 | ca. 2,4 kWp |
+| 40 Fuß | wie oben, 6 Module hintereinander, 2 Reihen (6 × 2) | 12 | ca. 4,8 kWp |
+
+Nachgerechnet: Beim 20-Fuß-Container belegen 3 × 1,75 m = 5,25 m in der Länge und 2 × 1,13 m = 2,26 m in der Breite rund 11,9 m² des etwa 14,8 m² großen Dachs; seitlich bleiben von 2,44 m nur etwa 0,18 m. Beim 40-Fuß-Container (Dachlänge ca. 12,19 m) sind es 6 × 1,75 m = 10,5 m. Hochkant gestellte Module (1,75 m in der Breite) passen nicht in zwei Reihen nebeneinander, weil 2 × 1,75 m = 3,5 m breiter wären als das Dach.
 
 Die Zahlen sind ein Obergrenzen-Anhaltspunkt: Ränder, Abstände zwischen den Modulen, Lüftungsöffnungen, Dachaufbauten und eine Aufständerung mit Neigung verringern die belegbare Fläche. Bei geneigter Montage einer einzelnen Modulreihe bleibt die Verschattung untereinander gering; mehrere hintereinander stehende Reihen verschatten sich dagegen gegenseitig und brauchen Abstand.
 
@@ -59,7 +61,7 @@ Zwei Ausrichtungsfragen:
 
 ## Wind, Gewicht, Standsicherheit
 
-Module sind leicht (jeweils grob 20 bis 25 kg), sechs davon mit Montagematerial wiegen deutlich unter dem Leergewicht des Containers von etwa 2.200 bis 2.300 kg. Das Gewicht ist selten das Problem. Der **Wind** ist es: Aufgeständerte Module fangen Wind wie ein Segel; Sog und Druck erzeugen Kräfte an der Befestigung und, bei einem Container auf Punktfundamenten oder Schotterbett, auch Kippmomente. Dazu kommt die **Schneelast**: Sie wirkt zusätzlich auf Module und Unterkonstruktion (siehe [Container im Winter](/ratgeber/container-im-winter)). Für Windlast, Schneelast und Standsicherheit verlangt ein seriöses Montagesystem eine Berechnung für den Standort. Wo der Container nicht auf einem tragfähigen, verankerten Untergrund steht, ist das [Fundament](/ratgeber/container-fundament) mit zu betrachten.
+Module sind leicht (jeweils grob 20 bis 25 kg), sechs davon mit Montagematerial wiegen deutlich unter dem Leergewicht des Containers von etwa 2.200 bis 2.300 kg. Das Gewicht ist selten das Problem; eine Einordnung der Dachlast mit Gestell und weiteren Aufbauten enthält der Ratgeber [Containerdach: Dachlast, Wasserführung und Abdichten](/ratgeber/container-dach-abdichten-dachlast). Der **Wind** ist es: Aufgeständerte Module fangen Wind wie ein Segel; Sog und Druck erzeugen Kräfte an der Befestigung und, bei einem Container auf Punktfundamenten oder Schotterbett, auch Kippmomente. Dazu kommt die **Schneelast**: Sie wirkt zusätzlich auf Module und Unterkonstruktion (siehe [Container im Winter](/ratgeber/container-im-winter)). Für Windlast, Schneelast und Standsicherheit verlangt ein seriöses Montagesystem eine Berechnung für den Standort. Wo der Container nicht auf einem tragfähigen, verankerten Untergrund steht, ist das [Fundament](/ratgeber/container-fundament) mit zu betrachten.
 
 ## Ertrag und Wirtschaftlichkeit: ein Rechenbeispiel
 
@@ -75,9 +77,11 @@ Als **Annahmen** für ein Rechenbeispiel: 2,4 kWp (sechs Module auf einem 20-Fu�
 | 50 % (Büro/Werkstatt gelegentlich) | ca. 1.080 kWh | ca. 324 € | ca. 9 Jahre |
 | 70 % (Tagbetrieb mit Grundlast) | ca. 1.510 kWh | ca. 454 € | ca. 7 Jahre |
 
-Die Rechnung zeigt: **Der Eigenverbrauch entscheidet, nicht die Modulzahl.** Ein Lagercontainer, der kaum Strom verbraucht, amortisiert eine große Anlage nicht. Ein Büro- oder Werkstattcontainer mit Grundlast am Tag (Rechner, Beleuchtung, Klimagerät, Werkzeug) schon eher. Ein Speicher erhöht den Eigenverbrauch, verteuert die Anlage aber; ob er sich rechnet, hängt vom Verbrauchsprofil ab. Nicht eingerechnet sind Wartung, Wechselrichtertausch nach einigen Jahren und der Leistungsrückgang der Module über die Jahre.
+Die Rechnung zeigt: **Der Eigenverbrauch entscheidet, nicht die Modulzahl.** Ein Lagercontainer, der kaum Strom verbraucht, amortisiert eine große Anlage nicht. Ein Büro- oder Werkstattcontainer mit Grundlast am Tag (Rechner, Beleuchtung, Klimagerät, Werkzeug) schon eher. Ein Speicher erhöht den Eigenverbrauch, verteuert die Anlage aber; ob er sich rechnet, hängt vom Verbrauchsprofil ab. Eine Tageslast bringen zum Beispiel Büro- und Werkstattnutzung mit, auch ein [Kühlcontainer im Betrieb](/ratgeber/kuehlcontainer-betrieb-stromkosten); was die Elektrik im Innenausbau leisten muss, steht unter [Elektroplanung im Container-Innenausbau: Stromkreise, Steckdosen, Licht](/ratgeber/container-elektroplanung-innenausbau). Nicht eingerechnet sind Wartung, Wechselrichtertausch nach einigen Jahren und der Leistungsrückgang der Module über die Jahre.
 
-**Steckersolar als kleine Variante:** Zwei Module mit zusammen etwa 800 Wp erzeugen unter denselben Annahmen rund 720 kWh im Jahr. Steht im Container tagsüber eine Grundlast (Router, Kühlschrank, Beleuchtung, Laptop), wird ein Teil davon gedeckt; eingespeister Überschuss wird in der Regel nicht vergütet. Weil die Geräte einfacher zu montieren sind, bleibt der Aufwand überschaubar – aber die Ersparnis ist entsprechend klein.
+**Mit Spannen gerechnet:** Wer die Annahmen nicht auf einen Wert festlegt, erhält ein breiteres Bild. Bei 50 % Eigenverbrauch und 0,30 €/kWh ergeben 800 bis 1.000 kWh/kWp einen Jahresertrag von 1.920 bis 2.400 kWh und damit eine Ersparnis von ca. 288 bis 360 € im Jahr. Setzt man die Investition von ca. 2.400 bis 4.320 € dagegen, liegt die einfache Amortisation zwischen ca. 6,7 Jahren (günstigste Anlage, bester Ertrag) und ca. 15 Jahren (teuerste Anlage, schwächster Ertrag). Ein Wert wie „9 Jahre" in der Tabelle ist also ein Beispiel, keine Prognose. Steigende oder fallende Strompreise verschieben das Ergebnis zusätzlich.
+
+**Steckersolar als kleine Variante:** Zwei Module mit zusammen etwa 800 Wp erzeugen unter denselben Annahmen rund 720 kWh im Jahr. Steht im Container tagsüber eine Grundlast (Router, Kühlschrank, Beleuchtung, Laptop), wird ein Teil davon gedeckt; eingespeister Überschuss wird in der Regel nicht vergütet. Weil die Geräte einfacher zu montieren sind, bleibt der Aufwand überschaubar – aber die Ersparnis ist entsprechend klein. Rechenbeispiel mit einer **angenommenen** Anschaffung von 500 € (Orientierungswert, Angebote prüfen): Bei 50 bis 70 % Eigenverbrauch werden 360 bis 504 kWh genutzt, das sind bei 0,30 €/kWh ca. 108 bis 151 € im Jahr und eine einfache Amortisation von ca. 3,3 bis 4,6 Jahren. Das gilt nur, wenn tagsüber wirklich Grundlast anliegt; in einem unbeheizten, kaum genutzten Lagercontainer fehlt sie.
 
 **Die Winterlücke:** In Deutschland liefert eine Anlage im Dezember und Januar nur einen Bruchteil eines Sommermonats. Für beheizte Container ist der Solarstrom also gerade dann knapp, wenn er am meisten gebraucht würde. Das gilt für alle drei Wege in der Übersicht.
 

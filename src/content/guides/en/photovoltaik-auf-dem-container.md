@@ -6,7 +6,7 @@ category: "Technical"
 icon: "checklist"
 readingTime: 11
 published: 2026-09-29
-updated: 2026-09-29
+updated: 2026-12-17
 lead: "A container roof is a flat, open surface – and still not a no-brainer for solar modules. Three approaches, a yield and payback calculation, and the points where mounting and registration go wrong."
 order: 93
 draft: false
@@ -47,8 +47,10 @@ The roof of a 20-foot container is about 6.06 × 2.44 m outside, roughly 14.8 m�
 
 | Container | Module layout (assumption: module 1.75 × 1.13 m) | Modules | Output at 400 Wp each |
 | --- | --- | --- | --- |
-| 20 ft | portrait in two rows lengthways (3 × 2) | 6 | approx. 2.4 kWp |
-| 40 ft | portrait in two rows lengthways (6 × 2) | 12 | approx. 4.8 kWp |
+| 20 ft | landscape, long side of the module parallel to the container length: 3 modules in a row, 2 rows side by side (3 × 2) | 6 | approx. 2.4 kWp |
+| 40 ft | as above, 6 modules in a row, 2 rows (6 × 2) | 12 | approx. 4.8 kWp |
+
+Checking the arithmetic: on a 20-foot container, 3 × 1.75 m = 5.25 m in length and 2 × 1.13 m = 2.26 m in width cover about 11.9 m² of the roughly 14.8 m² roof; of the 2.44 m width only about 0.18 m remains. On a 40-foot container (roof length about 12.19 m) the row is 6 × 1.75 m = 10.5 m. Modules set upright (1.75 m across the width) do not fit in two rows side by side, because 2 × 1.75 m = 3.5 m is wider than the roof.
 
 The figures are an upper bound: edges, gaps between modules, vents, roof fittings and a tilted mounting frame reduce the usable area. With a single row tilted, mutual shading is small; several rows behind each other shade one another and need spacing.
 
@@ -59,7 +61,7 @@ Two orientation questions:
 
 ## Wind, weight, stability
 
-Modules are light (roughly 20 to 25 kg each); six with mounting material weigh far less than the container's empty weight of about 2,200 to 2,300 kg. Weight is rarely the problem. **Wind** is: tilted modules catch wind like a sail; suction and pressure create forces on the fixings and, for a container on point foundations or a gravel bed, overturning moments. **Snow load** adds to this, acting on modules and substructure (see [Containers in winter](/en/ratgeber/container-im-winter)). A serious mounting system requires a site-specific calculation of wind load, snow load and stability. Where the container does not stand on a load-bearing, anchored base, the [foundation](/en/ratgeber/container-fundament) needs to be considered too.
+Modules are light (roughly 20 to 25 kg each); six with mounting material weigh far less than the container's empty weight of about 2,200 to 2,300 kg. Weight is rarely the problem; roof load including the frame and other add-ons is put into context in [Container Roof: Load Capacity, Drainage and Waterproofing](/en/ratgeber/container-dach-abdichten-dachlast). **Wind** is: tilted modules catch wind like a sail; suction and pressure create forces on the fixings and, for a container on point foundations or a gravel bed, overturning moments. **Snow load** adds to this, acting on modules and substructure (see [Containers in winter](/en/ratgeber/container-im-winter)). A serious mounting system requires a site-specific calculation of wind load, snow load and stability. Where the container does not stand on a load-bearing, anchored base, the [foundation](/en/ratgeber/container-fundament) needs to be considered too.
 
 ## Yield and economics: a worked example
 
@@ -75,9 +77,11 @@ Modules are light (roughly 20 to 25 kg each); six with mounting material weigh f
 | 50 % (office/workshop occasionally) | approx. 1,080 kWh | approx. €324 | approx. 9 years |
 | 70 % (daytime use with base load) | approx. 1,510 kWh | approx. €454 | approx. 7 years |
 
-The calculation shows: **self-consumption decides, not the number of modules.** A storage container that uses hardly any power will not pay back a large system. An office or workshop container with daytime base load (computer, lighting, air conditioner, tools) is more likely to. Storage raises self-consumption but makes the system more expensive; whether it pays depends on the consumption profile. Not included are maintenance, inverter replacement after some years and the decline in module output over time.
+The calculation shows: **self-consumption decides, not the number of modules.** A storage container that uses hardly any power will not pay back a large system. An office or workshop container with daytime base load (computer, lighting, air conditioner, tools) is more likely to. Storage raises self-consumption but makes the system more expensive; whether it pays depends on the consumption profile. Office and workshop use bring a daytime load, as does a [reefer container in operation](/en/ratgeber/kuehlcontainer-betrieb-stromkosten); what the wiring has to do in an interior fit-out is covered in [Electrical planning for a container fit-out](/en/ratgeber/container-elektroplanung-innenausbau). Not included are maintenance, inverter replacement after some years and the decline in module output over time.
 
-**Plug-in solar as the small variant:** Two modules totalling about 800 Wp produce around 720 kWh a year under the same assumptions. If a base load runs in the container during the day (router, fridge, lighting, laptop), part of it is covered; surplus fed into the grid is generally not paid for. Because the devices are easier to fit, the effort stays manageable – but the saving is correspondingly small.
+**Calculated with ranges:** If the assumptions are not pinned to a single value, the picture is broader. At 50 % self-consumption and €0.30/kWh, 800 to 1,000 kWh/kWp gives an annual yield of 1,920 to 2,400 kWh and a saving of approx. €288 to €360 a year. Set against an investment of approx. €2,400 to €4,320, simple payback lies between approx. 6.7 years (cheapest system, best yield) and approx. 15 years (most expensive system, weakest yield). A figure such as "9 years" in the table is therefore an example, not a forecast. Rising or falling electricity prices shift the result further.
+
+**Plug-in solar as the small variant:** Two modules totalling about 800 Wp produce around 720 kWh a year under the same assumptions. If a base load runs in the container during the day (router, fridge, lighting, laptop), part of it is covered; surplus fed into the grid is generally not paid for. Because the devices are easier to fit, the effort stays manageable – but the saving is correspondingly small. Worked example with an **assumed** purchase price of €500 (guide value, check offers): at 50 to 70 % self-consumption, 360 to 504 kWh are used, which at €0.30/kWh is approx. €108 to €151 a year and a simple payback of approx. 3.3 to 4.6 years. This only holds if there is a genuine daytime base load; an unheated, little-used storage container has none.
 
 **The winter gap:** In Germany a system delivers only a fraction of a summer month in December and January. For heated containers, solar power is therefore scarce exactly when it would be needed most. This applies to all three routes in the overview.
 

@@ -6,7 +6,7 @@ category: "Buying advice"
 icon: "checklist"
 readingTime: 10
 published: 2026-09-25
-updated: 2026-10-15
+updated: 2026-12-17
 lead: "Most costly surprises when buying a container don't come from the price – they come from what wasn't checked beforehand: condition, permits, foundation, transport and the seller's reliability. With a worked total-cost example."
 order: 42
 draft: false
@@ -46,7 +46,7 @@ A steel container is uninsulated by design, and its steel walls are vapour-tight
 
 ## Mistake 6: A purchase contract without documented condition
 
-Verbal assurances about condition ("it's basically almost new") are worthless in a dispute. Without a written condition report, photos and clear warranty terms, buyers often have no recourse when defects appear later – especially with private sellers, where excluding warranty is permitted and common. If a private individual buys from a dealer, consumer rights apply instead: for used goods the period can be shortened under narrow conditions, but warranty cannot be excluded. Between businesses, an exclusion is possible.
+Verbal assurances about condition ("it's basically almost new") are worthless in a dispute. Without a written condition report, photos and clear warranty terms, buyers often have no recourse when defects appear later – especially with private sellers, where excluding warranty is permitted and common. If a private individual buys from a dealer, consumer rights apply instead: for used goods the period can be shortened under narrow conditions, but warranty cannot be excluded. Between businesses, an exclusion is possible. An exclusion does not protect a seller who fraudulently concealed a defect, though. The commercial duty to inspect and give notice of defects under section 377 of the German Commercial Code (HGB) applies only if both parties are merchants – in that case inspect the container on delivery and report defects without delay.
 
 **Better:** Get condition, year of manufacture and agreed defects confirmed in writing, and clarify beforehand whether and to what extent warranty applies. Details in [Purchase contract & warranty](/en/ratgeber/container-kaufvertrag-gewaehrleistung).
 
@@ -67,13 +67,30 @@ The price in the quote is rarely what you end up paying. Delivery, crane, base a
 | Base and accessories (assumption) | €300 |
 | **Total budget** | **€3,300** |
 
-The total budget is therefore about €900, or a good third, above the purchase price. Anyone planning with €2,400 only faces a funding gap before the container is even on site. Depending on the project, foundation, insurance and maintenance come on top. Whether buying is the right choice at all is covered in [Buy or rent?](/en/ratgeber/container-kaufen-oder-mieten) and the [buy-or-rent calculator](/en/rechner/kaufen-oder-mieten); running costs are compared in [Running costs and depreciation](/en/ratgeber/container-betriebskosten-wertverlust).
+The total budget is therefore about €900, or a good third (37.5 %), above the purchase price. The €600 for the crane truck is a value within the range of approx. €350–800 per trip (local area, see [Transport and delivery costs](/en/ratgeber/container-transport-lieferkosten)); the base is an assumption. Anyone planning with €2,400 only faces a funding gap before the container is even on site. Depending on the project, foundation, insurance and maintenance come on top.
+
+Since single figures can mislead, here is the same calculation with ranges for a used 20-foot storage container (container approx. €1,500–3,000, crane truck approx. €350–800 per trip, gravel with slabs as base approx. €150–600):
+
+| Item | low (approx.) | high (approx.) |
+|---|---|---|
+| Container | €1,500 | €3,000 |
+| Delivery by crane truck | €350 | €800 |
+| Base (gravel with slabs) | €150 | €600 |
+| **Total** | **€2,000** | **€4,400** |
+
+If you resell or return the container, a second trip may follow the delivery. The extra costs beside the container price come to approx. €500 to €1,400 in this calculation; with the €2,400 purchase price from the example that gives a budget of approx. €2,900 to €3,800. Residential or office use usually needs a more elaborate foundation (see Mistake 2) and lands well above that. Whether buying is the right choice at all is covered in [Buy or rent?](/en/ratgeber/container-kaufen-oder-mieten) and the [buy-or-rent calculator](/en/rechner/kaufen-oder-mieten); running costs are compared in [Running costs and depreciation](/en/ratgeber/container-betriebskosten-wertverlust).
 
 ## Mistake 9: Paying in advance to unknown sellers
 
 A suspiciously cheap offer, pressure to transfer money quickly and no storage location you can visit are classic warning signs of fraud. Anyone who pays up front without knowing the seller may end up with neither goods nor money. What such schemes look like and how to check sellers is covered in [Fake container dealers and advance-payment fraud](/en/ratgeber/fake-containerhaendler-vorkasse-betrug). As a rule: check the imprint and commercial register entry, arrange a viewing, and pay only on handover or against an invoice with a clear scope of delivery.
 
-## Mistake 10: Overlooking ownership and site consequences
+## Mistake 10: Choosing the wrong type or dimensions
+
+Shipping containers and modular site containers (office, site, sanitary or all-round units) are often lumped together, but they are different products. A 20-foot shipping container measures about 5.90 × 2.35 m inside with an inside height of about 2.39 m (high cube about 2.70 m); the door opening is about 2.34 × 2.28 m (high cube about 2.58 m high). A 20-foot modular unit, by contrast, has a usable floor area of only about 13.0 m² because wall and floor build-up are included. If you are planning furniture, pallets or machinery, check the door dimensions and not only the interior.
+
+**Better:** Decide what has to go in before you search, and measure the largest single item. Dimensions and types are explained in [Container sizes and dimensions](/en/ratgeber/container-groessen-und-masse) and [Shipping container types](/en/ratgeber/seecontainer-typen).
+
+## Mistake 11: Overlooking ownership and site consequences
 
 If you place a container on someone else's land or with third-party financing, clarify who legally owns it and how it fits into the land register, lease or charge on the property. This matters above all for permanently installed containers; see [Containers and land: ownership, temporary fixtures, land register](/en/ratgeber/container-eigentum-scheinbestandteil-grundbuch) (German law). Theft protection also belongs in the plan: [Securing a container](/en/ratgeber/container-sichern-diebstahlschutz).
 
@@ -89,6 +106,7 @@ If you place a container on someone else's land or with third-party financing, c
 | Insulation "add it later" | Cold bridges, condensation, mould | Plan the insulation concept before conversion |
 | Only the purchase price is budgeted | Funding gap from delivery and base | Calculate the total budget, here about +€900 |
 | Advance payment to an unknown seller | Loss of the money | Check the seller, arrange a viewing, no advance payment |
+| Dimensions "about 20 ft" without checking the door | Cargo does not fit | Measure door opening and interior against the largest item |
 
 ## Pre-purchase checklist
 
@@ -98,6 +116,7 @@ If you place a container on someone else's land or with third-party financing, c
 - Access measured and agreed with the supplier
 - For living/office use: an insulation concept in place
 - Condition, year of manufacture and defects recorded in writing in the contract
+- Type and dimensions (interior and door opening) checked against the planned contents
 - Suitable insurance clarified
 - Total budget including delivery, base and accessories calculated
 - Seller checked (imprint, viewing), no advance payment to unknowns
