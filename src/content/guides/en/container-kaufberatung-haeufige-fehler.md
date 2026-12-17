@@ -86,7 +86,7 @@ A suspiciously cheap offer, pressure to transfer money quickly and no storage lo
 
 ## Mistake 10: Choosing the wrong type or dimensions
 
-Shipping containers and modular site containers (office, site, sanitary or all-round units) are often lumped together, but they are different products. A 20-foot shipping container measures about 5.90 × 2.35 m inside with an inside height of about 2.39 m (high cube about 2.70 m); the door opening is about 2.34 × 2.28 m (high cube about 2.58 m high). A 20-foot modular unit, by contrast, has a usable floor area of only about 13.0 m² because wall and floor build-up are included. If you are planning furniture, pallets or machinery, check the door dimensions and not only the interior.
+Shipping containers and modular site containers (office, site, sanitary or all-round units) are often lumped together, but they are different products. A 20-foot shipping container measures about 5.90 × 2.35 m inside with an inside height of about 2.39 m (high cube about 2.70 m); the door opening is about 2.34 × 2.28 m (high cube about 2.58 m high). A 20-foot modular unit, by contrast, has a usable floor area of only about 13.0 m² (about 5.85 × 2.23 m inside) because the insulated walls take up more space. If you are planning furniture, pallets or machinery, check the door dimensions and not only the interior.
 
 **Better:** Decide what has to go in before you search, and measure the largest single item. Dimensions and types are explained in [Container sizes and dimensions](/en/ratgeber/container-groessen-und-masse) and [Shipping container types](/en/ratgeber/seecontainer-typen).
 

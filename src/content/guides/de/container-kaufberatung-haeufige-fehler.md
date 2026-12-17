@@ -86,7 +86,7 @@ Ein auffällig günstiges Angebot, Druck zur schnellen Überweisung und kein Lag
 
 ## Fehler 10: Falschen Typ und falsche Maße wählen
 
-Seecontainer und Raumcontainer (Büro-, Bau-, Sanitär- oder Allroundcontainer) werden oft in einen Topf geworfen, sind aber verschiedene Produkte. Ein Seecontainer mit 20 Fuß hat innen etwa 5,90 × 2,35 m und eine Innenhöhe von ca. 2,39 m (High Cube ca. 2,70 m); die Türöffnung misst ca. 2,34 × 2,28 m (High Cube ca. 2,58 m hoch). Ein Raumcontainer in 20 Fuß hat dagegen nur eine Nutzfläche von ca. 13,0 m², weil Wand- und Bodenaufbau mitgerechnet sind. Wer Möbel, Paletten oder Maschinen einplant, sollte die Maße der Tür und nicht nur des Innenraums prüfen.
+Seecontainer und Raumcontainer (Büro-, Bau-, Sanitär- oder Allroundcontainer) werden oft in einen Topf geworfen, sind aber verschiedene Produkte. Ein Seecontainer mit 20 Fuß hat innen etwa 5,90 × 2,35 m und eine Innenhöhe von ca. 2,39 m (High Cube ca. 2,70 m); die Türöffnung misst ca. 2,34 × 2,28 m (High Cube ca. 2,58 m hoch). Ein Raumcontainer in 20 Fuß hat dagegen nur eine Nutzfläche von ca. 13,0 m² (innen ca. 5,85 × 2,23 m), weil die gedämmten Wände mehr Platz einnehmen. Wer Möbel, Paletten oder Maschinen einplant, sollte die Maße der Tür und nicht nur des Innenraums prüfen.
 
 **Besser:** Legen Sie vor der Suche fest, was hineinsoll, und messen Sie die größten Einzelteile. Maße und Typen erklären [Containergrößen und Maße](/ratgeber/container-groessen-und-masse) und [Seecontainer-Typen](/ratgeber/seecontainer-typen).
 
