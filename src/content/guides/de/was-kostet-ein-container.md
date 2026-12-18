@@ -84,7 +84,7 @@ Beim Kauf liegt das Gesamtbudget damit rund 900 € oder gut ein Drittel über d
 
 ## Break-even: ab wann lohnt sich der Kauf?
 
-Die Faustregel „Kauf lohnt sich nach ein bis zwei Jahren" lässt sich für einen einfachen Lagercontainer konkret nachrechnen. Annahmen (Beispiel, keine Angebote): gebrauchter 20-Fuß-Lagercontainer, Kaufpreis 2.400 €, je Fahrt 250 € (Abrollkipper/Hakenlift, Nahbereich), Miete 95 € pro Monat. Bei der Miete fallen Anlieferung und Abholung einmalig an, nicht monatlich.
+Die Faustregel „Kauf lohnt sich nach ein bis zwei Jahren" lässt sich für einen einfachen Lagercontainer konkret nachrechnen. Annahmen (Beispiel, keine Angebote): gebrauchter 20-Fuß-Lagercontainer, Kaufpreis 2.400 €, je Fahrt 250 € (Abrollkipper/Hakenlift, Nahbereich), Miete 95 € pro Monat. Bei der Miete fallen Anlieferung und Abholung einmalig an, nicht monatlich. Anders als im Kostenbeispiel oben (Lkw mit Ladekran, ca. 600 €) wird hier auch der gekaufte Container per Abrollkipper/Hakenlift geliefert; mit Ladekran verschiebt sich der Break-even ohne Wiederverkauf auf ca. 27 Monate ((3.000 € − 500 €) ÷ 95 €).
 
 | Szenario | Kosten Kauf | Kosten Miete | Break-even |
 |---|---|---|---|

@@ -84,7 +84,7 @@ When buying, the total budget is therefore around €900, or a good third, above
 
 ## Break-even: when does buying pay off?
 
-The rule of thumb "buying pays off after one to two years" can be checked for a simple storage container. Assumptions (example, not quotes): used 20 ft storage container, purchase price €2,400, €250 per trip (roll-off/hook-lift truck, local area), rent €95 per month. When renting, delivery and collection are one-off costs, not monthly.
+The rule of thumb "buying pays off after one to two years" can be checked for a simple storage container. Assumptions (example, not quotes): used 20 ft storage container, purchase price €2,400, €250 per trip (roll-off/hook-lift truck, local area), rent €95 per month. When renting, delivery and collection are one-off costs, not monthly. Unlike the cost example above (truck with loading crane, about €600), the purchased container is also delivered by roll-off/hook-lift truck here; with a crane truck the break-even without resale moves to about 27 months ((€3,000 − €500) ÷ €95).
 
 | Scenario | Cost of buying | Cost of renting | Break-even |
 |---|---|---|---|
