@@ -6,7 +6,7 @@ category: "Costs"
 icon: "euro"
 readingTime: 8
 published: 2026-08-01
-updated: 2026-10-08
+updated: 2026-12-18
 lead: "What a container costs depends heavily on type, condition and region. These guide prices for buying and renting help with budgeting."
 order: 30
 draft: false
@@ -51,7 +51,7 @@ The following table shows rough guide values for the pure monthly rent (as of 20
 
 The range results from size, equipment, rental period and region; for a finer breakdown with sliding-scale rates and deposits see [Rental prices and calculation](/en/ratgeber/container-mietpreise-kalkulation). Longer rental periods are often rewarded with lower monthly rates, whereas very short rentals attract surcharges. For sanitary containers, additional service costs frequently apply, for example for wastewater, fresh water or regular cleaning.
 
-Important: over a longer period of use, the sum of rental payments quickly exceeds the purchase price. As a rough rule of thumb, buying a simple storage container can pay off from a usage period of about one to two years. For insulated office and sanitary containers the break-even point comes much later, because technical equipment and depreciation weigh more heavily.
+Important: over a longer period of use, the sum of rental payments quickly exceeds the purchase price. For a simple storage container the break-even point is roughly 8 to 23 months depending on the assumptions (see the "Break-even" calculation below). For insulated office and sanitary containers it comes much later, because technical equipment and depreciation weigh more heavily.
 
 ## Don't forget the additional costs
 
@@ -74,13 +74,39 @@ Suppose you need a used 20 ft storage container. The figures are assumptions wit
 | Item | Buy | Rent (6 months) |
 |---|---|---|
 | Container | approx. €2,400 | 6 × approx. €95 = approx. €570 |
-| Delivery (buying: truck with loader crane) | approx. €600 | approx. €250 |
+| Delivery (buying: truck with loader crane; renting: roll-off/hook-lift truck) | approx. €600 | approx. €250 |
 | Collection at the end | – | approx. €250 |
 | Base and accessories (assumption) | approx. €300 | – |
 | **Total** | **approx. €3,300** | **approx. €1,070** |
 | Additionally tied up | – | deposit, approx. €300 – €800 |
 
 When buying, the total budget is therefore around €900, or a good third, above the bare purchase price. When renting, delivery and collection (about €500 together) almost exceed the rent itself – for short rentals this is the decisive item. How both routes develop over 36 months is worked through in [Rental prices and calculation](/en/ratgeber/container-mietpreise-kalkulation); for the rental process in detail see [Renting a container: process, contract and costs](/en/ratgeber/container-mieten-ablauf).
+
+## Break-even: when does buying pay off?
+
+The rule of thumb "buying pays off after one to two years" can be checked for a simple storage container. Assumptions (example, not quotes): used 20 ft storage container, purchase price €2,400, €250 per trip (roll-off/hook-lift truck, local area), rent €95 per month. When renting, delivery and collection are one-off costs, not monthly.
+
+| Scenario | Cost of buying | Cost of renting | Break-even |
+|---|---|---|---|
+| Buy, no resale | €2,400 + €250 delivery = €2,650 | €500 transport + €95 per month | approx. 23 months (€2,150 ÷ €95) |
+| Buy, resale at €1,700 | €2,400 + 2 × €250 − €1,700 = €1,200 | €500 transport + €95 per month | approx. 8 months (€700 ÷ €95) |
+
+Two things stand out: a container that can later be resold shifts the calculation strongly in favour of buying, and whether the assumed resale value is realistic depends on condition and the market (see [Selling a used container](/en/ratgeber/container-gebraucht-verkaufen) and [Running costs and depreciation](/en/ratgeber/container-betriebskosten-wertverlust)). For insulated office and sanitary containers the break-even comes later, because technical equipment, maintenance and depreciation weigh more heavily. For your own figures, use the [buy-or-rent calculator](/en/rechner/kaufen-oder-mieten).
+
+## Price per square metre: storage containers compared
+
+To compare areas, you can relate the purchase price to the internal floor area. For a standard-height sea container, a 20 ft unit has roughly 5.90 × 2.35 m ≈ 13.9 m² inside, a 40 ft unit roughly 12.03 × 2.35 m ≈ 28.3 m² (dimensions: [Container sizes and dimensions](/en/ratgeber/container-groessen-und-masse)).
+
+| Type | Used purchase price (approx.) | per m² internal area (approx.) |
+|---|---|---|
+| Storage container 20 ft | €1,500 – €3,000 | €108 – €216 |
+| Storage container 40 ft | €2,500 – €4,500 | €88 – €159 |
+
+Per square metre the 40 ft container is usually cheaper, but it needs more space and a more demanding delivery. The table applies only to sea-container storage, not to fitted modular units, whose price is driven by their fit-out (see [Fit-out costs by trade](/en/ratgeber/container-ausbaukosten-gewerke)).
+
+## Net, gross and dealer quotes
+
+Commercial sellers often quote net prices, i.e. plus VAT (19 % in Germany). With every quote, check whether the price is gross or net, whether delivery is included, and what applies to collection or delivery from the yard. Prices far below all comparable quotes deserve particular caution – see [Fake container dealers and advance-payment fraud](/en/ratgeber/fake-containerhaendler-vorkasse-betrug); for warranty and contract matters see [Sales contract and warranty](/en/ratgeber/container-kaufvertrag-gewaehrleistung).
 
 ## What determines the price
 
@@ -108,6 +134,6 @@ With a few considerations, you can noticeably ease the budget:
 
 ## Conclusion
 
-What a container costs depends above all on type, condition and the way it is used. A used 20 ft storage container costs approximately €1,500 – €3,000, while fitted office and sanitary containers quickly reach five-figure sums. When renting, always factor in delivery, crane and additional costs alongside the monthly rate.
+What a container costs depends above all on type, condition and the way it is used. A used 20 ft storage container costs approximately €1,500 – €3,000 (approx. €108 – €216 per m² of internal area), while fitted office and sanitary containers quickly reach five-figure sums. When renting, always factor in delivery, crane and additional costs alongside the monthly rate; for a simple storage container the calculation tips in favour of buying after roughly 8 to 23 months, depending on resale value.
 
 All figures shown are guide values (as of 2026) and not binding prices. They vary depending on condition, region and market situation. For robust budget planning, it is advisable to obtain several current quotes and to weigh buying against renting – depending on how long and for what purpose the container will actually be used.
