@@ -6,7 +6,7 @@ category: "Basics"
 icon: "ruler"
 readingTime: 10
 published: 2026-09-26
-updated: 2026-10-27
+updated: 2026-12-19
 lead: "Containers are built to be stacked – but not every stack is automatically safe. What the corner castings actually carry, when a structural engineer becomes mandatory, and what matters at the joint between coupled modules."
 order: 21
 draft: false
@@ -14,11 +14,22 @@ draft: false
 
 Containers look like a ready-made building-block system: stack them, line them up side by side, and a two-storey complex appears. The construction genuinely supports this – corner castings, module grids and connecting hardware have been standardised for decades. What is far less well known is exactly where the limits lie, and at what point "stacking them up" turns into a building structure that needs its own engineering sign-off. This guide separates the two: the mechanics of stacking and coupling on one side, and the point where a structural engineer has to get involved on the other.
 
-## Corner castings: eight points carry everything
+## Corner castings: eight nodes of the frame
 
-Every ISO shipping container has **eight corner castings** – four at the top, four at the bottom. They are not decorative; they are the only place where the container is lifted, lashed, craned and stacked. The entire load – the container's own weight, its cargo and, in a stack, the containers above it – runs through the corner posts into these eight points and onward downward.
+Every ISO shipping container has **eight corner castings** – four at the top, four at the bottom. They are not decorative; they are the points where the container is lifted, lashed, craned and stacked. The load – the container's own weight, its cargo and, in a stack, the containers above it – runs down the four corner posts of the steel frame into the lower corner castings and onward downward.
 
-That has an important consequence: a container carries loads almost entirely through its corners, not through its side walls. The corrugated steel of the walls stiffens the box against racking, but it is not a load-bearing element for vertical loads. Anyone who ignores this and stacks containers offset rather than corner-on-corner is routing the load into the wall and roof panels instead of the frame – exactly where the container is least designed to take it.
+For clarity: the load-bearing structure is the steel frame made up of corner posts and the bottom and top side rails; the corner castings are its nodes. Depending on the method, lifting is done at the four upper or the four lower corner castings, never at all eight at once.
+
+That has an important consequence: a container carries loads almost entirely through its corners, not through its side walls. The corrugated steel of the walls stiffens the box against racking but carries hardly any vertical load. Anyone who ignores this and stacks containers offset rather than corner-on-corner is routing the load into the roof, floor and wall panels instead of the corner posts – exactly where the container is least designed to take it.
+
+| Component | Role when stacking | Typical weak point |
+|---|---|---|
+| Corner posts | carry the vertical load downwards | rust at the foot, dents, impact damage |
+| Corner castings | nodes for twist lock, cone and crane | deformation, cracks at welds |
+| Bottom and top side rails | transfer load between the corners, take bending | corrosion, cut-outs in the roof area |
+| Corrugated walls | stiffen against racking, carry hardly any vertical load | cut-outs for windows and doors |
+| Timber floor on cross-members | carries the live load inside, not the stack | moisture damage, see [Repairing the floor](/en/ratgeber/container-boden-sanieren-austauschen) |
+
 
 **Room and office containers (all-round or modular containers)** are not built to ISO standard, but they are deliberately fitted with the same corner castings and compatible module grids so they can be stacked and coupled the same way. Dimensions and construction of this modular building method are covered in [Container sizes and dimensions](/en/ratgeber/container-groessen-und-masse).
 
@@ -67,6 +78,19 @@ The foundation carries 3 × 3.8 t = 11.4 t in total, i.e. approx. 2.85 t per cor
 
 The table is guidance only; the requirements are set by the German state building codes. More in [Planning permission for containers](/en/ratgeber/container-baugenehmigung).
 
+## Worked example: floor area and effort when coupling
+
+For room containers the figures from [Container sizes and dimensions](/en/ratgeber/container-groessen-und-masse) apply: a 20 ft room container offers approx. 13.0 m² of usable floor area (internally approx. 5.85 × 2.23 m); coupled, 2 × 20 ft gives approx. 26–27 m² and 4 × 20 ft approx. 52–55 m². The ranges come from that guide; the sum of the individual areas (2 × 13.0 = 26 m², 4 × 13.0 = 52 m²) forms the lower bound in each case.
+
+| Variant | Usable area (approx.) | Joints between modules | Consequence |
+|---|---|---|---|
+| 1 × 20 ft | 13.0 m² | 0 | no coupling needed |
+| 2 × 20 ft side by side | 26–27 m² | 1 longitudinal joint | seal and insulate one joint |
+| 2 × 20 ft, two storeys | 26 m² (sum of both floors) | 1 joint at floor level | structural calculation, stairs, escape route |
+| 4 × 20 ft as a block (2 × 2) | 52–55 m² | several joints, cross junction | calculation, joint design and permit generally required |
+
+The more modules come together, the more joint length has to stay permanently sealed and free of thermal bridges – which is why planning effort grows faster than floor area. Whether the installation may stay permanently depends on location, duration and use (see [Planning permission for containers](/en/ratgeber/container-baugenehmigung)); distances to the boundary are covered in [Neighbour law and boundary distances](/en/ratgeber/container-nachbarrecht-grenzabstand). The legal framework here is German.
+
 ## Placing the upper container in practice
 
 The upper container is lifted into position exactly corner-on-corner by crane. A lorry-mounted loader crane often reaches its limits on reach and lifting height here, so a mobile crane is frequently ordered; how to check lifting points, sling angles and crane reach is covered in [Lifting a container properly](/en/ratgeber/container-richtig-anheben). The connecting hardware is then fitted and the stack secured against being lifted by wind. If the upper floor is intended for occupation, access, stairs and an escape route come into play – these too are governed by the state building code and belong in the discussion with the building authority.
@@ -80,6 +104,18 @@ Coupling two modules side by side into one continuous room means removing the di
 3. **Thermal bridging at the joint.** The seam between two insulated modules is one of the most common places for condensation and mould, because the insulation layer is interrupted there. A continuous insulation layer or an insulated joint profile is therefore not a cosmetic detail but a matter of building physics. Background on this in [Thermal bridges in containers](/en/ratgeber/waermebruecken-container).
 
 Manufacturers typically supply coupling solutions – including corridors, stairs and landings – as a matched system. That is why factory-engineered coupling causes noticeably fewer problems in practice than an improvised connection bolted together afterwards between two containers bought separately.
+
+## Storage or occupation: decision aid
+
+| Question | If "yes" |
+|---|---|
+| Will people regularly be in the upper storey? | Plan for calculation, stairs and escape route |
+| Will wall or roof cut-outs be made? | Coordinate cut-out reinforcement with the engineer |
+| Is the installation to stand for more than a few months? | Clarify connecting hardware for permanent use, wind securing and permit question |
+| Are the containers on uneven or soft ground? | Foundation with height adjustment, see [Container foundations](/en/ratgeber/container-fundament) |
+| Were the containers bought used? | Check the frame beforehand, see [Inspection and test record](/en/ratgeber/container-besichtigung-pruefprotokoll) |
+
+Delivery matters too: if modules arrive already fitted out, coordinate the process with [Delivery and acceptance record](/en/ratgeber/container-anlieferung-abnahmeprotokoll) so dimensional deviations are noticed before lifting into place.
 
 ## Checklist before stacking or coupling
 
