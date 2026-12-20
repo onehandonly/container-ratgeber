@@ -6,7 +6,7 @@ category: "Basics"
 icon: "container"
 readingTime: 12
 published: 2026-09-25
-updated: 2026-10-25
+updated: 2026-12-20
 lead: "Anyone buying, renting or converting a container quickly runs into jargon from shipping, trade and building law. This glossary explains the key terms briefly, with no prior knowledge required."
 order: 23
 draft: false
@@ -110,6 +110,61 @@ An item connected to land only for a temporary purpose (section 95 of the German
 
 **Warranty**
 A seller's statutory liability for defects that already existed at the time of sale. Private sellers frequently exclude it by contract. When a dealer sells used goods to a consumer, the warranty can be shortened but not excluded under German law; between businesses it can be excluded. Covered in detail in [Purchase contract & warranty](/en/ratgeber/container-kaufvertrag-gewaehrleistung).
+
+## Transport and delivery
+
+**Tipper with lowering arms (Absetzkipper)**
+Lorry with lowering arms behind the vehicle that sets down small containers (roughly up to 10 ft) and skips. About €120–250 per trip in the local area. It is generally not the right vehicle for 20-foot containers.
+
+**Hook-lift lorry (Abrollkipper)**
+Lorry with a hook arm that loads and sets down the container via a roll-off platform. About €180–350 per trip locally; it needs room to manoeuvre backwards.
+
+**Lorry with loader crane**
+Vehicle with its own crane that sets the container down precisely, from the side or over obstacles. About €350–800 per trip locally; outriggers and clear space above the site are required. Prices and worked examples in [Transport costs](/en/ratgeber/container-transport-lieferkosten).
+
+**Failed delivery**
+A trip where the container cannot be set down, for example because the access route is blocked or cannot bear the load. It is usually charged and can be avoided by preparation, see [Delivery and handover record](/en/ratgeber/container-anlieferung-abnahmeprotokoll).
+
+**Handover record (Abnahmeprotokoll)**
+Written documentation of condition and container number at handover, backed by photos. Damage documented at handover can be resolved; undocumented damage rarely can. Procedure and template in [Delivery and handover record](/en/ratgeber/container-anlieferung-abnahmeprotokoll).
+
+**Slinging / lifting**
+Lifting at the corner castings with chain, spreader or forks. Depending on the method, lifting uses the four upper or the four lower corner castings, never all eight. See [Lifting a container correctly](/en/ratgeber/container-richtig-anheben).
+
+## Buying, renting and financing
+
+**Ex stock**
+The price applies to the container at the dealer's site. Delivery, unloading and collection come on top. When comparing offers, always treat "delivered" and "ex stock" separately.
+
+**Monthly rent**
+Ongoing rent excluding transport. When renting, delivery and collection are one-off costs, not a monthly item. How providers calculate is covered in [Rental prices and calculation](/en/ratgeber/container-mietpreise-kalkulation).
+
+**Break-even**
+The point from which buying is cheaper overall than renting. It depends strongly on whether a resale value is included. A worked example is in [Buy or rent a container?](/en/ratgeber/container-kaufen-oder-mieten).
+
+**Depreciation and residual value**
+The difference between the purchase price and the later sale proceeds. It is easily overlooked but, alongside transport and installation, a cost block; see [Running costs and depreciation](/en/ratgeber/container-betriebskosten-wertverlust).
+
+**Leasing and hire purchase**
+Two financing routes with different ownership positions: with leasing the lessor remains the owner, with hire purchase ownership passes to you after the last instalment. Contract details differ by provider. More under [Leasing](/en/kaufen-mieten/kauf/leasing) and [Hire purchase](/en/kaufen-mieten/kauf/mietkauf).
+
+**Advance payment**
+Payment before delivery or inspection. It is a typical feature of scams by sham dealers; warning signs in [Fake container dealers](/en/ratgeber/fake-containerhaendler-vorkasse-betrug).
+
+## Condition terms at a glance
+
+Dealer terms are not uniformly standardised; the table is a guide, not a binding classification. Never rely on a label alone – rely on the inspection.
+
+| Term | Typical meaning | Better suited for | To check |
+| --- | --- | --- | --- |
+| One-trip | one freight voyage, hardly any wear | conversion, living, visible use | paint damage from transport, floor condition |
+| Cargo-worthy | seaworthy, valid CSC plate | demanding storage, conversion | plate, watertightness, door |
+| WWT | wind and watertight, no sea-transport approval | simple storage on land | rust on roof and base frame, seals |
+| As-is | condition not guaranteed | only after inspection | everything, clarify the warranty |
+
+## Example: reading offer terms together
+
+An offer reads: "20 ft WWT, ex stock, €2,400, collection possible." Anyone who knows the terms in this glossary asks three questions: which vehicle delivers and at what cost per trip (a tipper with lowering arms is not enough for 20 ft; a hook-lift lorry or loader crane is realistic)? Which condition is guaranteed in writing? How is the handover documented? Only then can an "ex stock" price be compared with a "delivered" price.
 
 ## Example: reading an offer
 

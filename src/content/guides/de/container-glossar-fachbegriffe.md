@@ -6,7 +6,7 @@ category: "Grundlagen"
 icon: "container"
 readingTime: 12
 published: 2026-09-25
-updated: 2026-10-25
+updated: 2026-12-20
 lead: "Wer Container kauft, mietet oder umbaut, stößt schnell auf Fachjargon aus Schifffahrt, Handel und Baurecht. Dieses Glossar erklärt die wichtigsten Begriffe kurz und ohne Vorwissen."
 order: 23
 draft: false
@@ -110,6 +110,61 @@ Sache, die nur zu einem vorübergehenden Zweck mit einem Grundstück verbunden i
 
 **Gewährleistung**
 Gesetzliche Haftung des Verkäufers für Mängel, die bereits beim Kauf vorhanden waren. Bei privaten Verkäufen wird sie häufig vertraglich ausgeschlossen. Verkauft ein Händler an einen Verbraucher, kann er sie bei Gebrauchtware verkürzen, aber nicht ausschließen; zwischen Unternehmen ist ein Ausschluss dagegen möglich. Ausführlich in [Kaufvertrag & Gewährleistung](/ratgeber/container-kaufvertrag-gewaehrleistung).
+
+## Transport und Lieferung
+
+**Absetzkipper**
+Lkw mit Absetzarmen hinter dem Fahrzeug, der kleine Container (grob bis 10 Fuß) und Mulden absetzt. Ca. 120–250 € je Fahrt im Nahbereich. Für 20-Fuß-Container ist er in der Regel nicht das passende Fahrzeug.
+
+**Abrollkipper (Hakenlift)**
+Lkw mit Hakenarm, der den Container über eine Abrollplattform auflädt und absetzt. Ca. 180–350 € je Fahrt im Nahbereich; er braucht einen Rangierweg nach hinten.
+
+**Lkw mit Ladekran**
+Fahrzeug mit eigenem Kran, der den Container seitlich oder über Hindernisse hinweg präzise absetzt. Ca. 350–800 € je Fahrt im Nahbereich; Stützen und freier Raum über dem Stellplatz sind nötig. Preise und Rechenbeispiele in [Transportkosten](/ratgeber/container-transport-lieferkosten).
+
+**Fehlfahrt**
+Anfahrt, bei der der Container nicht abgesetzt werden kann, etwa wegen blockierter oder nicht tragfähiger Zufahrt. Sie wird in der Regel berechnet und lässt sich durch Vorbereitung vermeiden, siehe [Anlieferung und Abnahmeprotokoll](/ratgeber/container-anlieferung-abnahmeprotokoll).
+
+**Abnahmeprotokoll**
+Schriftliche Dokumentation von Zustand und Containernummer bei der Übergabe, ergänzt durch Fotos. Ein bei der Übergabe dokumentierter Schaden lässt sich klären, ein undokumentierter selten. Ablauf und Muster in [Anlieferung und Abnahmeprotokoll](/ratgeber/container-anlieferung-abnahmeprotokoll).
+
+**Anschlagen / Anheben**
+Heben am Eckbeschlag mit Kette, Traverse oder Gabel. Gehoben wird je nach Methode an den vier oberen oder den vier unteren Eckbeschlägen, nie an allen acht. Siehe [Container richtig anheben](/ratgeber/container-richtig-anheben).
+
+## Kauf, Miete und Finanzierung
+
+**Kauf ab Lager**
+Der Preis gilt für den Container am Standort des Händlers. Lieferung, Abladen und Rückholung kommen hinzu. Beim Preisvergleich zwischen Angeboten sollten Sie immer „frei Haus" und „ab Lager" getrennt betrachten.
+
+**Mietpreis pro Monat**
+Laufende Miete ohne Transport. Anlieferung und Abholung fallen bei Miete als Einmalkosten an und sind keine Monatsposition. Wie Anbieter kalkulieren, steht in [Mietpreise und Kalkulation](/ratgeber/container-mietpreise-kalkulation).
+
+**Break-even**
+Zeitpunkt, ab dem Kaufen insgesamt günstiger ist als Mieten. Er hängt stark davon ab, ob ein Wiederverkaufserlös eingerechnet wird. Ein durchgerechnetes Beispiel finden Sie in [Container kaufen oder mieten?](/ratgeber/container-kaufen-oder-mieten).
+
+**Wertverlust und Restwert**
+Differenz zwischen Kaufpreis und dem späteren Verkaufserlös. Sie wird gern übersehen, ist aber neben Transport und Aufstellung ein Kostenblock; Einordnung in [Betriebskosten und Wertverlust](/ratgeber/container-betriebskosten-wertverlust).
+
+**Leasing und Mietkauf**
+Zwei Finanzierungswege mit unterschiedlicher Eigentumslage: Beim Leasing bleibt der Leasinggeber Eigentümer, beim Mietkauf geht das Eigentum nach Ende der Ratenzahlung auf Sie über. Die Vertragsdetails unterscheiden sich je Anbieter. Mehr unter [Leasing](/kaufen-mieten/kauf/leasing) und [Mietkauf](/kaufen-mieten/kauf/mietkauf).
+
+**Vorkasse**
+Zahlung vor Lieferung oder Besichtigung. Sie ist ein typisches Merkmal von Betrugsmaschen mit Scheinhändlern; Warnzeichen in [Fake-Containerhändler](/ratgeber/fake-containerhaendler-vorkasse-betrug).
+
+## Zustandsbegriffe im Überblick
+
+Die Händlerbegriffe sind nicht einheitlich genormt; die Tabelle ist eine Orientierung, keine verbindliche Klassifikation. Verlassen Sie sich nie allein auf eine Bezeichnung, sondern auf die Besichtigung.
+
+| Begriff | Typische Bedeutung | Eher geeignet für | Zu prüfen |
+| --- | --- | --- | --- |
+| One-Trip | eine Fracht-Fahrt, kaum Gebrauchsspuren | Ausbau, Wohnen, sichtbare Nutzung | Lackschäden vom Transport, Bodenzustand |
+| Cargo-worthy | seetüchtig, CSC-Plakette gültig | anspruchsvolle Lager, Ausbau | Plakette, Dichtigkeit, Tür |
+| WWT | wind- und wasserdicht, ohne Seetransport-Zulassung | einfaches Lager an Land | Rost an Dach und Bodenrahmen, Dichtungen |
+| Als-ist-Ware | Zustand nicht zugesichert | nur nach Besichtigung | alles, Gewährleistung klären |
+
+## Beispiel: Angebotsbegriffe zusammen lesen
+
+Ein Angebot lautet: „20 ft WWT, ab Lager, 2.400 €, Abholung möglich." Wer die Begriffe aus diesem Glossar kennt, stellt drei Rückfragen: Welches Fahrzeug liefert und mit welchen Kosten je Fahrt (Absetzkipper reicht für 20 Fuß nicht, Abrollkipper oder Ladekran sind realistisch)? Welcher Zustand ist schriftlich zugesichert? Wie wird die Übergabe dokumentiert? Damit lässt sich ein Preis „ab Lager" überhaupt erst mit einem Preis „frei Haus" vergleichen.
 
 ## Beispiel: ein Angebot lesen
 
