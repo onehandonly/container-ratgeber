@@ -6,7 +6,7 @@ category: "Praxis"
 icon: "container"
 readingTime: 9
 published: 2026-10-09
-updated: 2026-10-09
+updated: 2026-12-21
 lead: "Ein Pop-up-Store im Container ist ein befristeter Test mit kalkulierbaren Fixkosten. Ob er sich lohnt, entscheidet nicht der Container, sondern die Umsatzschwelle pro Öffnungstag – und ob Standort und Genehmigung rechtzeitig geklärt sind."
 order: 117
 draft: false
@@ -63,17 +63,17 @@ Das folgende Beispiel geht von einem gemieteten 20-Fuß-Container als Verkaufsei
 
 | Posten | Ansatz | Kosten (ca.) |
 |---|---|---|
-| Miete Verkaufscontainer | 3 × 300 – 600 € | 900 – 1.800 € |
-| Anlieferung und Abholung | je Fahrt, ggf. mit Kran | 500 – 1.200 € |
+| Miete Verkaufscontainer (isolierter Raumcontainer, Spanne wie Bürocontainer) | 3 × 150 – 350 € | 450 – 1.050 € |
+| Anlieferung und Abholung | 2 Fahrten à ca. 180 – 800 € (Abrollkipper bis Lkw mit Ladekran) | 360 – 1.600 € |
 | Standfläche | Pacht oder Platzmiete für 3 Monate | 300 – 2.400 € |
 | Gebühren (z. B. Sondernutzung, Anzeigen) | je nach Kommune | 100 – 600 € |
 | Strom und Verbrauch | 3 Monate | 150 – 450 € |
 | Branding / Folierung | einmalig | 300 – 1.500 € |
 | Einrichtung (Regal, Theke, Kassensystem) | einmalig | 600 – 2.500 € |
 | Versicherung | Inhalt, Haftpflicht | 100 – 300 € |
-| **Summe Fixkosten** | | **ca. 2.950 – 10.750 €** |
+| **Summe Fixkosten** | | **ca. 2.360 – 10.400 €** |
 
-Nicht enthalten sind Personal, Waren, Marketing und Steuern. Zum Vergleich: Ein gebrauchter 20-Fuß-Lagercontainer mit Lieferung und späterer Abholung liegt grob bei ca. 2.500 €, ausgebaut zum Verkaufsraum aber deutlich darüber – Spannen im Ratgeber [Was kostet ein Container?](/ratgeber/was-kostet-ein-container) und unter [Ausbaukosten nach Gewerken](/ratgeber/container-ausbaukosten-gewerke).
+Nicht enthalten sind Personal, Waren, Marketing und Steuern. Zum Vergleich: Ein gebrauchter 20-Fuß-Lagercontainer kostet gekauft samt Lieferung und späterer Abholung grob ca. 2.900 € (2.400 € plus je 250 € pro Fahrt), ausgebaut zum Verkaufsraum aber deutlich darüber – Spannen im Ratgeber [Was kostet ein Container?](/ratgeber/was-kostet-ein-container) und unter [Ausbaukosten nach Gewerken](/ratgeber/container-ausbaukosten-gewerke).
 
 ### Umsatzschwelle pro Öffnungstag
 
@@ -81,15 +81,31 @@ Die Frage lautet: Wie viel müssen Sie täglich verkaufen, damit die Fixkosten g
 
 **Umsatzschwelle = Fixkosten ÷ Rohertragsmarge**
 
-Angenommen, die Marge liegt bei 40 % und Sie öffnen an 72 Tagen (etwa 6 Tage pro Woche über 12 Wochen):
+Angenommen, die Marge liegt bei 40 % und Sie öffnen an 72 Tagen (etwa 6 Tage pro Woche über 12 Wochen). Das mittlere Szenario ist ein angenommener Fall, kein Mittelwert der Spanne:
 
 | Szenario | Fixkosten | Umsatzschwelle gesamt | pro Öffnungstag |
 |---|---|---|---|
-| günstig | 2.950 € | ca. 7.375 € | ca. 102 € |
+| günstig | 2.360 € | ca. 5.900 € | ca. 82 € |
 | mittel | 6.000 € | ca. 15.000 € | ca. 208 € |
-| teuer | 10.750 € | ca. 26.875 € | ca. 373 € |
+| teuer | 10.400 € | ca. 26.000 € | ca. 361 € |
 
 Bei einer Marge von nur 30 % steigt der mittlere Wert auf ca. 278 € pro Tag. Personalkosten sind dabei noch nicht gedeckt: Wer selbst im Container steht, sollte den eigenen Zeitaufwand ehrlich mit einrechnen. Prüfen Sie außerdem, ob Sie an 72 Tagen realistisch öffnen können – Wetter, Feiertage und Krankheit senken die Zahl.
+
+### Was die Schwelle in Kundenzahlen bedeutet
+
+Aus der Tagesschwelle lässt sich ablesen, wie viele zahlende Kundinnen und Kunden pro Öffnungstag nötig sind. Das hängt vom durchschnittlichen Bon ab (Marge 40 %, 72 Öffnungstage, auf eine Nachkommastelle gerundet):
+
+| Szenario | Schwelle pro Tag | bei Ø-Bon 15 € | bei Ø-Bon 25 € | bei Ø-Bon 40 € |
+|---|---|---|---|---|
+| günstig | ca. 82 € | 5,5 Kunden | 3,3 Kunden | 2,0 Kunden |
+| mittel | ca. 208 € | 13,9 Kunden | 8,3 Kunden | 5,2 Kunden |
+| teuer | ca. 361 € | 24,1 Kunden | 14,4 Kunden | 9,0 Kunden |
+
+Lesehilfe: Ein teurer Auftritt mit niedrigem Bon braucht mehr als 24 Käufe pro Tag – bei einem Standort mit wenig Laufkundschaft ist das die eigentliche Hürde, nicht der Containerpreis.
+
+### Mit Personal gerechnet
+
+Im mittleren Szenario kämen bei angenommenen 1.500 € Personalkosten pro Monat (Aushilfe oder kalkulatorischer Eigenlohn, drei Monate = 4.500 €) die Kosten auf 10.500 €. Die Umsatzschwelle steigt dann auf 10.500 ÷ 0,4 = 26.250 €, also auf ca. 365 € pro Öffnungstag – gegenüber ca. 208 € ohne Personal. Der Personalansatz ist eine Annahme zur Veranschaulichung; setzen Sie Ihren tatsächlichen Wert ein.
 
 ## Standort und Genehmigung
 
@@ -99,7 +115,7 @@ Ein befristeter Container ist rechtlich nicht automatisch unproblematisch. Entsc
 - **Ist der Standort baurechtlich zulässig?** Ob für den Container eine Baugenehmigung erforderlich ist, hängt von Standort, Dauer und Nutzung ab; maßgeblich sind die Landesbauordnungen und die örtlichen Vorgaben. Mehr dazu im Ratgeber [Container und Baugenehmigung](/ratgeber/container-baugenehmigung).
 - **Passt die Nutzung zum Gebiet?** Verkauf an Endkunden kann in Gewerbe-, Misch- und Kerngebieten anders zu bewerten sein als in Wohn- oder Außenbereichen ([Bebauungsplan und Außenbereich](/ratgeber/container-bebauungsplan-aussenbereich)).
 
-Dazu kommen betriebliche Pflichten: Gewerbeanmeldung, gegebenenfalls Erlaubnisse je nach Sortiment (zum Beispiel für Lebensmittel oder Alkohol), Preisauszeichnung, ordnungsgemäße Kassenführung und die Einhaltung von Ladenöffnungszeiten. Diese Regeln sind teils Landesrecht und können sich unterscheiden – fragen Sie bei Gewerbeamt und Ordnungsamt nach, bevor Sie bestellen.
+Dazu kommen betriebliche Pflichten: Gewerbeanmeldung, gegebenenfalls Erlaubnisse je nach Sortiment (zum Beispiel für Lebensmittel oder Alkohol), Preisauszeichnung, ordnungsgemäße Kassenführung und die Einhaltung von Ladenöffnungszeiten. Diese Regeln sind teils Landesrecht und können sich unterscheiden – fragen Sie bei Gewerbeamt und Ordnungsamt nach, bevor Sie bestellen. Soll der Container nicht nur einige Wochen, sondern dauerhaft Speisen oder Getränke verkaufen, gelten andere Maßstäbe – siehe [Container als Imbiss oder Kiosk im Dauerbetrieb](/ratgeber/container-imbiss-kiosk-dauerbetrieb).
 
 ## Technik und Ausstattung
 

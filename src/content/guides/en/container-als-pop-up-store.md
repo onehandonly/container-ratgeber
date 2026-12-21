@@ -6,7 +6,7 @@ category: "Practice"
 icon: "container"
 readingTime: 9
 published: 2026-10-09
-updated: 2026-10-09
+updated: 2026-12-21
 lead: "A container pop-up store is a time-limited test with predictable fixed costs. Whether it pays off is decided not by the container but by the break-even revenue per trading day – and by whether location and permits are settled in time."
 order: 117
 draft: false
@@ -63,17 +63,17 @@ The example assumes a rented 20 ft container as a shop unit standing on private 
 
 | Item | Basis | Cost (approx.) |
 |---|---|---|
-| Rent of shop container | 3 × €300 – 600 | €900 – 1,800 |
-| Delivery and collection | per trip, crane if needed | €500 – 1,200 |
+| Rent of shop container (insulated modular unit, range as for an office container) | 3 × €150 – 350 | €450 – 1,050 |
+| Delivery and collection | 2 trips at approx. €180 – 800 each (roll-off truck up to truck with loader crane) | €360 – 1,600 |
 | Site | lease or pitch fee for 3 months | €300 – 2,400 |
 | Fees (e.g. special use, notifications) | depending on municipality | €100 – 600 |
 | Electricity and consumption | 3 months | €150 – 450 |
 | Branding / wrapping | one-off | €300 – 1,500 |
 | Fit-out (shelves, counter, till system) | one-off | €600 – 2,500 |
 | Insurance | contents, liability | €100 – 300 |
-| **Total fixed costs** | | **approx. €2,950 – 10,750** |
+| **Total fixed costs** | | **approx. €2,360 – 10,400** |
 
-Staff, stock, marketing and taxes are not included. For comparison: a used 20 ft storage container with delivery and later collection comes to roughly €2,500, but is considerably more once fitted out as a shop – ranges in [What does a container cost?](/en/ratgeber/was-kostet-ein-container) and [Fit-out costs by trade](/en/ratgeber/container-ausbaukosten-gewerke).
+Staff, stock, marketing and taxes are not included. For comparison: a used 20 ft storage container bought with delivery and later collection comes to roughly €2,900 (€2,400 plus €250 per trip), but is considerably more once fitted out as a shop – ranges in [What does a container cost?](/en/ratgeber/was-kostet-ein-container) and [Fit-out costs by trade](/en/ratgeber/container-ausbaukosten-gewerke).
 
 ### Break-even revenue per trading day
 
@@ -81,15 +81,31 @@ The question is: how much must you sell each day to cover fixed costs? You need 
 
 **Break-even revenue = fixed costs ÷ gross margin**
 
-Assume a margin of 40 % and 72 trading days (about six days a week over 12 weeks):
+Assume a margin of 40 % and 72 trading days (about six days a week over 12 weeks). The medium scenario is an assumed case, not the mean of the range:
 
 | Scenario | Fixed costs | Total break-even revenue | per trading day |
 |---|---|---|---|
-| low | €2,950 | approx. €7,375 | approx. €102 |
+| low | €2,360 | approx. €5,900 | approx. €82 |
 | medium | €6,000 | approx. €15,000 | approx. €208 |
-| high | €10,750 | approx. €26,875 | approx. €373 |
+| high | €10,400 | approx. €26,000 | approx. €361 |
 
 With a margin of only 30 %, the medium value rises to approx. €278 per day. Staff costs are not covered yet: if you run the shop yourself, include your own time honestly. Also check whether you can realistically open on 72 days – weather, public holidays and illness reduce the number.
+
+### What the threshold means in customer numbers
+
+The daily threshold shows how many paying customers you need per trading day. That depends on the average basket (40 % margin, 72 trading days, rounded to one decimal place):
+
+| Scenario | Threshold per day | at €15 basket | at €25 basket | at €40 basket |
+|---|---|---|---|---|
+| low | approx. €82 | 5.5 customers | 3.3 customers | 2.0 customers |
+| medium | approx. €208 | 13.9 customers | 8.3 customers | 5.2 customers |
+| high | approx. €361 | 24.1 customers | 14.4 customers | 9.0 customers |
+
+How to read it: an expensive set-up with a low basket needs more than 24 sales a day. On a site with little passing trade that is the real hurdle, not the price of the container.
+
+### Including staff
+
+In the medium scenario, assuming staff costs of €1,500 per month (a part-timer or a notional owner's wage; three months = €4,500), costs rise to €10,500. The break-even revenue then becomes 10,500 ÷ 0.4 = €26,250, or approx. €365 per trading day, compared with approx. €208 without staff. The staff figure is an assumption for illustration; use your own.
 
 ## Location and permits
 
@@ -99,7 +115,7 @@ A temporary container is not automatically legally straightforward. Three questi
 - **Is the location permissible under building law?** Whether a building permit is required depends on location, duration and use; the state building codes and local rules apply. More in [Containers and building permits](/en/ratgeber/container-baugenehmigung).
 - **Does the use fit the zone?** Retail to end customers may be assessed differently in commercial, mixed and core zones than in residential or outlying areas ([Zoning plan and outlying areas](/en/ratgeber/container-bebauungsplan-aussenbereich)).
 
-There are also operating duties: business registration, permits depending on the range (for example food or alcohol), price labelling, proper till records and compliance with shop opening hours. Some of these rules are state law and differ – ask the trade office and the public order office before you order.
+There are also operating duties: business registration, permits depending on the range (for example food or alcohol), price labelling, proper till records and compliance with shop opening hours. Some of these rules are state law and differ – ask the trade office and the public order office before you order. If the container is to sell food or drink permanently rather than for a few weeks, different standards apply – see [Container as a permanent snack bar or kiosk](/en/ratgeber/container-imbiss-kiosk-dauerbetrieb).
 
 ## Technology and equipment
 
