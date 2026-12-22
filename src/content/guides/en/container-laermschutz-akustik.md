@@ -1,12 +1,12 @@
 ---
 title: "Noise Control and Acoustics in a Container: Drumming, Echo and Neighbours"
-description: "Why containers are noisy, which sound paths exist and which measures work: worked examples on weak points and reverberation, rain noise, impact sound and limit values for neighbours (German rules)."
+description: "Why containers are noisy, which sound paths exist and which measures work: worked examples on weak points, reverberation, distance and lost space, rain noise, impact sound and limit values for neighbours (German rules)."
 lang: "en"
 category: "Living"
 icon: "wohn"
-readingTime: 9
+readingTime: 12
 published: 2026-09-30
-updated: 2026-09-30
+updated: 2026-12-22
 lead: "A steel container drums in the rain, echoes when you talk and carries footsteps. Where the sound really comes from – and which measures bring it under control."
 order: 75
 draft: false
@@ -58,6 +58,8 @@ The result: the window (only about 8.5 % of the wall area) costs 2.5 to 5.6 dB i
 
 **Leaks matter even more.** If just 1 % of the area stays open (gaps, cable penetrations, ventilation slots, a badly closing door), that limits the overall insulation to roughly 20 dB – no matter how good the rest of the wall is (−10 · log10 0.01 = 20). This is why airtight detailing of connections matters at least as much as the thickness of insulation in acoustically demanding containers. If you cut in windows and doors, seal the joints with permanently elastic sealant; details on the openings are in [Retrofitting windows and doors](/en/ratgeber/container-fenster-tueren-nachruesten).
 
+Airtight does not mean without fresh air, however: the better the joints are sealed, the more you depend on planned ventilation, for instance through sound-attenuated air inlets and outlets. A permanently tilted window largely cancels out the effort put into sound insulation. Basics in [Ventilating a container](/en/ratgeber/container-belueftung).
+
 ## Worked example 2: reverberation in a 20 ft container
 
 Reverberation time describes how long a sound keeps ringing in a room. A rough estimate uses Sabine's formula:
@@ -98,6 +100,17 @@ Two practical notes:
 - **Two layers beat one thick one.** For drywall partitions, double boarding with staggered joints is usually more effective than a single board of the same total thickness, because the joints of the first layer are covered by the second.
 - **Mineral wool rather than rigid foam when sound matters.** Open, fibrous insulation damps the air vibrations in the cavity. Stiff rigid foam boards do not. For thermal insulation, rigid foam may still have its place; the thermal-bridge issue is covered in [Thermal bridges in containers](/en/ratgeber/waermebruecken-container).
 
+## What acoustic measures cost in space
+
+Extra boarding and mineral wool come out of an already tight interior. **Assumption:** the wall build-up adds 8 cm on all four sides.
+
+| Condition | Internal dimensions approx. | Floor area approx. |
+| --- | --- | --- |
+| Raw | 5.90 × 2.35 m | 13.9 m² |
+| With 8 cm build-up all round | 5.74 × 2.19 m | 12.6 m² |
+
+That is about 1.3 m² less. In height, a suspended ceiling and floating floor add up too: with an assumed 10 cm of ceiling and 8 cm of floor build-up, a standard container of 2.39 m is left with only about 2.21 m, a high cube of 2.70 m with about 2.52 m. If you want to use the room permanently and care about sound, consider a [high cube](/en/container/high-cube-container) from the start and check the clear room height required for your use.
+
 ## Rain noise in detail
 
 Rain is the classic, because the roof is the largest and most strongly excited surface. The sheet vibrates and the interior is the back of the membrane. What helps, in order of effectiveness:
@@ -129,9 +142,26 @@ The immission limit values of Germany's TA Lärm serve as an orientation (it app
 | Purely residential area | 50 dB(A) | 35 dB(A) |
 | General residential area | 55 dB(A) | 40 dB(A) |
 | Core, village and mixed-use area | 60 dB(A) | 45 dB(A) |
+| Urban area (urbanes Gebiet) | 63 dB(A) | 45 dB(A) |
 | Commercial area | 65 dB(A) | 50 dB(A) |
 
+At night, the loudest full hour is what counts. In purely and general residential areas (as well as spa areas and at hospitals), a surcharge of 6 dB also applies during particularly sensitive times, on working days roughly from 6 to 7 am and from 8 to 10 pm, and at certain times on Sundays and public holidays.
+
 For context: a level difference of 10 dB is perceived roughly as a doubling or halving of loudness, and +3 dB means twice the sound power. A device running at night that reaches 40 dB(A) at the neighbour's window in a general residential area is exactly at the limit; doubling the source (+3 dB) exceeds it.
+
+### Worked example 3: how much distance does an outdoor unit need?
+
+**Assumption:** an outdoor unit, for instance of an air conditioner on an office container, produces a sound pressure level of 55 dB(A) at 1 m. In open terrain, the level from a small source falls by approximately 6 dB each time the distance doubles: Lp(r) = Lp(1 m) − 20 · log10 r.
+
+| Distance to the neighbour's window | One unit | Two identical units (+3 dB) |
+| --- | --- | --- |
+| 2 m | approx. 49 dB(A) | approx. 52 dB(A) |
+| 4 m | approx. 43 dB(A) | approx. 46 dB(A) |
+| 8 m | approx. 37 dB(A) | approx. 40 dB(A) |
+
+To meet 40 dB(A) at night in a general residential area on paper, one unit needs about 5.6 m of distance and two units about 7.9 m. This is only a first estimate: reflections from walls (including the container wall itself), tonal noise and other installations already present can worsen the result.
+
+**Watch the data sheet:** manufacturers often state the **sound power level**, not the sound pressure level at a given distance. Both are in decibels but are not comparable. For a source on hard ground, the sound pressure level at 1 m is approximately 8 dB below the sound power level.
 
 Important: for leisure and hobby noise, music or lawn mowing, other rules partly apply (state emission-control laws, municipal by-laws, quiet hours). You will find the zoning of your plot in the development plan; for distances and neighbour issues see [Neighbour law and boundary distances](/en/ratgeber/container-nachbarrecht-grenzabstand).
 
