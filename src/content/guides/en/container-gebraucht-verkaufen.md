@@ -4,9 +4,9 @@ description: "Selling a used shipping container: assess its value realistically,
 lang: "en"
 category: "Buying advice"
 icon: "euro"
-readingTime: 11
+readingTime: 14
 published: 2026-10-01
-updated: 2026-10-01
+updated: 2026-12-23
 lead: "If you no longer need a container, you do not have to scrap it. How to set a defensible price, write a reliable listing, sell on a sound legal footing and get the loading done without disputes."
 order: 45
 draft: false
@@ -29,6 +29,18 @@ Before writing a listing, take a short look at the alternatives.
 | Container is rusted through or leaking | Calculate scrap or repair | Sell as a project unit or for recycling, not as a "storage container" |
 
 Why a conversion is only partly reflected in the sale price is explained in more detail in [Container running costs and depreciation](/en/ratgeber/container-betriebskosten-wertverlust).
+
+### Worked example: keep it through a break, or sell and buy again?
+
+Suppose you do not need the 20 ft storage container for a while but expect to need one again later. You could sell today for approx. €1,750 and later buy another used container for approx. €2,400 (both assumptions). If the buyer pays for collection, you are left with:
+
+| Item | Delivery by hook-lift | Delivery by lorry with loader crane |
+| --- | --- | --- |
+| Price difference (€2,400 − €1,750) | €650 | €650 |
+| New delivery | approx. €250 | approx. €350–800 |
+| **Cost of the interim solution** | **approx. €900** | **approx. €1,000–1,450** |
+
+If the container stands on your own land and is not in the way, keeping it is cheaper in this example as long as care and insurance during the break cost less than this sum. If you pay ground rent instead, divide the amount by the monthly rent: at an assumed €50 a month and €900 interim cost, keeping pays off for up to 18 months (€900 ÷ €50 = 18).
 
 ## Assessing the value realistically
 
@@ -57,6 +69,19 @@ Five years ago you bought a used 20 ft storage container for €2,500. As a guid
 
 As an asking price you would then set somewhat higher, around €1,900 to €2,000, to leave room for negotiation. The figures are a thought model – what matters is the method: **comparison value minus documented defects**, not wish price.
 
+### Do the sums from the buyer's side
+
+A buyer does not compare your price with a dealer's price but the total delivered to their site. In a private sale ex location, transport comes on top (local area, per journey, see [Transport and delivery costs](/en/ratgeber/container-transport-lieferkosten)):
+
+| Collection | Transport approx. | Buyer's total at a €1,750 price |
+| --- | --- | --- |
+| Hook-lift (access and container suitable) | €180–350 | approx. €1,930–2,100 |
+| Lorry with loader crane | €350–800 | approx. €2,100–2,550 |
+
+Two things follow. First, photos of the access and standing area are worth real money, because a buyer who can see that no crane is needed budgets less for transport. Second, if a dealer offers a delivered unit in similar condition for less than your total, your price is too high.
+
+It is worth checking the other direction too: if a dealer offers, say, €1,300 including collection (assumption), the gap to a private sale is €450. Against it stand the listing, viewings, checking payment and the risk of a longer wait.
+
 ## Documents and preparation
 
 The more complete your documents, the fewer questions and the more credible the offer. Gather:
@@ -83,6 +108,15 @@ A good listing saves you phone calls and filters out unserious enquiries. At min
 
 Avoid wording that commits you later: "watertight" or "perfect" are statements about condition that the buyer can rely on. Write only what you have verified, and otherwise describe the condition factually.
 
+### Sample listing to adapt
+
+> **Used 20 ft storage container, private sale**
+> Standard height, year of manufacture per plate: [year]. Condition: [e.g. surface rust on the left side wall, floor patched at the rear right, right-hand locking bar stiff]. Checked on [date]: [what you actually checked].
+> Location: [postcode, town]. Access: [width, surface, obstacles]. Buyer arranges and pays for loading and collection; available from [date].
+> Price: €[amount]. Payment before loading. Private sale, warranty excluded.
+
+Replace the square brackets with your details. Use the warranty note only if you really are selling privately. For a sale under German law, the German wording is "Privatverkauf unter Ausschluss der Gewährleistung".
+
 ## Ways to sell compared
 
 | Route | Advantage | Disadvantage |
@@ -90,7 +124,7 @@ Avoid wording that commits you later: "watertight" or "perfect" are statements a
 | Private sale via classified ads | Usually the highest achievable price | Time effort, time-wasters, fraud risk |
 | Purchase by a container dealer | Quick, uncomplicated, often including collection | The dealer builds in a margin; the price is usually below the private market |
 | Return to the previous seller | Can be predictable if a buy-back was agreed | Only if provided for in the purchase contract or by arrangement |
-| Scrap recycling | Only sensible for rusted-through, unusable containers | Low proceeds; consider disposal of contents and transport costs |
+| Scrap recycling | Only sensible for rusted-through, unusable containers | Low proceeds; consider disposal of contents and transport costs; more in [Dismantling and recycling](/en/ratgeber/container-rueckbau-verwertung-entsorgung) |
 
 There is no universally best choice. If you have time and an intact container, a private sale usually yields more; if you need the space quickly, a dealer's offer is often simpler.
 
@@ -98,25 +132,37 @@ There is no universally best choice. If you have time and an intact container, a
 
 This is where most misunderstandings arise. In general (simplified, German law):
 
-- **Private to private:** Liability for defects can be excluded by contract, usually with wording such as "sold as seen, excluding warranty". The exclusion does **not** apply if you have **fraudulently concealed** a defect or have expressly **guaranteed** a particular condition.
-- **Business to consumer:** A complete exclusion is not possible. For used goods the warranty period may, under certain conditions, be shortened to one year.
+- **Private to private:** Liability for defects can be excluded by contract. Without any agreement, a two-year period generally applies to movable goods. The exclusion does **not** help if you have **fraudulently concealed** a defect or expressly **guaranteed** a particular condition; you may also be liable despite an exclusion clause for an agreed quality (such as "watertight" written into the contract). If you use a pre-drafted template contract, the stricter rules on standard terms may also apply. The clause must then, among other things, carve out liability for injury to life, body and health and for gross fault.
+- **Business to consumer:** A complete exclusion is not possible. For used goods the warranty period may be shortened to one year if the consumer was specifically informed before the contract and the shortening is agreed expressly and separately. A line in the small print is not enough.
 - **Business to business:** Exclusions are possible to a much wider extent than towards consumers.
 
 Anyone who sells containers **regularly and with the intention of making a profit** may legally count as a business even without a trade registration. That does not apply to a one-off sale of a container you no longer need, but if you are selling several units you should clarify your status.
 
 **VAT:** Private individuals do not charge VAT. If you sell from a business, the sale is generally subject to VAT unless the small-business scheme applies. In the example above that would be 19 % VAT on €1,750 net, i.e. approx. €332.50, and therefore €2,082.50 gross. If you sell in a business context, state clearly in the offer whether the price is net or gross. The tax treatment of the disposal (book value, gain or loss) depends on how the container was accounted for; basics in [Tax and depreciation for containers](/en/ratgeber/container-steuer-abschreibung).
 
+**Income tax on a private sale:** If you sell privately at a profit within one year of buying, this may be a taxable private disposal (section 23 of the German Income Tax Act); everyday items are exempt, and whether a container counts is a question for the individual case. If you used the container to earn income, for instance by renting it out, the period can extend to ten years. Gains from private disposals remain tax-free if they total less than €1,000 in the calendar year (an exemption threshold, not an allowance). If you sell after years for less than you paid, there is no gain.
+
 How a complete purchase contract is structured is shown in [Purchase contract and warranty](/en/ratgeber/container-kaufvertrag-gewaehrleistung). Its contract overview also works as a template for your sale.
+
+## Commitment, reservation and deposit
+
+Days often pass between "I'll take it" and collection, because the buyer has to organise a vehicle. Put in writing for that period:
+
+- until when the container is reserved and by when it must be collected,
+- whether a deposit is paid and what happens to it if either side pulls out,
+- who pays for a wasted journey if the container is not accessible on the day or the buyer does not turn up.
+
+A verbal agreement can already be a binding purchase contract but is hard to prove. So do not accept a second interested party until the first arrangement has clearly ended.
 
 ## Loading and handover
 
 This is where most everyday misunderstandings occur, because a container cannot simply be "taken away".
 
-1. **Who loads?** The usual arrangement is that the buyer commissions a haulier with a loader crane or hook-lift. Clarify in writing beforehand who organises it, who pays and who is liable for damage to the property (paving, driveway, utilities).
+1. **Who loads?** The usual arrangement is that the buyer commissions a haulier; for a 20 ft container with a loader crane or, where suitable, a hook-lift. Skip lorries are only an option up to about 10 ft. Clarify in writing beforehand who organises it, who pays and who is liable for damage to the property (paving, driveway, utilities).
 2. **Accessibility:** A container standing between a building and a fence or under overhead lines often needs special equipment. Check access width, load-bearing capacity of the ground and room for the crane. Lifting basics are in [Lifting a container correctly](/en/ratgeber/container-richtig-anheben) and the process in [Transporting a container](/en/ratgeber/container-transportieren).
 3. **Transfer of risk:** Specify from when the buyer bears the risk of damage or loss – usually with loading onto the transport vehicle.
 4. **Payment before loading:** Make sure the agreed amount has been received in your account or paid in cash **before** loading, not "afterwards".
-5. **Handover record:** Note date, container number, condition at handover, price and both parties' signatures. The buyer should confirm accepting the container in the condition inspected.
+5. **Handover record:** Note date, container number, condition at handover, price and both parties' signatures. The [delivery and acceptance record](/en/ratgeber/container-anlieferung-abnahmeprotokoll) works as a template. The buyer should confirm accepting the container in the condition inspected.
 
 If the container stood on a foundation or was connected to power or water, the removal leaves a site that should be left in good order. What the dismantling involves depends on the set-up; for foundations see [Container foundations](/en/ratgeber/container-fundament).
 

@@ -4,9 +4,9 @@ description: "Die wichtigsten Seecontainer-Bauarten im Überblick: Standard, Hig
 lang: "de"
 category: "Containertypen"
 icon: "see"
-readingTime: 9
+readingTime: 11
 published: 2026-08-01
-updated: 2026-10-18
+updated: 2026-12-23
 lead: "Nicht jeder Seecontainer ist gleich. Welche ISO-Bauarten es gibt, wofür sie gedacht sind und woran Sie sie erkennen."
 order: 26
 draft: false
@@ -54,7 +54,7 @@ Der Flat Rack besitzt weder Seitenwände noch Dach, sondern nur einen verstärkt
 
 ### Reefer / Kühlcontainer
 
-Der Reefer (von „refrigerated") ist ein Kühlcontainer mit integriertem Kälteaggregat und isolierten Wänden. Über einen externen Stromanschluss hält er die Ladung dauerhaft auf einer definierten Temperatur – von Tiefkühl bis leicht gekühlt. Durch die dicke Isolierung ist der nutzbare Innenraum etwas kleiner als bei einem Standardcontainer.
+Der Reefer (von „refrigerated") ist ein Kühlcontainer mit integriertem Kälteaggregat und isolierten Wänden. Über einen externen Stromanschluss hält er die Ladung dauerhaft auf einer definierten Temperatur – von Tiefkühl bis leicht gekühlt. Durch Isolierung und Aggregat ist der nutzbare Innenraum spürbar kleiner als bei einem Standardcontainer: beim 20-Fuß-Reefer sind es ca. 27–28 statt 33 m³.
 
 **Einsatz:** temperaturempfindliche Ware wie Lebensmittel, Obst, Fleisch, Blumen oder Pharmazeutika.
 
@@ -103,9 +103,24 @@ Zusätzlich gibt der **ISO-Größentyp-Code** (nach ISO 6346) Auskunft über Bau
 | 45G1 | 40 Fuß, High Cube (9 Fuß 6 Zoll), allgemeiner Stückgutcontainer |
 | 22R1 | 20 Fuß, Standardhöhe, Kühlcontainer |
 
-Die Codes stammen aus ISO 6346; im Zweifel zählt, was auf dem Container und in der Norm steht, nicht die Händlerbezeichnung. Auf dem Container finden Sie außerdem das **CSC-Sicherheitsschild** (Convention for Safe Containers) mit Prüfdaten sowie Angaben zu Leergewicht (Tara), maximaler Zuladung und zulässigem Gesamtgewicht.
+Weicht die Bezeichnung im Angebot vom Code auf dem Container ab, fragen Sie vor dem Kauf nach. Auf dem Container finden Sie außerdem das **CSC-Sicherheitsschild** (Convention for Safe Containers) mit Prüfdaten sowie Angaben zu Leergewicht (Tara), maximaler Zuladung und zulässigem Gesamtgewicht.
 
-> Praxistipp: Wollen Sie einen gebrauchten Container kaufen, lohnt ein Blick auf das CSC-Schild und den ISO-Code. Sie verraten Alter, Bauart und ob der Container noch für den Seeverkehr zugelassen ist.
+> Praxistipp: Wollen Sie einen gebrauchten Container kaufen, lohnt ein Blick auf beides. Der ISO-Code verrät Größe und Bauart, das CSC-Schild das Herstelldatum. Ob der Container noch im Seeverkehr eingesetzt werden darf, hängt von seinem Prüfstatus ab: Er ergibt sich aus dem Datum der nächsten Prüfung oder einem ACEP-Vermerk für ein laufendes Prüfprogramm.
+
+## Passt das Ladegut? Drei Prüfungen vor der Typwahl
+
+**1. Die Türöffnung, nicht der Innenraum.** Ein 2,40 m hoher Gegenstand passt stehend nicht durch die Tür eines Standardcontainers (ca. 2,28 m), wohl aber durch die eines High Cube (ca. 2,58 m). Ein Schrank oder Maschinengestell von 2,30 m Höhe scheitert im Standard an nur 2 cm.
+
+**2. Die Breite.** Mehr Höhe oder ein offenes Dach ändern nichts an der Breite: Auch High Cube und Open Top bieten innen nur gut 2,3 m. Was breiter ist, braucht ein Flat Rack oder eine andere Transportlösung. Ein Open Side erleichtert den Zugang über die Längsseite, macht den Container aber nicht tiefer.
+
+**3. Die Höhe auf der Straße.** In Deutschland dürfen Fahrzeug und Ladung zusammen grundsätzlich höchstens 4 m hoch sein. Bei einer angenommenen Ladehöhe von 1,20 m ergibt sich:
+
+| Container | Außenhöhe | mit 1,20 m Ladehöhe |
+|---|---|---|
+| Standard | ca. 2,59 m | ca. 3,79 m |
+| High Cube | ca. 2,90 m | ca. 4,10 m – zu hoch |
+
+Ein High Cube braucht deshalb ein Fahrzeug mit niedriger Ladefläche (in diesem Rechenbeispiel höchstens ca. 1,10 m). Geben Sie beim Transportauftrag immer „High Cube" an, und prüfen Sie Durchfahrten auf dem Grundstück gesondert.
 
 ## Welcher Typ für die Nutzung an Land?
 
@@ -128,6 +143,22 @@ Die Innenmaße eines 20-Fuß-Containers im Vergleich (ca.-Werte, Details in [Con
 | Sperrige Teile von oben einbringen | Open Top | nur in Nischen sinnvoll |
 
 Sonderbauformen wie Open Top oder Flat Rack sind an Land nur in Nischen sinnvoll, etwa wenn sperriges Gut von oben eingebracht werden muss. Reefer werden gelegentlich als Kühlzelle weitergenutzt; was der Betrieb kostet, steht in [Kühlcontainer: Betrieb und Stromkosten](/ratgeber/kuehlcontainer-betrieb-stromkosten). Für den klassischen Umbau zu Wohn- oder Bürocontainern führt der Weg jedoch fast immer über den Standard- oder High-Cube-Typ; weiter geht es mit [Wohncontainer ausbauen](/ratgeber/wohncontainer-ausbauen). Beim Gebrauchtkauf helfen [Container-Nummer und CSC-Plakette](/ratgeber/container-nummer-csc-plakette) bei der Einordnung.
+
+## Gebraucht kaufen: Worauf es je Bauart zusätzlich ankommt
+
+Boden, Rost, Dellen und Türdichtungen prüfen Sie bei jedem Container. Je nach Bauart kommt etwas hinzu:
+
+| Bauart | Zusätzlich prüfen |
+|---|---|
+| High Cube | Transportfahrzeug und Durchfahrtshöhen klären |
+| Open Side | Seitentüren auf Verzug, Dichtigkeit und gängige Verriegelungen; ebener Stand ist besonders wichtig |
+| Double Door | beide Türpaare öffnen und schließen |
+| Open Top | Plane und Dachspriegel vollständig und unbeschädigt? Für die Daueraufstellung im Freien Wetterschutz mitplanen |
+| Reefer | Aggregat unter Last vorführen lassen, Stromanschluss (in der Regel Drehstrom) und Kältemittel klären, Isolierpaneele auf Schäden ansehen |
+| Flat Rack | Stirnwände, Klappmechanik und Zurrpunkte; kein Wetterschutz für das Ladegut |
+| Tank, Bulk | Vorladung und Reinigungsnachweis erfragen; für stationäre Zwecke nur mit Fachkunde sinnvoll |
+
+Wie eine Besichtigung abläuft, beschreibt [Container besichtigen mit Prüfprotokoll](/ratgeber/container-besichtigung-pruefprotokoll).
 
 ## Fazit
 

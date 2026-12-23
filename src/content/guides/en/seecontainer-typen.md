@@ -4,9 +4,9 @@ description: "The most important shipping container designs at a glance: Standar
 lang: "en"
 category: "Container types"
 icon: "see"
-readingTime: 9
+readingTime: 11
 published: 2026-08-01
-updated: 2026-10-18
+updated: 2026-12-23
 lead: "Not every shipping container is the same. Which ISO designs exist, what they are made for and how to recognise them."
 order: 26
 draft: false
@@ -54,7 +54,7 @@ The flat rack has neither side walls nor a roof, only a reinforced floor with tw
 
 ### Reefer / refrigerated container
 
-The reefer (from "refrigerated") is a refrigerated container with an integrated cooling unit and insulated walls. Via an external power supply it keeps the cargo permanently at a defined temperature – from deep-frozen to lightly chilled. Because of the thick insulation, the usable interior is somewhat smaller than in a standard container.
+The reefer (from "refrigerated") is a refrigerated container with an integrated cooling unit and insulated walls. Via an external power supply it keeps the cargo permanently at a defined temperature – from deep-frozen to lightly chilled. Because of the insulation and cooling unit, the usable interior is noticeably smaller than in a standard container: in a 20 ft reefer approx. 27–28 instead of 33 m³.
 
 **Use:** temperature-sensitive goods such as food, fruit, meat, flowers or pharmaceuticals.
 
@@ -103,9 +103,24 @@ In addition, the **ISO size-type code** (per ISO 6346) provides information on d
 | 45G1 | 40 ft, High Cube (9 ft 6 in), general-purpose container |
 | 22R1 | 20 ft, standard height, refrigerated container |
 
-The codes come from ISO 6346; when in doubt, what is on the container and in the standard counts, not the dealer's description. On the container you will also find the **CSC safety plate** (Convention for Safe Containers) with inspection data, as well as details of tare weight, maximum payload and permissible gross weight.
+If the description in an offer differs from the code on the container, ask before you buy. On the container you will also find the **CSC safety plate** (Convention for Safe Containers) with inspection data, as well as details of tare weight, maximum payload and permissible gross weight.
 
-> Practical tip: If you want to buy a used container, it is worth checking the CSC plate and the ISO code. They reveal age, design and whether the container is still approved for sea transport.
+> Practical tip: If you want to buy a used container, it is worth checking both. The ISO code shows size and design, the CSC plate the date of manufacture. Whether the container may still be used at sea depends on its inspection status, shown by the next examination date or an ACEP marking for a continuous examination programme.
+
+## Will the load fit? Three checks before choosing a type
+
+**1. The door opening, not the interior.** An item 2.40 m tall will not go upright through the door of a standard container (approx. 2.28 m), but will through a High Cube door (approx. 2.58 m). A cabinet or machine frame 2.30 m tall misses the standard door by just 2 cm.
+
+**2. The width.** Extra height or an open roof do nothing for width: High Cube and open top also offer only a little over 2.3 m inside. Anything wider needs a flat rack or another transport solution. An open-side container improves access along the long side but is no deeper.
+
+**3. The height on the road.** In Germany, vehicle and load together may as a rule be no more than 4 m high. Assuming a load bed height of 1.20 m:
+
+| Container | External height | on a 1.20 m load bed |
+|---|---|---|
+| Standard | approx. 2.59 m | approx. 3.79 m |
+| High Cube | approx. 2.90 m | approx. 4.10 m – too high |
+
+A High Cube therefore needs a vehicle with a low load bed (at most approx. 1.10 m in this example). Always state "High Cube" when booking transport, and check clearances on your own property separately.
 
 ## Which type for use on land?
 
@@ -128,6 +143,22 @@ Internal dimensions of a 20-foot container compared (approximate values, details
 | Bulky parts loaded from above | Open Top | only sensible in niche cases |
 
 Special designs such as open top or flat rack only make sense on land in niche cases, for instance when bulky goods have to be introduced from above. Reefers are occasionally reused as cold rooms; running costs are covered in [reefer containers: operation and power costs](/en/ratgeber/kuehlcontainer-betrieb-stromkosten). For the classic conversion into living or office containers the route almost always leads via the standard or High Cube type; continue with [fitting out a living container](/en/ratgeber/wohncontainer-ausbauen). When buying used, [container number and CSC plate](/en/ratgeber/container-nummer-csc-plakette) help with classification.
+
+## Buying used: extra checks by design
+
+Check floor, rust, dents and door seals on every container. Depending on the design there is more:
+
+| Design | Also check |
+|---|---|
+| High Cube | Sort out the transport vehicle and clearance heights |
+| Open Side | Side doors for distortion, tightness and smooth locking; level placement matters particularly |
+| Double Door | Open and close both pairs of doors |
+| Open Top | Are tarpaulin and roof bows complete and undamaged? Plan weather protection for permanent outdoor use |
+| Reefer | Have the unit demonstrated under load, clarify power supply (usually three-phase) and refrigerant, inspect insulation panels for damage |
+| Flat Rack | End walls, folding mechanism and lashing points; no weather protection for the load |
+| Tank, Bulk | Ask about previous cargo and cleaning certificate; for stationary use only sensible with specialist knowledge |
+
+How to run a viewing is described in [Inspecting a container with a checklist](/en/ratgeber/container-besichtigung-pruefprotokoll).
 
 ## Conclusion
 
