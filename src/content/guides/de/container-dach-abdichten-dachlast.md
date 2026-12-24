@@ -4,9 +4,9 @@ description: "Was das Dach eines Containers trägt, warum Pfützen und Roststell
 lang: "de"
 category: "Technik"
 icon: "bau"
-readingTime: 12
+readingTime: 13
 published: 2026-10-03
-updated: 2026-10-03
+updated: 2026-12-24
 lead: "Das Dach ist die am stärksten belastete Fläche eines Containers: dünnes Wellblech, kaum Gefälle, viel Sonne und Regen. Wie Sie Undichtigkeiten erkennen, die passende Abdichtung wählen und prüfen, ob ein Dachaufbau überhaupt zulässig ist."
 order: 96
 draft: false
@@ -27,10 +27,20 @@ Wo die Dachfläche liegt, ergibt sich aus den Außenmaßen: Bei einem 20-Fuß-Co
 Hier lohnt eine klare Unterscheidung zwischen drei Größen, die oft verwechselt werden:
 
 1. **Betreten für Wartung.** Die Container-Norm (ISO 1496-1) prüft das Dach mit einer Einzellast von 300 kg auf einer kleinen Fläche von etwa 600 × 300 mm. Das ist ein Prüfwert für das Betreten durch eine Person, keine Flächenlast. Rechnen Sie ihn nicht auf Quadratmeter hoch.
-2. **Flächenlasten durch Schnee und Aufbauten.** Dafür gibt es bei Standardcontainern in der Regel keine Herstellerangabe. Mit Schnee kommen Dächer in der Praxis oft zurecht, einen rechnerischen Nachweis erbringt das aber nicht.
+2. **Flächenlasten durch Schnee und Aufbauten.** Dafür gibt es bei Standardcontainern in der Regel keine Herstellerangabe. Dass ein Dach bisherige Winter überstanden hat, ist kein rechnerischer Nachweis.
 3. **Gestapelte Last.** Beim Stapeln wird die Last über die Eckbeschläge in die Eckpfosten geleitet, nicht über das Dachblech (siehe [Container stapeln und koppeln](/ratgeber/container-stapeln-und-koppeln)).
 
-Ein Orientierungsrechenbeispiel zur Schneelast: In Deutschland liegen die Grundwerte der Schneelast je nach Zone und Höhenlage ab etwa 0,65 kN/m² (rund 65 kg je m²) und deutlich darüber. Auf 14,8 m² entspricht der unterste Wert grob einer Tonne Schnee. Wer in schneereichen Lagen aufstellt oder zusätzliche Lasten aufs Dach bringt, sollte das nicht schätzen, sondern von einem Tragwerksplaner oder dem Hersteller bestätigen lassen.
+### Rechenbeispiel Schneelast
+
+Die Lastnorm für Gebäude (DIN EN 1991-1-3 mit nationalem Anhang) unterscheidet zwei Werte, die leicht verwechselt werden: die Schneelast **auf dem Boden** (abhängig von Schneelastzone und Höhenlage) und die Schneelast **auf dem Dach**. Für ein flaches Dach ohne Verwehungen wird der Bodenwert mit dem Formbeiwert 0,8 multipliziert. Die folgende Tabelle rechnet mit den Mindestwerten der drei Zonen, gilt also nur für tiefe Lagen:
+
+| Schneelastzone | Boden, mindestens | Flachdach (× 0,8) | 20 Fuß (14,8 m²) | 40 Fuß (29,7 m²) |
+| --- | --- | --- | --- | --- |
+| 1 | 0,65 kN/m² | 0,52 kN/m² | ca. 0,8 t | ca. 1,6 t |
+| 2 | 0,85 kN/m² | 0,68 kN/m² | ca. 1,0 t | ca. 2,1 t |
+| 3 | 1,10 kN/m² | 0,88 kN/m² | ca. 1,3 t | ca. 2,7 t |
+
+In höheren Lagen, in den Zonen 1a und 2a, neben höheren Gebäuden (Verwehung, abrutschender Schnee) und in Teilen Norddeutschlands (außergewöhnliche Schneelasten) liegen die anzusetzenden Werte höher, teils um ein Vielfaches. Die Zone Ihres Standorts und den maßgebenden Wert kennen Bauamt und Tragwerksplaner. Wer in schneereichen Lagen aufstellt oder zusätzliche Lasten aufs Dach bringt, sollte die Tragfähigkeit nicht schätzen, sondern vom Tragwerksplaner oder Hersteller bestätigen lassen.
 
 ## Wo das Wasser hereinkommt
 
@@ -73,6 +83,13 @@ Bei rund 14,8 m² Dachfläche (6,06 × 2,44 m) ergeben sich als grobe Orientieru
 - Materialkosten für Grundierung und Beschichtung: ca. 15–40 € je m², also etwa 220–590 €.
 - Arbeiten durch einen Fachbetrieb einschließlich Vorbereitung und Material: ca. 40–90 € je m², also etwa 590–1.330 €.
 
+Mit denselben Quadratmeterpreisen gerechnet ergibt sich im Vergleich:
+
+| | 20 Fuß (14,8 m²) | 40 Fuß (29,7 m²) |
+| --- | --- | --- |
+| Nur Material (Eigenleistung) | ca. 220–590 € | ca. 450–1.190 € |
+| Fachbetrieb inkl. Material | ca. 590–1.330 € | ca. 1.190–2.670 € |
+
 Die Preise unterscheiden sich stark nach System, Region und Zustand des Dachs. Verlangen Sie in Angeboten immer eine Beschreibung der Untergrundvorbereitung; sie ist der eigentliche Kostenfaktor und der Punkt, an dem Angebote auseinanderlaufen (mehr dazu im Ratgeber [Container-Angebote vergleichen](/ratgeber/container-angebote-vergleichen)).
 
 ## Wasser gezielt ableiten
@@ -83,6 +100,19 @@ Je weniger Wasser auf dem Dach steht, desto länger hält jede Beschichtung. Fol
 - **Dachrinne an der Längsseite.** Da das Wasser zu den Längsseiten abläuft, ist eine Rinne dort naheliegend. Befestigen Sie sie möglichst an Rahmenteilen und ohne neue Durchbohrungen im Dachblech, und stimmen Sie die Art der Befestigung mit dem Hersteller ab.
 - **Dach freihalten.** Laub und Schmutz binden Wasser und fördern Rost. Reinigen Sie das Dach bei jeder Kontrolle.
 - **Dellen beobachten.** Eine Beule, in der nach Regen Wasser stehen bleibt, ist ein Fall für Spachtelmasse, Beschichtung oder Reparatur.
+
+## Kontrollplan für das Dach
+
+Ein fester Rhythmus findet Schäden, solange eine kleine Ausbesserung genügt:
+
+| Zeitpunkt | Was prüfen |
+| --- | --- |
+| Nach dem Aufstellen oder Umsetzen | Dellen vom Heben, Kratzer im Lack, Container steht waagerecht |
+| Im Frühjahr | Frostschäden an Nähten, Roststellen, Stellen mit stehendem Wasser |
+| Im Herbst | Laub und Schmutz entfernen, Rinne reinigen, Durchführungen und Dichtmassen prüfen |
+| Nach Sturm oder Hagel | Einschläge, gelöste Aufbauten, beschädigte Beschichtung |
+
+Halten Sie jede Kontrolle mit Datum und Fotos fest. So erkennen Sie, ob eine Roststelle wächst, und können beim Verkauf oder im Schadensfall den Zustand belegen. Der Blick von der Leiter genügt dafür oft; betreten müssen Sie das Dach nicht.
 
 ## Dachaufbauten: Was ist sinnvoll?
 
@@ -97,6 +127,8 @@ Ob Kies, Begrünung, Terrasse oder Photovoltaik: Jeder Aufbau erhöht Gewicht un
 | Aufgeständerte Dachterrasse | je nach Konstruktion hoch | – | Nur mit Tragwerksplanung |
 
 Die Zahlen sind Orientierungswerte zum Vergleich der Größenordnung, keine Planungsgrundlage. Ein Leercontainer von 20 Fuß wiegt rund 2,2 t; eine zusätzliche Last von 1 bis 2 t auf dem Dach ist damit eine gewichtige Veränderung der Lastverteilung, vor allem beim Transport und beim Kranen. Das Gewicht muss vom Rahmen aufgenommen werden, nicht von der Mitte des Dachblechs. Wer ein Gründach plant, fragt am besten beim Hersteller des Containers und beim Statiker nach.
+
+Zum Eigengewicht des Aufbaus kommt im Winter der Schnee. Beispiel 20-Fuß-Container in Schneelastzone 1, tiefe Lage: Eine 5 cm starke Kiesschicht (ca. 1,3 t) und Schnee auf dem Dach (ca. 0,8 t) ergeben zusammen ca. 2,1 t – annähernd das Leergewicht des Containers.
 
 Wenn das Dach eines Wohn- oder Büroausbaus gedämmt werden soll, hängt viel an der Frage, ob innen oder außen gedämmt wird. Das Grundprinzip steht in [Container dämmen](/ratgeber/container-daemmen) – bei einer Außendämmung auf dem Dach wird aus dem Dachblech die Dampfsperre-Ebene, was die Aufbauplanung entscheidend verändert.
 

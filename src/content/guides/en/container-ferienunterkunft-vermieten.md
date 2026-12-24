@@ -4,9 +4,9 @@ description: "A container as holiday accommodation to rent out: which locations 
 lang: "en"
 category: "Living"
 icon: "wohn"
-readingTime: 11
+readingTime: 13
 published: 2026-10-04
-updated: 2026-10-04
+updated: 2026-12-24
 lead: "The idea is quickly sketched: a container by the lake, guests booking online. Whether it becomes a viable project is decided by location, permission and an honest calculation."
 order: 80
 draft: false
@@ -43,7 +43,7 @@ The sequence matters: ask the municipality **before** buying the plot and the co
 
 ## What guests expect – and what 13 m² can give
 
-A 20-foot high cube measures about 5.90 × 2.35 m inside with a ceiling height of about 2.70 m, so just under 14 m² of floor area. With internal insulation a few centimetres of width and height are lost, and realistically about 11–12 m² remain usable. That is enough for a double bed, a small bathroom and a kitchenette – but it is tight. A 40-foot container (about 12 m inside) offers almost twice the area and allows a real separation of sleeping and living.
+A 20-foot high cube measures about 5.90 × 2.35 m inside with a ceiling height of about 2.70 m, so just under 14 m² of floor area. With internal insulation a few centimetres of width and height are lost, and realistically about 11–12 m² remain usable. That is enough for a double bed, a small bathroom and a kitchenette – but it is tight. A 40-foot container (about 12 m inside) offers slightly more than twice the area and allows a real separation of sleeping and living.
 
 | Area | Guest expectation | Planning note |
 |---|---|---|
@@ -72,7 +72,7 @@ Letting brings obligations that do not exist for private use. Which ones exactly
 
 - **Accommodation levy** (visitor's tax, tourism levy): regulated locally, with very different rates and registration duties.
 - **Income tax:** income from letting is taxable. Whether it counts as income from letting and leasing or as commercial income depends, among other things, on the scope of services.
-- **VAT:** a reduced rate can apply to short-term accommodation, and small businesses can, under certain conditions, use the small-business scheme. The thresholds change from time to time – please check the current position.
+- **VAT:** short-term accommodation is generally subject to the reduced German rate of 7 %. Small businesses can be exempt under section 19 of the German VAT Act (UStG) if total turnover was no more than €25,000 in the previous year and does not exceed €100,000 in the current year (rules in force since 2025). All business turnover counts together, and input VAT on the investment then cannot be reclaimed. The thresholds change from time to time – please check the current position.
 - **Trade registration:** from a certain scale of operation it may be required. Ask the trade office.
 - **Misuse of housing:** in some cities and regions with a tight housing market there are rules that restrict the use of residential space as holiday accommodation or make it subject to permission.
 - **Registration duties:** depending on state and guest group, registration obligations may apply; the rules have been adjusted several times in recent years.
@@ -99,6 +99,27 @@ The following calculation is a **model with assumed values**, not a forecast. Ab
 | 50 % | approx. 182 | approx. €17,300 | approx. €9,100 | approx. 5 years |
 
 Not included are your own time for guest communication and checks, financing costs, taxes, reserves for replacing furniture and equipment, and winter vacancy with uninsulated or unheated operation. The results are therefore more of an upper limit than an expected value. Anyone who calculates with 25 % occupancy and is still satisfied has the most robust calculation.
+
+### What the nightly price changes
+
+Besides occupancy, price is the second major lever. With otherwise identical assumptions, the surplus before tax and financing is:
+
+| Price per night | 25 % occupancy | 35 % occupancy | 50 % occupancy |
+|---|---|---|---|
+| €75 | approx. €1,800 | approx. €3,400 | approx. €5,900 |
+| €95 | approx. €3,300 | approx. €5,600 | approx. €9,100 |
+| €115 | approx. €4,900 | approx. €7,800 | approx. €12,200 |
+
+In practice a higher price often reduces the number of bookings. So do not compare the corners of the table but check which combination is realistic at your location. The calculation assumes the small-business scheme; if you charge VAT, income and input tax have to be calculated separately.
+
+### When does the project carry itself?
+
+Of €95 per night, after the 15 % platform fee (€14.25) and the share of cleaning (€45 ÷ 2.5 nights = €18), a **contribution of about €62.75** remains. That gives two thresholds:
+
+- **Fixed costs covered** (€2,400): from about 39 nights a year, roughly 11 % occupancy. The investment has not yet been earned back.
+- **Fixed costs and loan covered:** if the whole investment of €45,000 is financed as an annuity over 10 years at an assumed 5 % interest, about €5,800 a year is added. That requires about 132 nights, roughly 36 % occupancy.
+
+At 35 % occupancy the surplus of about €5,600 therefore falls just short of the instalment. You would have to pay the difference and any repairs from other funds. The interest rate is an assumption; use your bank's offer and plan for equity.
 
 ## Typical mistakes
 

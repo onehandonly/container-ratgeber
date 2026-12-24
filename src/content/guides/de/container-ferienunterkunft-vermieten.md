@@ -4,9 +4,9 @@ description: "Ein Container als Ferienunterkunft zum Vermieten: Welche Standorte
 lang: "de"
 category: "Wohnen"
 icon: "wohn"
-readingTime: 11
+readingTime: 13
 published: 2026-10-04
-updated: 2026-10-04
+updated: 2026-12-24
 lead: "Die Idee ist schnell gezeichnet: Container am See, Gäste buchen online. Ob daraus ein tragfähiges Projekt wird, entscheidet sich beim Standort, bei der Genehmigung und an einer ehrlichen Rechnung."
 order: 80
 draft: false
@@ -43,7 +43,7 @@ Wichtig ist die Reihenfolge: Fragen Sie bei der Gemeinde **vor** dem Kauf von Gr
 
 ## Was Gäste erwarten – und was 13 m² hergeben
 
-Ein 20-Fuß-High-Cube hat innen ca. 5,90 × 2,35 m und eine Raumhöhe von ca. 2,70 m, also knapp 14 m² Grundfläche. Mit Innendämmung gehen an Breite und Höhe einige Zentimeter verloren, und nutzbar bleiben realistisch etwa 11–12 m². Das reicht für ein Doppelbett, ein kleines Bad und eine Küchenzeile – aber es ist eng. Ein 40-Fuß-Container (ca. 12 m innen) bietet fast doppelt so viel Fläche und lässt eine echte Trennung von Schlafen und Wohnen zu.
+Ein 20-Fuß-High-Cube hat innen ca. 5,90 × 2,35 m und eine Raumhöhe von ca. 2,70 m, also knapp 14 m² Grundfläche. Mit Innendämmung gehen an Breite und Höhe einige Zentimeter verloren, und nutzbar bleiben realistisch etwa 11–12 m². Das reicht für ein Doppelbett, ein kleines Bad und eine Küchenzeile – aber es ist eng. Ein 40-Fuß-Container (ca. 12 m innen) bietet gut doppelt so viel Fläche und lässt eine echte Trennung von Schlafen und Wohnen zu.
 
 | Bereich | Erwartung der Gäste | Planungshinweis |
 |---|---|---|
@@ -72,7 +72,7 @@ Mit der Vermietung kommen Pflichten dazu, die bei privater Nutzung nicht bestehe
 
 - **Beherbergungsabgabe** (Kurtaxe, Tourismusabgabe): kommunal geregelt, mit sehr unterschiedlichen Sätzen und Anmeldepflichten.
 - **Einkommensteuer:** Einnahmen aus der Vermietung sind steuerpflichtig. Ob es sich um Vermietung und Verpachtung oder um gewerbliche Einkünfte handelt, hängt unter anderem vom Umfang der Leistungen ab.
-- **Umsatzsteuer:** Für die kurzfristige Beherbergung kann ein ermäßigter Satz gelten, und kleine Betriebe können unter bestimmten Voraussetzungen die Kleinunternehmerregelung nutzen. Die Grenzen ändern sich gelegentlich – bitte aktuell prüfen.
+- **Umsatzsteuer:** Die kurzfristige Beherbergung unterliegt grundsätzlich dem ermäßigten Satz von 7 %. Kleinunternehmer können nach § 19 UStG befreit sein, wenn der Gesamtumsatz im Vorjahr höchstens 25.000 € betragen hat und im laufenden Jahr 100.000 € nicht übersteigt (Stand: Regelung seit 2025). Dabei zählen alle unternehmerischen Umsätze zusammen, und ein Vorsteuerabzug aus der Investition ist dann nicht möglich. Die Grenzen ändern sich gelegentlich – bitte aktuell prüfen.
 - **Gewerbeanmeldung:** Ab einem bestimmten Umfang des Betriebs kann sie nötig sein. Fragen Sie beim Gewerbeamt nach.
 - **Zweckentfremdung:** In manchen Städten und Regionen mit angespanntem Wohnungsmarkt gibt es Regeln, die die Nutzung von Wohnraum als Ferienunterkunft einschränken oder genehmigungspflichtig machen.
 - **Meldepflichten:** Je nach Land und Gästegruppe können Melde- und Registrierungspflichten bestehen; die Regeln wurden in den letzten Jahren mehrfach angepasst.
@@ -99,6 +99,27 @@ Die folgende Rechnung ist ein **Modell mit angenommenen Werten**, kein Prognosew
 | 50 % | ca. 182 | ca. 17.300 € | ca. 9.100 € | ca. 5 Jahre |
 
 Nicht enthalten sind Ihre eigene Arbeitszeit für Gästekommunikation und Kontrolle, Finanzierungskosten, Steuern, Rücklagen für Ersatz von Möbeln und Technik sowie Leerstand im Winter bei ungedämmtem oder nicht beheiztem Betrieb. Die Ergebnisse sind deshalb eher eine **Obergrenze** als ein Erwartungswert. Wer mit 25 % Auslastung rechnet und damit trotzdem zufrieden ist, hat die belastbarste Kalkulation.
+
+### Was der Übernachtungspreis verändert
+
+Neben der Auslastung ist der Preis der zweite große Hebel. Bei sonst gleichen Annahmen ergibt sich als Überschuss vor Steuern und Finanzierung:
+
+| Preis pro Nacht | 25 % Auslastung | 35 % Auslastung | 50 % Auslastung |
+|---|---|---|---|
+| 75 € | ca. 1.800 € | ca. 3.400 € | ca. 5.900 € |
+| 95 € | ca. 3.300 € | ca. 5.600 € | ca. 9.100 € |
+| 115 € | ca. 4.900 € | ca. 7.800 € | ca. 12.200 € |
+
+Ein höherer Preis senkt in der Praxis oft die Buchungszahl. Vergleichen Sie deshalb nicht die Ecken der Tabelle, sondern prüfen Sie, welche Kombination an Ihrem Standort realistisch ist. Die Rechnung unterstellt die Kleinunternehmerregelung; wer Umsatzsteuer abführt, muss Einnahmen und Vorsteuer getrennt rechnen.
+
+### Ab wann trägt sich das Projekt?
+
+Von 95 € je Nacht bleiben nach 15 % Plattformgebühr (14,25 €) und anteiliger Reinigung (45 € ÷ 2,5 Nächte = 18 €) rund **62,75 € Deckungsbeitrag**. Daraus folgen zwei Schwellen:
+
+- **Feste Kosten gedeckt** (2.400 €): ab ca. 39 Nächten im Jahr, also rund 11 % Auslastung. Die Investition ist damit noch nicht zurückverdient.
+- **Feste Kosten und Kredit gedeckt:** Wird die gesamte Investition von 45.000 € über 10 Jahre mit angenommenen 5 % Zins als Annuität finanziert, kommen rund 5.800 € im Jahr dazu. Dafür sind ca. 132 Nächte nötig, rund 36 % Auslastung.
+
+Bei 35 % Auslastung reicht der Überschuss von ca. 5.600 € also knapp nicht für die Rate. Die Differenz und jede Reparatur müssten Sie aus anderen Mitteln bezahlen. Der Zinssatz ist eine Annahme; rechnen Sie mit dem Angebot Ihrer Bank und planen Sie Eigenkapital ein.
 
 ## Typische Fehler
 

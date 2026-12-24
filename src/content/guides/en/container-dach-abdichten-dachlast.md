@@ -4,9 +4,9 @@ description: "What a container roof can carry, why ponding and rust spots lead t
 lang: "en"
 category: "Technical"
 icon: "bau"
-readingTime: 12
+readingTime: 13
 published: 2026-10-03
-updated: 2026-10-03
+updated: 2026-12-24
 lead: "The roof is the most heavily stressed surface of a container: thin corrugated steel, almost no fall, plenty of sun and rain. How to spot leaks, choose the right waterproofing and check whether a roof build-up is acceptable at all."
 order: 96
 draft: false
@@ -27,10 +27,20 @@ The roof area follows from the external dimensions: for a 20 ft container that i
 It pays to distinguish three quantities that are often confused:
 
 1. **Walking on it for maintenance.** The container standard (ISO 1496-1) tests the roof with a point load of 300 kg on a small area of about 600 × 300 mm. That is a test value for a person standing on it, not an area load. Do not scale it up per square metre.
-2. **Area loads from snow and add-ons.** For standard containers there is usually no manufacturer figure. In practice roofs often cope with snow, but that is not a calculated proof.
+2. **Area loads from snow and add-ons.** For standard containers there is usually no manufacturer figure. The fact that a roof has survived previous winters is not a calculated proof.
 3. **Stacked loads.** When stacking, the load travels through the corner fittings into the corner posts, not through the roof sheet (see [Stacking and coupling containers](/en/ratgeber/container-stapeln-und-koppeln)).
 
-A rough worked example for snow: in Germany the characteristic snow load values start, depending on zone and altitude, at about 0.65 kN/m² (around 65 kg per m²) and rise well above that. On 14.8 m² the lowest value corresponds to roughly one tonne of snow. If you install in snowy locations or add loads to the roof, do not estimate – have a structural engineer or the manufacturer confirm it.
+### Worked example: snow load
+
+The German loading standard for buildings (DIN EN 1991-1-3 with national annex) distinguishes two values that are easily confused: the snow load **on the ground** (depending on snow load zone and altitude) and the snow load **on the roof**. For a flat roof without drifting, the ground value is multiplied by a shape coefficient of 0.8. The table below uses the minimum values of the three zones, so it only applies to low-lying sites:
+
+| Snow load zone | Ground, minimum | Flat roof (× 0.8) | 20 ft (14.8 m²) | 40 ft (29.7 m²) |
+| --- | --- | --- | --- | --- |
+| 1 | 0.65 kN/m² | 0.52 kN/m² | approx. 0.8 t | approx. 1.6 t |
+| 2 | 0.85 kN/m² | 0.68 kN/m² | approx. 1.0 t | approx. 2.1 t |
+| 3 | 1.10 kN/m² | 0.88 kN/m² | approx. 1.3 t | approx. 2.7 t |
+
+At higher altitudes, in zones 1a and 2a, next to taller buildings (drifting, sliding snow) and in parts of northern Germany (exceptional snow loads) the design values are higher, in places several times higher. The building authority and structural engineers know the zone of your site and the governing value. If you install in snowy locations or add loads to the roof, do not estimate the capacity – have a structural engineer or the manufacturer confirm it.
 
 ## Where the water gets in
 
@@ -73,6 +83,13 @@ With about 14.8 m² of roof (6.06 × 2.44 m) you get the following rough orienta
 - Material for primer and coating: approx. €15–40 per m², i.e. about €220–590.
 - Work by a specialist firm including preparation and material: approx. €40–90 per m², i.e. about €590–1,330.
 
+Applying the same prices per square metre gives this comparison:
+
+| | 20 ft (14.8 m²) | 40 ft (29.7 m²) |
+| --- | --- | --- |
+| Material only (do it yourself) | approx. €220–590 | approx. €450–1,190 |
+| Specialist firm incl. material | approx. €590–1,330 | approx. €1,190–2,670 |
+
 Prices vary widely with system, region and the condition of the roof. Always ask quotes to describe the substrate preparation; it is the real cost driver and the point where quotes diverge (more in [Comparing container quotes](/en/ratgeber/container-angebote-vergleichen)).
 
 ## Draining water deliberately
@@ -83,6 +100,19 @@ The less water stands on the roof, the longer any coating lasts. These measures 
 - **Gutter on the long side.** Since the water runs off to the long sides, a gutter there is the obvious choice. Fix it to frame members where possible and without new holes in the roof sheet, and agree the method of fixing with the manufacturer.
 - **Keep the roof clear.** Leaves and dirt hold water and encourage rust. Clean the roof at every inspection.
 - **Watch dents.** A dent that keeps water after rain needs filler, coating or repair.
+
+## Inspection plan for the roof
+
+A fixed routine finds damage while a small repair is still enough:
+
+| When | What to check |
+| --- | --- |
+| After installation or relocation | Dents from lifting, scratches in the paint, container standing level |
+| In spring | Frost damage to seams, rust spots, areas with standing water |
+| In autumn | Remove leaves and dirt, clean the gutter, check penetrations and sealants |
+| After a storm or hail | Impact marks, loosened add-ons, damaged coating |
+
+Record every inspection with date and photos. That shows whether a rust spot is growing and documents the condition when you sell or have a claim. A look from the ladder is often enough; you do not need to walk on the roof.
 
 ## Roof build-ups: what makes sense?
 
@@ -97,6 +127,8 @@ Gravel, green roof, decking or photovoltaics: every build-up adds weight and str
 | Raised roof terrace | high, depending on construction | – | Only with structural design |
 
 The figures are orders of magnitude for comparison, not a basis for design. An empty 20 ft container weighs about 2.2 t; an extra 1 to 2 t on the roof is therefore a significant change to the load distribution, especially during transport and craning. The weight must be taken by the frame, not by the middle of the roof sheet. If you plan a green roof, ask the container's manufacturer and a structural engineer first.
+
+Snow comes on top of the dead weight of a build-up in winter. Example of a 20 ft container in snow load zone 1 at low altitude: a 5 cm gravel layer (approx. 1.3 t) plus snow on the roof (approx. 0.8 t) adds up to approx. 2.1 t – almost the empty weight of the container.
 
 If the roof of a living or office conversion is to be insulated, a lot depends on whether you insulate inside or outside. The basic principle is in [Insulating a container](/en/ratgeber/container-daemmen) – with external insulation on the roof, the roof sheet becomes the vapour-barrier layer, which changes the build-up planning decisively.
 
