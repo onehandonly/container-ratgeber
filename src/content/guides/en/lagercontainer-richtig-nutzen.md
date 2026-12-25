@@ -4,9 +4,9 @@ description: "Storing tools, machinery, furniture or files in a container: avoid
 lang: "en"
 category: "Practice"
 icon: "lager"
-readingTime: 9
+readingTime: 11
 published: 2026-08-01
-updated: 2026-10-13
+updated: 2026-12-25
 lead: "A storage container offers reliable protection – provided ventilation, ground conditions and loading are right. Here is how to avoid moisture and rust damage."
 order: 76
 draft: false
@@ -22,25 +22,29 @@ Not every item tolerates the conditions inside an unheated steel container. The 
 | --- | --- | --- |
 | **Well suited** | Garden furniture, building materials, tyres, tools, metal parts, plastics, bicycles, exhibition kit, shelving | Oil or preserve bare metal first; never store anything wet |
 | **Suitable with conditions** | Electronics, files and paper, upholstered and wooden furniture, textiles, instruments, artwork | Only with moisture protection: desiccants, pallets, protective wrapping, ideally an insulated container |
-| **Only with special equipment** | Food, beverages, plants, medicines, paints and varnishes | Refrigerated or temperature-controlled container required; observe frost limits and hygiene rules |
+| **Only with special equipment** | Food, beverages, plants, medicines, water-based paints (frost-sensitive) | Refrigerated or temperature-controlled container required; observe frost limits and hygiene rules |
 | **Unsuitable** | Hazardous goods without approval, pressurised gas cylinders, fuels, ammunition, animals, perishables in a standard container | Hazardous storage requires certified special containers with a spill sump and formal approval |
 
-The line between "conditional" and "unsuitable" is not a question of the container but of the fit-out. Files can be stored in a container for years without issue – on pallets, in closed archive boxes and with working ventilation. Cartons stacked directly on the wooden floor, by contrast, draw up moisture and buckle within a single winter.
+The line between "conditional" and "unsuitable" is not a question of the container but of the fit-out. Lithium batteries, solvent-based paints, aerosol cans and equipment with residual fuel need a concept of their own or a specialist solution; how to classify them is explained in [storing batteries, hazardous and flammable goods](/en/ratgeber/container-akkus-gefahrstoffe-lagern).
+
+Files can be stored in a container for years without issue – on pallets, in closed archive boxes and with working ventilation. Cartons stacked directly on the wooden floor, by contrast, draw up moisture and buckle within a single winter.
 
 ## Understanding condensation: the "container rain" effect
 
 Warm air holds more water than cold air. When the air inside the container cools overnight, it eventually falls below the dew point – and the water condenses on the coldest surface. In a steel container that is almost always the underside of the roof. When it drips from there onto the goods, people call it container rain or container sweat. From the outside the box is perfectly tight; the water was inside all along.
 
-> Rule of thumb: every gram of moisture you load in stays in the container. Dry goods, dry packaging and dry air during loading are the most effective protection there is.
+> Rule of thumb: moisture you load in stays in the container unless it is ventilated out or absorbed. Dry goods, dry packaging and dry air during loading are the most effective protection there is.
 
 Four measures reliably help:
 
 - **Ventilation.** Factory-fitted vents are enough for insensitive goods. For sensitive cargo, additional vent grilles pay off, ideally offset diagonally (low on one side, high on the opposite side) so a cross-flow develops.
-- **Desiccants.** Hanging calcium-chloride desiccant bags bind several litres of water depending on size. They are consumables and must be checked and replaced.
-- **Insulation.** An insulated ceiling – mineral wool, PU panels or a sprayed-on layer – raises the surface temperature and stops the roof becoming the condensation surface. This is the most durable solution.
+- **Desiccants.** Hanging calcium-chloride desiccant bags bind anything from a few hundred millilitres to several litres of water, depending on size. They are consumables and must be checked and replaced.
+- **Insulation.** An insulated ceiling – mineral wool, PU panels or a sprayed-on layer – raises the surface temperature and stops the roof becoming the condensation surface. This is the most durable solution. With mineral wool, an airtight vapour barrier belongs on the warm side, otherwise moisture condenses unseen on the steel (see [insulating a container](/en/ratgeber/container-daemmen)).
 - **Load dry.** No damp pallets, no freshly washed textiles, no wet garden furniture. Wooden pallets in particular carry a surprising amount of bound water.
 
 For especially sensitive goods a small dehumidifier with a power supply can make sense – but with a drain hose leading outside, otherwise the water simply stays in the container.
+
+More on airflow is in [ventilating a container](/en/ratgeber/container-belueftung), and on frost and temperature swings in [containers in winter](/en/ratgeber/container-im-winter).
 
 ## Ground and siting
 
@@ -51,6 +55,8 @@ An empty 20-foot container weighs around 2.2 tonnes; loaded, it can reach a mult
 - **Air beneath the floor.** Timber beams or concrete slabs create ten to fifteen centimetres of clearance to the ground. This keeps standing moisture away and protects the base frame from rust.
 - **Keep the door side clear.** Allow two to three metres of free space in front of the doors – the leaves swing wide. Orient the door end away from the prevailing weather where possible.
 - **Distance from vegetation.** Leaves and branches on the roof trap moisture and accelerate corrosion.
+
+In hollows, near water or below slopes there is the added risk from surface water; see [flooding and heavy rain](/en/ratgeber/container-hochwasser-starkregen).
 
 ## Worked Examples: Air Moisture and Shelf Volume
 
@@ -86,6 +92,27 @@ The most common day-to-day annoyance is not damage but searching. A well-planned
 - **Label cartons** on the face pointing towards the aisle.
 - **Stack against tipping.** No free stacks above two metres, never heavy crates on top.
 
+## Estimating the point load under shelving
+
+It is not only the total weight that counts, but also the area it presses on. An example with assumed values: one shelving bay carries four shelves of 250 kg each, 1,000 kg in total, spread over four feet, i.e. 250 kg per foot.
+
+| Support under each foot | Area | Pressure on the floor |
+| --- | --- | --- |
+| Foot plate 5 × 5 cm | 25 cm² | approx. 10 kg/cm² |
+| Spreader plate 15 × 15 cm | 225 cm² | approx. 1.1 kg/cm² |
+
+The larger plate spreads the same load over nine times the area. Six such bays (three along each long wall) would put about 6 t of goods into the container: well below the payload, but for the floor it is the distribution that matters. The shelving manufacturer's figures on bay load and anti-tip fixing take precedence over this estimate.
+
+## Checklist before you first load
+
+1. Roof, door seals and floor checked for leaks (with the doors closed, look for daylight)?
+2. Is the container level enough for both door leaves to close without force?
+3. Vents clear and not covered by shelving or goods?
+4. Goods and packaging dry, nothing directly on the floor or against the steel wall?
+5. Aisle and shelf plan decided, heavy items low down?
+6. Batteries, fuels and solvents sorted out or given a concept of their own?
+7. Lock, lock box and insurance settled, inventory list with photos started?
+
 ## Security in brief
 
 Standard padlocks on container doors yield to bolt cutters in seconds. What works is a shrouded-shackle padlock combined with a welded lock box, backed up by locking bars and a visible, well-chosen location. More detail can be found in the article [securing a container](/en/ratgeber/container-sichern-diebstahlschutz); how to insure the contents is covered in [insuring a container](/en/ratgeber/container-versichern).
@@ -120,4 +147,4 @@ The cost question and the comparison with self-storage are worked out in [self-s
 
 ## Conclusion
 
-A storage container is one of the cheapest and most flexible storage solutions available – provided you treat it as what it is: an unheated steel space with its own microclimate. Load dry goods, arrange cross-ventilation, insulate the ceiling for sensitive cargo, and site the box on load-bearing, slightly sloped ground with air underneath, and you have covered the decisive 90 percent. The rest is organisation: shelves instead of stacks, an aisle instead of cramming, an inventory list instead of memory. With one inspection round per quarter, the goods will still be in the condition you stored them in years later.
+A storage container is one of the cheapest and most flexible storage solutions available – provided you treat it as what it is: an unheated steel space with its own microclimate. Load dry goods, arrange cross-ventilation, insulate the ceiling for sensitive cargo, and site the box on load-bearing ground, level or only slightly sloped to the rear and with air underneath, and you have covered what matters most. The rest is organisation: shelves instead of stacks, an aisle instead of cramming, an inventory list instead of memory. With one inspection round per quarter, the goods will still be in the condition you stored them in years later.

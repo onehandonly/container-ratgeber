@@ -4,9 +4,9 @@ description: "Buy a used container safely: understand condition grades, the key 
 lang: "en"
 category: "Buying advice"
 icon: "checklist"
-readingTime: 9
+readingTime: 11
 published: 2026-08-01
-updated: 2026-10-11
+updated: 2026-12-25
 lead: "A used container saves a lot of money – if the condition is right. This checklist helps you spot rust, defects and dubious offers."
 order: 40
 draft: false
@@ -20,7 +20,7 @@ In the trade, containers are classified by condition. The terms are not defined 
 
 | Condition grade | Short description | Typical features | Typical use |
 |---|---|---|---|
-| Nearly new / "one-trip" | Used only once, virtually factory-fresh | Barely any scratches, clean plywood floor, full CSC compliance | Representative storage, conversion, living/office projects |
+| Nearly new / "one-trip" | Used only once, virtually factory-fresh | Barely any scratches, clean plywood floor, usually a CSC plate that is still valid | Representative storage, conversion, living/office projects |
 | Cargo-worthy / CSC-approved | Approved for sea transport | Valid CSC plate, wind & watertight, functioning locking gear | Export, sea transport, high-quality storage |
 | WWT (wind & watertight) | Watertight but no longer sea-approved | No water ingress, signs of use, surface rust | Dry storage on land |
 | Used grade B | Clear signs of use | Dents, rust spots, possibly repaired floor, usually still tight | Basic storage, workshop equipment |
@@ -36,11 +36,35 @@ Take your time and inspect systematically. Work through these points on site or 
 - **Floor:** The floor is normally about 28 mm of plywood (hardwood, sometimes bamboo) resting on steel cross-members. Look for swollen, rotten or worn-through spots and oil or chemical stains. Check from underneath whether the cross-members are corroded. For how to judge floor damage and what a partial repair or replacement costs, see [Container floor: inspect, repair or replace](/en/ratgeber/container-boden-sanieren-austauschen).
 - **Doors, seals and locking gear:** Open and close both door leaves several times. The locking bars must engage smoothly. Check the rubber seals for cracks, brittleness and completeness – leaking seals lead to moisture inside.
 - **Roof and standing water:** If it can be done safely, climb onto the roof or check it by photo. Dents where water collects promote rust from above. Standing water is a warning sign.
-- **Frame and corner castings:** The load-bearing structure is the steel frame of corner posts plus the bottom and top side rails; its nodes are the eight corner castings (four at the top, four at the bottom). Frame and castings must be undamaged and rust-free so the container can be stacked, lifted and transported. Check the openings for distortion, cracks and weld repairs.
+- **Frame and corner castings:** The load-bearing structure is the steel frame of corner posts plus the bottom and top side rails; its nodes are the eight corner castings (four at the top, four at the bottom). Frame and castings must be free of distortion, cracks and corrosion-through so the container can be stacked, lifted and transported. Check the openings for distortion, cracks and weld repairs.
 - **Interior, smell and moisture:** Close the doors and check for light ingress – if daylight enters through holes or gaps, the container leaks. A musty smell, condensation or water marks indicate a moisture problem. Watch for residue from previous cargo (chemicals, pesticides).
-- **CSC plate and paperwork:** A valid CSC plate is mandatory for sea transport. For pure land storage it is not required, but it reveals the year of manufacture and origin. Ask to see proof of ownership or sale. How to read the container number and plate and recalculate the check digit is explained in [Reading the container number and CSC plate](/en/ratgeber/container-nummer-csc-plakette).
+- **CSC plate and paperwork:** A valid CSC plate is mandatory for sea transport. If you intend to ship it, also check the next examination date or the ACEP marking. For pure land storage the plate is not required, but it reveals the year of manufacture and origin. Ask to see proof of ownership or sale. How to read the container number and plate and recalculate the check digit is explained in [Reading the container number and CSC plate](/en/ratgeber/container-nummer-csc-plakette).
 
 > Rule of thumb: surface rust can be treated, but corrosion-through and damaged corner castings cannot be repaired economically. When in doubt, buy one condition grade higher.
+
+## Judging what you find
+
+No used container is free of marks. This overview helps to separate cosmetic flaws from real defects:
+
+| Finding | Assessment | What to do |
+|---|---|---|
+| Scratches, paint wear, superficial flash rust | usually uncritical | remove rust and touch up, see [care and rust protection](/en/ratgeber/container-pflege-und-rostschutz) |
+| Dents in the side walls without cracks | often acceptable | check that paint and tightness are intact |
+| Roof dent holding water | monitor or repair | obtain a repair quote, adjust the price, see [sealing the container roof](/en/ratgeber/container-dach-abdichten-dachlast) |
+| Brittle or torn door seal | fixable | ask for replacement in the offer or price it in |
+| Swollen or worn-through floor areas | expensive | check underside and cross-members, work out floor costs |
+| Strong chemical smell, unknown stains | critical | clarify the history; if in doubt, choose another unit |
+| Corrosion-through, twisted frame, damaged corner castings | deal-breaker | do not buy if you want to lift, stack or rely on it being watertight |
+
+## Five questions before you travel
+
+These questions save many a wasted viewing:
+
+1. Do the photos show the exact container on offer (container number visible) or just a sample picture?
+2. Which condition grade is meant, and what does the seller specifically guarantee (watertight, doors working freely, no floor repairs)?
+3. Is the price gross or net, and are delivery and unloading included?
+4. Which vehicle delivers, and what access does it need?
+5. Will the condition be recorded in writing on delivery? A template for the handover is in [delivery and acceptance record](/en/ratgeber/container-anlieferung-abnahmeprotokoll).
 
 ## Reputable sources and warning signs
 
@@ -65,7 +89,16 @@ Schedule the appointment in daylight and dry weather so you can spot leaks by li
 
 ## Transport and delivery
 
-Delivery is often underestimated and can account for a significant share of the total cost. Smaller containers (up to 10 or 20 feet) are usually set down by a truck with a hook-lift system, larger ones by crane or a semi-trailer with a loading crane. Clarify before buying:
+Delivery is often underestimated and can account for a significant share of the total cost. The right vehicle depends on size, access and set-down point (indicative prices per trip for short distances, details in [transport and delivery costs](/en/ratgeber/container-transport-lieferkosten)):
+
+| Vehicle | Typical use | approx. per trip |
+|---|---|---|
+| Skip loader | containers up to about 10 ft | €120–250 |
+| Hook-lift truck | roll-off containers, 20 ft on a roll-off platform | €180–350 |
+| Truck with loader crane | 10 and 20 ft, precise placement | €350–800 |
+| Semi-trailer / low-loader | 40 ft, crane needed in addition | €400–900 plus crane |
+
+Clarify before buying:
 
 - **Access:** Can a truck reach the desired spot? Mind the passage width, height (gates, branches, cables) and turning radii.
 - **Placement area:** The ground must be load-bearing and as level as possible. Point foundations or concrete slabs under the corner castings prevent sinking and waterlogging.
@@ -84,7 +117,17 @@ The purchase price is only part of the calculation. The example below uses the i
 | Base and accessories (assumption) | approx. €300 |
 | **Total budget** | **approx. €3,300** |
 
-The total budget is therefore about €900, or a good third, above the bare purchase price. That changes the comparison: an offer €300 cheaper is not better if delivery costs €200 more or seals and paint need work afterwards. Include possible rework – a new plywood floor costs approx. €1,000–2,800 from a specialist firm, or approx. €630–1,700 in materials if you do it yourself (details in the floor article). A container with a badly damaged floor is therefore rarely a bargain.
+The total budget is therefore about €900, or a good third, above the bare purchase price. So it pays to compare offers by their final sum. Suppose a second seller asks €300 less for the container but charges more for delivery, and seals and paint need rework:
+
+| Item (assumptions) | Offer A | Offer B |
+|---|---|---|
+| Container | €2,400 | €2,100 |
+| Delivery | €600 | €800 |
+| Rework on seals and paint | €0 | €250 |
+| Base and accessories | €300 | €300 |
+| **Total** | **€3,300** | **€3,450** |
+
+Without rework B would still be €100 below A; with rework B costs €150 more. How to set offers side by side systematically is shown in [comparing container quotes](/en/ratgeber/container-angebote-vergleichen). Also include larger defects – a new plywood floor costs approx. €1,000–2,800 from a specialist firm, or approx. €630–1,700 in materials if you do it yourself (details in the floor article). A container with a badly damaged floor is therefore rarely a bargain.
 
 ## Decision aid: which quality for which purpose?
 

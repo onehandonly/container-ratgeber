@@ -4,9 +4,9 @@ description: "Werkzeug, Maschinen, Möbel oder Akten im Container lagern: Konden
 lang: "de"
 category: "Praxis"
 icon: "lager"
-readingTime: 9
+readingTime: 11
 published: 2026-08-01
-updated: 2026-10-13
+updated: 2026-12-25
 lead: "Ein Lagercontainer schützt zuverlässig – wenn Belüftung, Untergrund und Einlagerung stimmen. So vermeiden Sie Feuchte- und Rostschäden."
 order: 76
 draft: false
@@ -22,25 +22,29 @@ Nicht jedes Gut verträgt die Bedingungen in einem unbeheizten Stahlcontainer. E
 | --- | --- | --- |
 | **Gut geeignet** | Gartenmöbel, Baumaterial, Reifen, Werkzeug, Metallteile, Kunststoffe, Fahrräder, Messebau, Lagerregale | Metall vorher ölen oder konservieren; nichts nass einlagern |
 | **Bedingt geeignet** | Elektronik, Akten und Papier, Polstermöbel, Holzmöbel, Textilien, Musikinstrumente, Bilder | Nur mit Feuchteschutz: Trockenmittel, Palettierung, Folienhülle, besser isolierter Container |
-| **Nur mit Sonderausstattung** | Lebensmittel, Getränke, Pflanzen, Medikamente, Farben und Lacke | Kühl- oder Temperiercontainer nötig; Frostgrenzen und Hygienevorgaben beachten |
+| **Nur mit Sonderausstattung** | Lebensmittel, Getränke, Pflanzen, Medikamente, wasserbasierte Farben (frostempfindlich) | Kühl- oder Temperiercontainer nötig; Frostgrenzen und Hygienevorgaben beachten |
 | **Ungeeignet** | Gefahrstoffe ohne Zulassung, Druckgasflaschen, Kraftstoffe, Munition, Tiere, verderbliche Ware im Standardcontainer | Gefahrstofflagerung erfordert geprüfte Sondercontainer mit Auffangwanne und Zulassung |
 
-Die Grenze zwischen „bedingt" und „ungeeignet" ist keine Frage des Containers, sondern der Ausstattung. Akten lassen sich problemlos jahrelang im Container lagern – aber auf Paletten, in geschlossenen Archivboxen und mit funktionierender Belüftung. Direkt auf dem Holzboden gestapelte Kartons dagegen ziehen Feuchtigkeit und wellen sich innerhalb eines Winters.
+Die Grenze zwischen „bedingt" und „ungeeignet" ist keine Frage des Containers, sondern der Ausstattung. Für Lithium-Akkus, lösemittelhaltige Farben, Spraydosen und Geräte mit Restkraftstoff braucht es ein eigenes Konzept oder eine Fachlösung; die Einordnung erklärt der Beitrag [Akkus, Gefahrstoffe und Brennbares lagern](/ratgeber/container-akkus-gefahrstoffe-lagern).
+
+Akten lassen sich problemlos jahrelang im Container lagern – aber auf Paletten, in geschlossenen Archivboxen und mit funktionierender Belüftung. Direkt auf dem Holzboden gestapelte Kartons dagegen ziehen Feuchtigkeit und wellen sich innerhalb eines Winters.
 
 ## Kondensat verstehen: das Phänomen „Containerregen"
 
 Warme Luft nimmt mehr Wasser auf als kalte. Kühlt die Luft im Container nachts ab, unterschreitet sie irgendwann den Taupunkt – und das Wasser schlägt sich an der kältesten Fläche nieder. Das ist bei einem Stahlcontainer fast immer die Innenseite der Decke. Tropft es von dort auf die Ware, spricht man von Containerregen oder Container-Schwitzen. Von außen ist der Container völlig dicht; das Wasser war die ganze Zeit im Inneren.
 
-> Faustregel: Jedes Gramm Feuchtigkeit, das Sie einlagern, bleibt im Container. Trockene Ware, trockene Verpackung und trockene Luft beim Beladen sind der wirksamste Schutz.
+> Faustregel: Feuchtigkeit, die Sie einlagern, bleibt im Container, solange sie nicht hinausgelüftet oder gebunden wird. Trockene Ware, trockene Verpackung und trockene Luft beim Beladen sind der wirksamste Schutz.
 
 Vier Hebel wirken zuverlässig:
 
 - **Belüftung.** Serienmäßige Lüftungsschlitze reichen für unempfindliche Güter. Für sensible Ware lohnen zusätzliche Lüftungsgitter, idealerweise diagonal versetzt (unten auf der einen, oben auf der gegenüberliegenden Seite), damit ein Querstrom entsteht.
-- **Trockenmittel.** Aufhängbare Trockenmittelbeutel auf Calciumchlorid-Basis binden je nach Größe mehrere Liter Wasser. Sie sind Verbrauchsmaterial und müssen kontrolliert und getauscht werden.
-- **Isolierung.** Eine gedämmte Decke – Mineralwolle, PU-Platten oder eine aufgesprühte Dämmschicht – hebt die Oberflächentemperatur und verhindert, dass die Decke zur Kondensationsfläche wird. Das ist die dauerhafteste Lösung.
+- **Trockenmittel.** Aufhängbare Trockenmittelbeutel auf Calciumchlorid-Basis binden je nach Größe von wenigen hundert Millilitern bis zu einigen Litern Wasser. Sie sind Verbrauchsmaterial und müssen kontrolliert und getauscht werden.
+- **Isolierung.** Eine gedämmte Decke – Mineralwolle, PU-Platten oder eine aufgesprühte Dämmschicht – hebt die Oberflächentemperatur und verhindert, dass die Decke zur Kondensationsfläche wird. Das ist die dauerhafteste Lösung. Bei Mineralwolle gehört eine luftdichte Dampfbremse auf die warme Seite, sonst kondensiert die Feuchte unsichtbar am Stahl (siehe [Container dämmen](/ratgeber/container-daemmen)).
 - **Trocken einlagern.** Keine feuchten Paletten, keine frisch gewaschenen Textilien, keine nassen Gartenmöbel. Auch Holzpaletten bringen erhebliche Mengen gebundenes Wasser mit.
 
 Bei besonders empfindlicher Ware kann ein kleiner Luftentfeuchter mit Stromanschluss sinnvoll sein – dann aber mit Schlauchablauf nach außen, sonst steht das Wasser wieder im Container.
+
+Mehr zur Luftführung steht unter [Container belüften](/ratgeber/container-belueftung), zu Frost und Temperaturwechseln unter [Container im Winter](/ratgeber/container-im-winter).
 
 ## Untergrund und Aufstellung
 
@@ -51,6 +55,8 @@ Ein 20-Fuß-Container wiegt leer rund 2,2 Tonnen; beladen kann er je nach Ladung
 - **Luft unter dem Boden.** Kanthölzer oder Betonplatten schaffen zehn bis fünfzehn Zentimeter Abstand zum Erdreich. Das hält Staunässe fern und schützt den Bodenrahmen vor Rost.
 - **Türseite frei halten.** Vor den Türflügeln zwei bis drei Meter freie Fläche einplanen – Flügel schwenken weit aus. Türseite möglichst wind- und wetterabgewandt orientieren.
 - **Abstand zu Bewuchs.** Laub und Äste auf dem Dach halten Feuchtigkeit und beschleunigen Korrosion.
+
+In Senken, an Gewässern oder unterhalb von Hängen kommt das Risiko durch Oberflächenwasser dazu; siehe [Hochwasser und Starkregen](/ratgeber/container-hochwasser-starkregen).
 
 ## Rechenbeispiele: Luftfeuchte und Regalvolumen
 
@@ -86,6 +92,27 @@ Der häufigste Ärger im Alltag ist nicht der Schaden, sondern das Suchen. Ein d
 - **Kartons beschriften**, und zwar auf der Stirnseite, die zur Gasse zeigt.
 - **Kippsicher stapeln.** Nicht höher als zwei Meter frei stapeln, schwere Kisten nie oben.
 
+## Punktlast unter dem Regal überschlagen
+
+Nicht nur das Gesamtgewicht zählt, sondern auch die Fläche, auf die es drückt. Ein Beispiel mit angenommenen Werten: Ein Regalfeld trägt vier Böden mit je 250 kg, zusammen 1.000 kg, verteilt auf vier Füße, also 250 kg je Fuß.
+
+| Auflage je Fuß | Fläche | Druck auf den Boden |
+| --- | --- | --- |
+| Fußplatte 5 × 5 cm | 25 cm² | ca. 10 kg/cm² |
+| Unterlegplatte 15 × 15 cm | 225 cm² | ca. 1,1 kg/cm² |
+
+Die größere Platte verteilt dieselbe Last auf die neunfache Fläche. Sechs solcher Felder (drei je Längsseite) brächten rund 6 t Lagergut in den Container: weit unter der Zuladung, für den Boden kommt es aber auf die Verteilung an. Angaben des Regalherstellers zur Feldlast und zur Kippsicherung gehen diesem Überschlag vor.
+
+## Checkliste vor dem ersten Einlagern
+
+1. Dach, Türdichtungen und Boden auf Dichtheit geprüft (bei geschlossenen Türen nach Lichteinfall suchen)?
+2. Container steht waagerecht genug, dass beide Türflügel ohne Kraft schließen?
+3. Lüftungsöffnungen frei und nicht durch Regale oder Ware verdeckt?
+4. Ware und Verpackung trocken, nichts direkt auf dem Boden oder an der Stahlwand?
+5. Gang und Regalplan festgelegt, schwere Teile unten?
+6. Akkus, Kraftstoffe und Lösemittel aussortiert oder mit eigenem Konzept versehen?
+7. Schloss, Lockbox und Versicherung geklärt, Inventarliste mit Fotos angelegt?
+
 ## Sicherheit in Kürze
 
 Standardschlösser an Containertüren sind mit einem Bolzenschneider in Sekunden offen. Wirksam sind Vorhangschlösser mit verdecktem Bügel in Kombination mit einer verschweißten Lockbox, ergänzt durch Verriegelungsstangen und eine sichtbare Standortwahl. Mehr Details finden Sie im Beitrag [Container sichern](/ratgeber/container-sichern-diebstahlschutz); ob und wie der Inhalt abgesichert ist, klärt [Container versichern](/ratgeber/container-versichern).
@@ -120,4 +147,4 @@ Die Kostenfrage und den Vergleich mit Self-Storage rechnet [Self-Storage oder ei
 
 ## Fazit
 
-Ein Lagercontainer ist eine der günstigsten und flexibelsten Lagerlösungen überhaupt – vorausgesetzt, man behandelt ihn als das, was er ist: ein unbeheizter Stahlraum mit eigenem Mikroklima. Wer trocken einlagert, für Querlüftung sorgt, die Decke bei sensibler Ware dämmt und den Container auf tragfähigem, leicht geneigtem Untergrund mit Luft unter dem Boden aufstellt, hat die entscheidenden 90 Prozent erledigt. Der Rest ist Ordnung: Regale statt Stapel, Gasse statt Vollstopfen, Inventarliste statt Gedächtnis. Mit einem Kontrollgang pro Quartal bleibt die Ware auch nach Jahren so, wie sie eingelagert wurde.
+Ein Lagercontainer ist eine der günstigsten und flexibelsten Lagerlösungen überhaupt – vorausgesetzt, man behandelt ihn als das, was er ist: ein unbeheizter Stahlraum mit eigenem Mikroklima. Wer trocken einlagert, für Querlüftung sorgt, die Decke bei sensibler Ware dämmt und den Container tragfähig, waagerecht oder nur leicht nach hinten geneigt und mit Luft unter dem Boden aufstellt, hat das Wichtigste erledigt. Der Rest ist Ordnung: Regale statt Stapel, Gasse statt Vollstopfen, Inventarliste statt Gedächtnis. Mit einem Kontrollgang pro Quartal bleibt die Ware auch nach Jahren so, wie sie eingelagert wurde.
