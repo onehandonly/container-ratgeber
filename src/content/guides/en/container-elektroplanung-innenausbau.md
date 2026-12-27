@@ -4,10 +4,10 @@ description: "Planning the electrics in a converted container: splitting circuit
 lang: "en"
 category: "Technical"
 icon: "bau"
-readingTime: 12
+readingTime: 14
 published: 2026-10-01
-updated: 2026-10-01
-lead: "The power connection brings energy to the container – electrical planning decides whether it is sensibly distributed inside. How to plan circuits, sockets and light in 14 square metres of steel box before the walls are closed."
+updated: 2026-12-27
+lead: "The power connection brings energy to the container – electrical planning decides whether it is sensibly distributed inside. How to plan circuits, sockets and light in just under 14 square metres before the walls are closed."
 order: 94
 draft: false
 ---
@@ -16,11 +16,21 @@ Anyone fitting out a container faces an unusual starting point for the electrics
 
 This article deals with the installation **inside** the container. How power reaches the plot and the container – site power, permanent connection, cable cross-section on the outside run – is covered in [Power supply for a container](/en/ratgeber/container-stromanschluss). The interface between the two is the distribution board in the container. Standards and rules mentioned refer to **Germany**.
 
-## What makes container electrics different
+## Shipping container or modular unit: two starting points
+
+Whether you need to plan at all depends on the type of container. A **shipping container** comes without any electrics; everything in this article has to be planned from scratch. A **modular unit** (office, site or sanitary container) usually has a basic installation from the factory: supply via a CEE connector, a small distribution board, lighting and some sockets. There the questions are different:
+
+- Are the number and position of the sockets sufficient, and what is the supply rated for?
+- Is there a wiring diagram and a current test record? For used units, ask for both and have the installation tested before first use.
+- If power is **looped through** from one module to the next, a single supply cable feeds all the following containers. What counts then is the sum of appliances running at the same time, not the load of the individual module.
+
+What else belongs to the equipment of office units is covered in the [office container guide](/en/ratgeber/buerocontainer-ratgeber).
+
+## What makes shipping container electrics different
 
 Four properties distinguish a container from a masonry room:
 
-- **Conductive steel shell.** Walls, floor and roof are steel. The shell must be bonded into the equipotential bonding, and cables must not chafe on sharp sheet edges.
+- **Conductive steel shell.** Frame, walls, roof and doors are steel, and there are steel cross-members beneath the timber floor too. The shell must be bonded into the equipotential bonding, and cables must not chafe on sharp sheet edges.
 - **Small area, high density.** A 20 ft container measures roughly 5.90 × 2.35 m inside, i.e. about 13.9 m² (internal height approx. 2.39 m standard, approx. 2.70 m high cube). Workstation, heating and appliances compete for a few metres of wall, which makes socket and luminaire planning tighter than in a house. Dimensions in detail: [Container sizes and dimensions](/en/ratgeber/container-groessen-und-masse).
 - **Thin wall build-up.** Every centimetre of insulation costs interior space. An additional installation layer is therefore a deliberate decision, not a given.
 - **Condensation risk.** The steel shell cools strongly in winter. Penetrations of the vapour barrier are weak points where humid room air can reach the insulation layer; more in [Insulating a container](/en/ratgeber/container-daemmen) and [Thermal bridges in containers](/en/ratgeber/waermebruecken-container).
@@ -49,11 +59,28 @@ The split is not just about comfort. It also limits the consequences of a fault:
 
 The cable and fuse sizes are common practice values, not a requirement: cross-section, installation method and protection are determined by the electrician. A 2 kW kettle and a 2 kW fan heater on the same socket strip are the classic example of why a circuit becomes too tight: at 230 V a 16 A circuit corresponds arithmetically to 3,680 W (16 × 230); the two appliances together draw 4,000 W, already above that, and the breaker trips. Heating therefore belongs on its own circuit.
 
-A board with **spare ways** is practical: if you need five circuits today, leave room for two or three more. A board in a container often has only one wall surface; it should stay accessible, not disappear behind shelves, and sit near the entrance or the supply cable.
+**Do not put everything behind one RCD.** If all circuits sit behind a single residual current device, a faulty kettle plunges the whole container into darkness – lights, computer and heating at once. Two RCD groups, or combined RCD/circuit breakers (RCBOs) for each circuit, are better, so that lighting and sockets do not fail together. Raise this before the board is planned, because it takes up additional ways.
+
+A board with **spare ways** is practical as well: if you need five circuits today, leave room for two or three more. A board in a container often has only one wall surface; it should stay accessible, not disappear behind shelves, and sit near the entrance or the supply cable.
+
+## Worked example: is a 16 A supply enough?
+
+Separate circuits inside the container do not help if the supply cable itself is too tight. Here is the calculation for the garden office, once with a fan heater and once with a split unit (power ratings are assumptions; the rating plate is what counts):
+
+| Loads running at the same time | with fan heater | with split air conditioner |
+| --- | --- | --- |
+| Lighting (500 lx, see below) | 130 W | 130 W |
+| Workstation with computer and monitors | 300 W | 300 W |
+| Heating | 2,000 W | 700 W |
+| **Subtotal** | **2,430 W (approx. 10.6 A)** | **1,130 W (approx. 4.9 A)** |
+| Kettle, a few minutes | 2,000 W | 2,000 W |
+| **Peak** | **4,430 W (approx. 19.3 A)** | **3,130 W (approx. 13.6 A)** |
+
+A single-phase 16 A supply delivers 3,680 W arithmetically. With a fan heater it is only enough as long as nobody boils water; with a split unit it stays below the limit even at peak. The choice of heating therefore helps decide whether a simple supply will do or whether 32 A or three-phase power is needed. With long supply cables, voltage drop comes on top; see the table in [Power supply for a container](/en/ratgeber/container-stromanschluss).
 
 ## Sockets: how many and where?
 
-Too few sockets lead to multi-way adapters and extension leads – one of the most common fire risks in small buildings. Prescribing a fixed number would be unreliable because use decides. As a guide:
+Too few sockets lead to multi-way adapters and extension leads – and overloaded socket strips plugged into one another are an avoidable fire hazard. Prescribing a fixed number would be unreliable because use decides. As a guide:
 
 | Use | Sockets (indicative) | Special point |
 | --- | --- | --- |
@@ -66,7 +93,7 @@ Think of the **wall length**: on a 5.90 m long wall, after door, window and shel
 
 ## Lighting: a rough calculation
 
-How much light does a 20 ft container need? The interior area is about 13.9 m² (5.90 m × 2.35 m). For workplaces, illuminance levels are given in the German Technical Rules for Workplaces, ASR A3.4; a figure of about 500 lux is frequently cited for office work. Living and hobby rooms usually need far less, roughly 100 to 200 lux in the room, plus task lighting depending on the activity.
+How much light does a 20 ft container need? The bare interior area is about 13.9 m² (5.90 m × 2.35 m). After insulation and lining, 12 to 13 m² remain depending on the build-up, so the calculation errs slightly on the safe side. For workplaces, illuminance levels are given in the German Technical Rules for Workplaces, ASR A3.4; a figure of about 500 lux is frequently cited for office work. Living and hobby rooms usually need far less, roughly 100 to 200 lux in the room, plus task lighting depending on the activity.
 
 The simplified luminous flux method gives an estimate: **luminous flux = illuminance × area ÷ utilisation factor**. For small rooms with light-coloured lining, assume a lighting utilisation factor of about 0.5 to 0.6.
 
@@ -95,19 +122,29 @@ Whatever the concept:
 - **Conduits** for later extensions (network, additional circuits) are cheap while the wall is open.
 - **Document** the cable routes: photograph each wall before closing it, with dimensions to corners and ceiling. Whoever later mounts a shelf needs to know where not to drill.
 
+## Plan network and radio at the same time
+
+The steel shell weakens Wi-Fi and mobile signals considerably. A router in the house therefore often serves the container poorly, even if it is only a few metres away. While the wall is open, provision costs little:
+
+- **A conduit from house to container** for a network cable, run separately from the power cable. Over longer distances or with separate earthing systems, fibre optic is an alternative because it creates no electrical connection between the two buildings.
+- **A network socket at the workstation** and an access point **inside** the container with its own power socket.
+- **A sealed penetration to the outside** for a later mobile antenna, in case no cable is possible.
+
+More on working in a garden container: [Home office in a container](/en/ratgeber/homeoffice-im-container).
+
 ## Protective measures: bonding, RCD, moisture
 
 Key points to discuss with the electrician:
 
 - **Equipotential bonding.** The steel shell is connected to the equipotential bonding or earthing so that it cannot become live in the event of a fault. This is not a DIY job.
-- **Residual current device (RCD).** Usual for socket circuits in non-professional use: tripping current up to 30 mA. Details in [Power supply for a container](/en/ratgeber/container-stromanschluss).
+- **Residual current device (RCD).** For socket circuits up to 32 A used by lay persons, new installations in Germany are to have a tripping current of no more than 30 mA; in dwellings this now applies to lighting circuits as well. Details in [Power supply for a container](/en/ratgeber/container-stromanschluss).
 - **Moisture and condensation.** Kitchens, bathrooms and outdoor mounting have special requirements for protection rating and distances. In a bathroom, sockets are not permitted in just any zone.
-- **Fire protection.** Living and sleeping rooms generally require smoke alarms under the state building codes (Landesbauordnungen); do not store combustible items near the board. Basics in [Fire protection in containers](/en/ratgeber/container-brandschutz-vorschriften).
+- **Fire protection.** In dwellings, the German state building codes (Landesbauordnungen) require smoke alarms at least in bedrooms, children's rooms and corridors that serve as escape routes; some states go further. Regardless of this, do not store combustible items near the board. Basics in [Fire protection in containers](/en/ratgeber/container-brandschutz-vorschriften).
 - **Surge protection** can be worthwhile where supply cables run across open ground or sensitive electronics are operated. Whether it is needed and which type is for the electrician to decide.
 
 ## Heating and cooling: where the power demand really lies
 
-When calculating connected load, heating and cooling often dominate, not lighting and sockets. Example: lighting of around 100 W and an office workstation of 300 W compare with a fan heater of 2,000 W. A heat pump (split air conditioner) usually draws markedly less electrical power in operation than a fan heater for the same amount of heat, but it needs its own circuit and a specialist firm for the refrigerant work. Whether fan heater, infrared or heat pump: choose the appliance **before** planning the board, because the circuit depends on it. Background: [Converting a container into a living space](/en/ratgeber/wohncontainer-ausbauen) and the load estimate in the power supply article.
+When calculating connected load, heating and cooling often dominate, not lighting and sockets. Example: lighting of around 130 W and an office workstation of 300 W compare with a fan heater of 2,000 W. A heat pump (split air conditioner) usually draws markedly less electrical power in operation than a fan heater for the same amount of heat, but it needs its own circuit and a specialist firm for the refrigerant work. Whether fan heater, infrared or heat pump: choose the appliance **before** planning the board, because the circuit depends on it. What this means over a year is shown in the guide [Running costs and depreciation](/en/ratgeber/container-betriebskosten-wertverlust): it assumes approx. 1,500–3,000 kWh for an insulated office container with a heat pump and approx. 4,000–8,000 kWh for a poorly insulated one with direct electric heating.
 
 ## Who does what: DIY and specialist firm
 
@@ -122,6 +159,7 @@ The fixed electrical installation – board, cables, sockets, connection to the 
 - **Heating on a socket circuit.** High-power loads belong on their own circuits.
 - **Cables through sharp sheet edges without grommets.**
 - **No documentation of cable routes.** Later drilling hits cables.
+- **All circuits behind one RCD.** A single appliance fault shuts down the whole room.
 - **Board without spare capacity.** Every extension then becomes a rebuild.
 - **DIY work on the fixed installation.** Not permitted and relevant to insurance in the event of damage.
 
@@ -130,9 +168,11 @@ The fixed electrical installation – board, cables, sockets, connection to the 
 - [ ] Floor plan with furniture, appliances, sockets, switches and luminaires finished
 - [ ] Circuits and board (with spare ways) agreed
 - [ ] Heating/cooling chosen and own circuit planned
+- [ ] Peak load checked against the supply's fuse rating
+- [ ] Split across several RCDs discussed
 - [ ] Installation layer or surface-mounted concept decided
 - [ ] Penetrations with grommets planned, structural parts untouched
-- [ ] Conduits for later extension laid
+- [ ] Conduits for network and later extension laid
 - [ ] Boxes installed airtight in the vapour barrier
 - [ ] Walls photographed and measured before closing
 - [ ] Inspection and test record agreed with the electrician
@@ -143,4 +183,4 @@ This article replaces neither electrical design nor inspection. Standards and te
 
 ## Conclusion
 
-Container electrics are not decided by connected load but by planning cable routes before the fit-out. If you fix use and loads early, separate circuits sensibly, give heating and cooling their own circuits, plan an installation layer and leave spare capacity in the board and conduits, you avoid almost all costly rework. Execution, inspection and acceptance belong in the hands of a qualified electrician.
+Container electrics stand or fall with two decisions made before the fit-out: which heating is used and where the cables run. The first determines whether the supply is sufficient, the second whether the vapour barrier stays intact. If you fix use and loads early, separate circuits sensibly, give heating and cooling their own circuits, plan an installation layer and leave spare capacity in the board and conduits, you avoid the typical costly rework. Execution, inspection and acceptance belong in the hands of a qualified electrician.
