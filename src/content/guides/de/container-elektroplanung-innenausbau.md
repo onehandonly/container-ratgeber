@@ -148,7 +148,7 @@ Beim Rechnen der Anschlussleistung dominieren oft Heizung und Klimatisierung, ni
 
 ## Wer macht was: Eigenleistung und Fachbetrieb
 
-Die feste Elektroinstallation – Verteiler, Leitungen, Dosen, Anschluss an das Netz – ist Elektrofachkräften vorbehalten. Als Bauherr können Sie dennoch viel beitragen: den Grundriss zeichnen, Verbraucher auflisten, Fotos der Wände machen, den Wandaufbau (Dämmung, Verkleidung) vorbereiten und zu Leerrohre und Dosenpositionen mit der Fachkraft absprechen. Was Sie vorbereiten dürfen, entscheidet die Fachkraft; die Prüfung und Inbetriebnahme verantwortet sie.
+Die feste Elektroinstallation – Verteiler, Leitungen, Dosen, Anschluss an das Netz – ist Elektrofachkräften vorbehalten. Als Bauherr können Sie dennoch viel beitragen: den Grundriss zeichnen, Verbraucher auflisten, Fotos der Wände machen, den Wandaufbau (Dämmung, Verkleidung) vorbereiten sowie Leerrohre und Dosenpositionen mit der Fachkraft absprechen. Was Sie vorbereiten dürfen, entscheidet die Fachkraft; die Prüfung und Inbetriebnahme verantwortet sie.
 
 Zur **Abnahme** gehören eine Erstprüfung der Anlage und ein Prüfprotokoll. Bewahren Sie dieses auf: Es kann für Versicherung, späteren Verkauf und Wiederholungsprüfungen relevant sein. Wer den Container gewerblich nutzt, sollte die Prüfpflichten für Arbeitsstätten klären. Kosten: Die Elektroinstallation im Innenausbau liegt, je nach Umfang, bei ca. 1.500 bis 4.000 € für einen 20-Fuß-Container inklusive Verteiler und Material (Orientierungswert ohne Gewähr, vergleiche die Kostenübersicht in [Ausbaukosten nach Gewerken](/ratgeber/container-ausbaukosten-gewerke)).
 
