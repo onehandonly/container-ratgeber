@@ -32,7 +32,7 @@ In short: for tools, bikes and garden furniture there is much to be said for the
 
 ## Can the Container Reach the Garden?
 
-This question comes before any fit-out planning. An empty 20 ft container is just over 6 m long, 2.44 m wide and weighs approx. 2,200–2,400 kg. It cannot be taken apart or carried around the corner of the house. The costs are per trip within the local area in Germany and come from the guide [Transport and Delivery Costs](/en/ratgeber/container-transport-lieferkosten).
+This question comes before any fit-out planning. An empty 20 ft container is just over 6 m long, 2.44 m wide and weighs approx. 2,200–2,300 kg. It cannot be taken apart or carried around the corner of the house. The costs are per trip within the local area in Germany and come from the guide [Transport and Delivery Costs](/en/ratgeber/container-transport-lieferkosten).
 
 | Situation on the plot | Vehicle | Space required | Cost approx. |
 |---|---|---|---|

@@ -32,7 +32,7 @@ Kurz gesagt: Für Werkzeug, Räder und Gartenmöbel spricht viel für den Seecon
 
 ## Kommt der Container in den Garten?
 
-Diese Frage gehört vor jede Ausbauplanung. Ein leerer 20-Fuß-Container ist gut 6 m lang, 2,44 m breit und wiegt ca. 2.200–2.400 kg. Er lässt sich nicht zerlegen und nicht um die Hausecke tragen. Die Kosten gelten je Fahrt im Nahbereich und stammen aus dem Ratgeber [Transport- und Lieferkosten](/ratgeber/container-transport-lieferkosten).
+Diese Frage gehört vor jede Ausbauplanung. Ein leerer 20-Fuß-Container ist gut 6 m lang, 2,44 m breit und wiegt ca. 2.200–2.300 kg. Er lässt sich nicht zerlegen und nicht um die Hausecke tragen. Die Kosten gelten je Fahrt im Nahbereich und stammen aus dem Ratgeber [Transport- und Lieferkosten](/ratgeber/container-transport-lieferkosten).
 
 | Situation auf dem Grundstück | Fahrzeug | Platzbedarf | Kosten ca. |
 |---|---|---|---|
