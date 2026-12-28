@@ -47,7 +47,7 @@ Für die Dämmfläche gilt: Zwei Längs- und zwei Stirnwände ergeben beim High 
 | Posten | Ansatz | Kosten (ca.) |
 |---|---|---|
 | Gebrauchter 20-Fuß-Container | Kaufpreis | 2.000 – 3.500 € |
-| Lieferung und Kran | je Fahrt bzw. Einsatz | 250 – 800 € |
+| Lieferung im Nahbereich | Abrollkipper bis Ladekran-Lkw | 250 – 800 € |
 | Punktfundamente | Beton | 600 – 2.000 € |
 | Zwei Fenster inkl. Öffnung | 2 × (1.100 – 2.400 €) | 2.200 – 4.800 € |
 | Innendämmung Mineralwolle | 58 m² × 60 – 110 € | 3.480 – 6.380 € |
@@ -57,7 +57,7 @@ Für die Dämmfläche gilt: Zwei Längs- und zwei Stirnwände ergeben beim High 
 | Bodenaufbau und Belag | Schätzwert | 600 – 1.500 € |
 | **Summe** | | **ca. 14.860 – 30.860 €** |
 
-Nicht enthalten sind die Zuleitung vom Haus (hängt stark von der Länge ab), Möbel, Netzwerktechnik und eine eventuelle Baugenehmigung. Bei Eigenleistung bei Dämmung und Verkleidung sinkt die Summe, die Elektroinstallation gehört dagegen in Fachhand.
+Nicht enthalten sind eine eigene Eingangstür (Einschnitt mit Rahmen und gedämmte Außentür zusammen ca. 1.800 – 4.000 €; die originalen Flügeltüren lassen sich verriegelt von innen meist nicht öffnen), ein separat bestellter Autokran, die Zuleitung vom Haus (hängt stark von der Länge ab), Möbel, Netzwerktechnik und eine eventuelle Baugenehmigung. Bei Eigenleistung bei Dämmung und Verkleidung sinkt die Summe, die Elektroinstallation gehört dagegen in Fachhand. Was ein bereits gedämmter gebrauchter Bürocontainer im Vergleich kostet, zeigt Beispiel C im Ratgeber [Container als Gartenhaus](/ratgeber/container-als-gartenhaus).
 
 **Laufende Kosten:** Für einen gedämmten Bürocontainer mit Split-Wärmepumpe und ganzjähriger Nutzung nennt der Ratgeber [Betriebskosten und Wertverlust](/ratgeber/container-betriebskosten-wertverlust) ca. 1.500–3.000 kWh bzw. 450–900 € Strom pro Jahr. Dazu kommen Pflege (siehe [Pflege und Rostschutz](/ratgeber/container-pflege-und-rostschutz)) und Versicherung.
 

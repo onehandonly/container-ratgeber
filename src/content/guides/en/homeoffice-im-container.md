@@ -47,7 +47,7 @@ For the insulated area: two long and two end walls of a high cube with about 2.7
 | Item | Basis | Cost (approx.) |
 |---|---|---|
 | Used 20 ft container | purchase price | €2,000 – 3,500 |
-| Delivery and crane | per trip / call-out | €250 – 800 |
+| Local delivery | roll-off tipper to loader-crane lorry | €250 – 800 |
 | Pad foundations | concrete | €600 – 2,000 |
 | Two windows incl. openings | 2 × (€1,100 – 2,400) | €2,200 – 4,800 |
 | Internal insulation, mineral wool | 58 m² × €60 – 110 | €3,480 – 6,380 |
@@ -57,7 +57,7 @@ For the insulated area: two long and two end walls of a high cube with about 2.7
 | Floor build-up and covering | estimate | €600 – 1,500 |
 | **Total** | | **approx. €14,860 – 30,860** |
 
-Not included are the supply cable from the house (depends strongly on length), furniture, network equipment and any building permit. If you do the insulation and lining yourself the total falls; the electrical installation belongs in professional hands.
+Not included are a separate entrance door (cut-out with frame and insulated external door together approx. €1,800 – 4,000; the original double doors usually cannot be opened from inside once locked), a separately ordered mobile crane, the supply cable from the house (depends strongly on length), furniture, network equipment and any building permit. If you do the insulation and lining yourself the total falls; the electrical installation belongs in professional hands. Example C in the guide [Container as a Garden House](/en/ratgeber/container-als-gartenhaus) shows what an already insulated used office container costs by comparison.
 
 **Running costs:** For an insulated office container with a split heat pump used all year, [Running costs and depreciation](/en/ratgeber/container-betriebskosten-wertverlust) gives roughly 1,500–3,000 kWh, or €450–900 of electricity per year. Maintenance (see [Maintenance and rust protection](/en/ratgeber/container-pflege-und-rostschutz)) and insurance come on top.
 

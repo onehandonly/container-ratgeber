@@ -159,7 +159,7 @@ The most important details on it:
 | --- | --- |
 | Approval country and reference | Who approved the design type |
 | Date of manufacture | Month and year of manufacture – the actual age |
-| Identification number | matches the container number |
+| Identification number | usually the manufacturer's serial number; it may differ from the container number |
 | Maximum gross mass | container plus cargo, typically approx. 30,480 kg for 20 ft |
 | Allowable stacking load | weight that may be stacked on top of the container |
 | Racking test load | test load for lateral deformation |
@@ -201,7 +201,7 @@ When inspecting a container or requesting photos, check these five points:
 
 1. **Number complete and legible?** Eleven characters, position four is U, J or Z.
 2. **Check digit verified?** If it matches, the number is at least formally correct.
-3. **Same number everywhere?** End wall, side wall, roof and plate should show the same number. Discrepancies are a reason to ask questions: possible causes range from repainting or typos to a container that does not match the listing.
+3. **Same number everywhere?** End walls, side walls and roof should show the same container number. The plate may instead carry the manufacturer's serial number; that is not an error. Other discrepancies are a reason to ask questions: possible causes range from repainting or typos to a container that does not match the listing.
 4. **Type code matches the listing?** Especially high cube (5 in second position) versus standard height (2).
 5. **Date of manufacture on the plate?** That is the actual age – compare it with the listing.
 

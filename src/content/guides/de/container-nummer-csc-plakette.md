@@ -159,7 +159,7 @@ Die wichtigsten Angaben darauf:
 | --- | --- |
 | Zulassungsland und -nummer | Wer den Bautyp zugelassen hat |
 | Herstellungsdatum | Monat und Jahr der Fertigung – das tatsächliche Alter |
-| Identifikationsnummer | entspricht der Container-Nummer |
+| Identifikationsnummer | meist die Seriennummer des Herstellers; sie kann von der Container-Nummer abweichen |
 | Maximales Bruttogewicht | Container plus Ladung, typisch ca. 30.480 kg bei 20 Fuß |
 | Zulässige Stapellast | Gewicht, das auf dem Container gestapelt werden darf |
 | Querstabilität (Racking) | Prüflast für seitliche Verformung |
@@ -201,7 +201,7 @@ Wenn Sie einen Container besichtigen oder Fotos anfordern, prüfen Sie diese fü
 
 1. **Nummer vollständig und lesbar?** Elf Zeichen, Position vier ist U, J oder Z.
 2. **Prüfziffer nachgerechnet?** Stimmt sie, ist die Nummer zumindest formal korrekt.
-3. **Nummer überall gleich?** Stirnseite, Längsseite, Dach und Plakette sollten dieselbe Nummer zeigen. Abweichungen sind ein Grund zur Nachfrage: Mögliche Ursachen reichen von Übermalung oder Tippfehlern bis zu einem Container, der nicht dem Angebot entspricht.
+3. **Nummer überall gleich?** Stirnseiten, Längsseiten und Dach sollten dieselbe Container-Nummer zeigen. Auf der Plakette kann stattdessen die Seriennummer des Herstellers stehen; das ist kein Fehler. Andere Abweichungen sind ein Grund zur Nachfrage: Mögliche Ursachen reichen von Übermalung oder Tippfehlern bis zu einem Container, der nicht dem Angebot entspricht.
 4. **Typcode passt zum Angebot?** Insbesondere High Cube (5 an zweiter Stelle) gegen Standardhöhe (2).
 5. **Herstellungsdatum auf der Plakette?** Das ist das tatsächliche Alter – vergleichen Sie es mit der Angabe im Angebot.
 
