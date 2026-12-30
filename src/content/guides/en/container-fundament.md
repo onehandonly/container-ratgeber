@@ -1,20 +1,20 @@
 ---
 title: "Container Foundation: Preparing the Ground Correctly"
-description: "Which foundation a container needs: pad footings, concrete slabs, strip foundations or screw piles – selection, levelling, drainage and costs."
+description: "Which foundation a container needs: gravel bed with slabs, pad, strip or screw foundations, concrete slab – with load calculation, decision table, costs and checklist."
 lang: "en"
 category: "Technical"
 icon: "permit"
-readingTime: 8
+readingTime: 11
 published: 2026-08-01
-updated: 2026-10-13
-lead: "A load-bearing, level base determines structural stability and service life. Which type of foundation makes sense in which situation."
+updated: 2026-12-30
+lead: "A load-bearing, level base determines structural stability and service life. Which type of foundation makes sense when, what load actually arrives under the corners, and what has to be ready before delivery."
 order: 80
 draft: false
 ---
 
 ## Why the Ground Determines Service Life
 
-A container looks robust enough to simply set down anywhere. In practice, though, the ground beneath it is the most frequently underestimated factor. A shipping container weighs roughly 2,200 kg (20 ft) to about 4,000 kg (40 ft high cube) when empty – see [container sizes and dimensions](/en/ratgeber/container-groessen-und-masse). It transfers its entire load, which in use is far more than the empty weight, through its four lower corner castings – in other words, through very small bearing areas. If the ground beneath is not load-bearing or not level, problems arise that only become visible after months.
+A container looks robust enough to simply set down anywhere. In practice, though, the ground beneath it is the most frequently underestimated factor. A shipping container weighs approx. 2,200–2,300 kg (20 ft) to approx. 3,900–4,000 kg (40 ft high cube) when empty – see [container sizes and dimensions](/en/ratgeber/container-groessen-und-masse). It transfers its entire load, which in use is far more than the empty weight, through its four lower corner castings – in other words, through very small bearing areas. If the ground beneath is not load-bearing or not level, problems arise that only become visible after months.
 
 Four points are decisive:
 
@@ -41,7 +41,7 @@ A concrete footing is cast under each corner (and additionally at the centre for
 
 ### Strip Foundation
 
-Two continuous concrete strips run lengthwise beneath the two longitudinal floor beams of the container. This distributes the load linearly and works well where the ground is load-bearing only in places.
+Two continuous concrete strips founded below the frost line. Two arrangements are common: across the two end walls, so that two corner castings stand on each strip, or lengthwise beneath the two long sides. Even on longitudinal strips a shipping container bears primarily on its four corners; the strips do, however, spread that load over a much larger area of ground than individual pads. Longitudinal strips make most sense where additional supports between the corners are needed (modular cabins, coupled units) or where the ground is load-bearing only in places.
 
 **Advantages:** good load distribution, stable, suitable for heavy or coupled containers. **Disadvantages:** higher concrete and excavation effort than pad footings, a professional contractor is usually advisable.
 
@@ -89,13 +89,47 @@ For orientation, an example with deliberately simple assumptions (not a structur
 - Per corner: about 30 kN (assuming even distribution and level support; uneven loading or a corner that does not bear firmly shifts this).
 - Under a 50 × 50 cm paving slab (0.25 m²) this is a pressure of about 121 kN/m² on the gravel layer beneath.
 
-Whether the ground can carry this depends on soil type, compaction and water table: compacted natural gravel behaves very differently from clayey or filled ground. If in doubt, have the ground assessed. For comparison, at the maximum gross mass of a 20 ft container (empty weight plus about 28 t payload, roughly 30 t together) the load per corner rises to about two and a half times this; when stacking, the containers above add to it – see [stacking and coupling containers](/en/ratgeber/container-stapeln-und-koppeln).
+Whether the ground can carry this depends on soil type, compaction and water table: compacted natural gravel behaves very differently from clayey or filled ground. If in doubt, have the ground assessed. For comparison, at the maximum gross mass of a 20 ft container (approx. 30,480 kg, i.e. empty weight plus about 28 t payload) the load per corner rises to about 75 kN, roughly two and a half times as much. When stacking, the containers above add to it – see [stacking and coupling containers](/en/ratgeber/container-stapeln-und-koppeln).
 
-A second example for the material needed for the simple gravel bed: for a 20 ft container (about 6.06 × 2.44 m externally, around 14.8 m²) a bed of roughly 7 × 3 m is excavated. At a 25 cm layer thickness that is 7 × 3 × 0.25 = 5.25 m³ of compacted gravel, plus the slabs under the corners. This volume and the disposal of the spoil are the real cost drivers of this option, not the four slabs.
+### How Much the Bearing Area Changes the Pressure
+
+The load per corner is given; the area beneath it can be chosen. The table shows, for both load cases, the calculated pressure under a square support (load per corner divided by area, assuming even distribution):
+
+| Support per corner | Area | Pressure at 12,300 kg total mass (approx. 30 kN per corner) | Pressure at 30,480 kg total mass (approx. 75 kN per corner) |
+| --- | --- | --- | --- |
+| 30 × 30 cm | 0.09 m² | approx. 335 kN/m² | approx. 830 kN/m² |
+| 40 × 40 cm | 0.16 m² | approx. 189 kN/m² | approx. 467 kN/m² |
+| 50 × 50 cm | 0.25 m² | approx. 121 kN/m² | approx. 299 kN/m² |
+| 60 × 60 cm | 0.36 m² | approx. 84 kN/m² | approx. 208 kN/m² |
+
+Two things can be read from this. First, the edge length acts quadratically: a slab with 60 cm instead of 30 cm edges has four times the area and quarters the pressure. Second, use is decisive: a lightly loaded storage container and one filled to its permitted gross mass are two different tasks for the ground. What pressure a soil can carry permanently cannot be stated as a blanket figure; it depends on soil type, density, water content, footing width and embedment depth. For soft cohesive soils and for made ground there are no reliable rules of thumb – that question belongs with a geotechnical engineer or structural engineer. Under a paving slab on gravel the load also spreads further downwards within the gravel layer, which is why a sufficiently thick sub-base compacted in layers matters more than the slab itself.
+
+### Concrete Required for Pad Footings
+
+Four pad footings measuring 40 × 40 cm in plan and 80 cm deep need 0.4 × 0.4 × 0.8 = 0.128 m³ each, 0.512 m³ of concrete in total. With six footings (two additional supports at the middle of the long sides) it is 0.768 m³. At 50 × 50 cm in plan the requirement rises to 0.2 m³ per footing, i.e. 0.8 m³ for four and 1.2 m³ for six. Fresh concrete weighs around 2.4 t per m³; the smallest variant therefore brings about 1.2 t of material to site, the largest just under 2.9 t. That is the order of magnitude at which the choice between bagged and ready-mixed concrete arises and at which access for a delivery vehicle should be planned. In a real project the structural engineer determines dimensions and reinforcement; the figures here only serve to estimate quantities.
+
+A second example for the material needed for the simple gravel bed: for a 20 ft container (about 6.06 × 2.44 m externally, around 14.8 m²) a bed of roughly 7 × 3 m is excavated. At a 25 cm layer thickness that is 7 × 3 × 0.25 = 5.25 m³ of compacted gravel, plus the slabs under the corners. Depending on material and compaction, at roughly 1.6 to 1.9 t per m³ this corresponds to about 8 to 10 t of gravel – a lorry delivery, not a trailer load. In addition there are 21 m² of ground from which topsoil of the same thickness has to be stripped and carted away or spread on the plot. This volume and the disposal of the spoil are the real cost drivers of this option, not the four slabs.
+
+## Decision Aid: Six Typical Cases
+
+The following table matches common starting situations with an obvious solution. It is meant as a starting point for the conversation with a contractor or structural engineer, not as a design calculation.
+
+| Starting situation | Obvious foundation | Pay particular attention to |
+| --- | --- | --- |
+| 20 ft storage container, a few months, firm natural ground | Compacted gravel bed with slabs under the corners | Strip the topsoil, bed all four corners firmly |
+| Storage container, permanent, heavy contents (machinery, materials) | Pad footings with a larger base or strip foundation | Assume the actual loading, not the empty weight |
+| Office or modular cabin, several years | Pad footings to the manufacturer's support plan; strip foundations for larger complexes | Additional supports between the corners, conduits for utilities |
+| Residential container or tiny house, permanent | Pad or strip foundations below the frost line, alternatively a slab | Structural design, permit, insulation of the underside, frost-safe utilities |
+| Leased land or foreseeable relocation | Screw piles or gravel bed with slabs | Reinstatement duty in the contract, clarify removal costs beforehand |
+| Slope, soft or made ground, high groundwater | Clarify the ground first, then screw piles or deeper concrete foundations | No self-build solution without professional assessment |
+
+If the site lies in an area at risk of flooding or heavy rain, the question of elevation and of securing against buoyancy and displacement is added to that of bearing capacity – see [containers in flood and heavy-rain areas](/en/ratgeber/container-hochwasser-starkregen). For residential projects the foundation is part of the wider plot question: [tiny house: finding a plot and the legal side](/en/ratgeber/tiny-house-stellplatz-und-recht) (German rules).
 
 ## Levelling and Bearing Points
 
-Decisive for stability are the **four lower corner castings**, the nodes of the steel frame. The load should be transferred through them. The supports therefore belong exactly beneath the corners; for containers from around 12 m in length, additional bearing points at the centre are recommended to prevent the floor frame from sagging.
+Decisive for stability are the **four lower corner castings**, the nodes of the steel frame. The load should be transferred through them. The supports therefore belong exactly beneath the corners. For 40 ft containers under high permanent load, additional bearing points at the middle of the long sides are recommended to prevent the floor frame from sagging.
+
+For **modular cabins** (office, site, sanitary and residential units) this does not apply one to one. They are not shipping containers, their frame is of lighter construction, and manufacturers specify in a support or foundation plan where and how many supports are required. For 20 ft units, additional supports at the middle of the long sides are often specified alongside the four corners, and correspondingly more for longer units. The manufacturer's specification always governs; if a required support is missing, the floor can deflect and doors or windows jam. In coupled complexes, two units stand side by side on the same support at the joints, which must be correspondingly wider and designed for twice the load.
 
 Levelling should be carried out with a water level hose or a rotating laser across all supports. A slight tolerance of a few millimetres is uncritical; more important is that **all four corners bear firmly**. If the container rests on only three points, the frame twists. To compensate for small height differences, galvanised steel plates or shim plates are suitable – not wood, which rots.
 
@@ -109,6 +143,25 @@ The deliberate **clearance from the soil** – through slabs, footings or suppor
 
 The gravel-and-slab solution and simple levelling can be carried out well as DIY with some manual skill and tools (plate compactor, laser, gravel) – this is the classic DIY case. As soon as **concrete, frost-safe founding, reinforcement or utility connections** come into play, however, the arguments favour a professional contractor: structural design, correct founding depth and lasting levelness are decisive here and error-prone. Screw piles require special equipment anyway. For residential and office containers, as well as on difficult ground, the professional contractor is the safe choice.
 
+## Checklist: What Must Be Ready before Delivery
+
+Delivery day is the moment when foundation mistakes become expensive: a lorry with a loading crane that has to wait or return because the pitch is unfinished costs extra (for vehicle types and prices see [transport and delivery costs](/en/ratgeber/container-transport-lieferkosten)).
+
+- Topsoil stripped, sub-base compacted in layers, concrete sufficiently hardened
+- Position of the supports checked: spacing in length and width matches the container, diagonals of equal length
+- Heights of all supports checked with a laser or water level hose and recorded
+- Steel shim plates in various thicknesses to hand
+- Door direction and orientation marked; the doors can later be opened fully
+- Conduits for power, water and wastewater laid and ending in the right place
+- Access route and standing area for the delivery vehicle load-bearing and clear, also after rain
+- The fall of the ground leads water away from the pitch
+
+What to check and record on delivery day itself is described in [delivery and handover: the acceptance protocol](/en/ratgeber/container-anlieferung-abnahmeprotokoll).
+
+## After Placement: Spotting Settlement Early
+
+Even carefully prepared ground can still settle a little under load, especially a gravel bed in the first weeks and after the first winter. The simplest indicator is the doors of a shipping container: if both leaves and the locking bars move as easily as on delivery day, the frame is standing without twist. If they become stiff or the leaves no longer close flush, one corner has usually dropped. A check after loading, after a few weeks and after the first period of frost is sensible: are all four corners bearing, is water standing under the container, has a slab tilted? Small height differences can be corrected by raising the corner and inserting steel plates. Raising a loaded container is no minor matter, however; methods and risks are covered in [lifting a container properly](/en/ratgeber/container-richtig-anheben).
+
 ## Common Foundation Mistakes
 
 | Mistake | Consequence | Better |
@@ -119,8 +172,10 @@ The gravel-and-slab solution and simple levelling can be carried out well as DIY
 | Hollow without water outflow | Standing moisture under the floor, rust | Ground falling away, gravel as drainage |
 | Utilities not considered | Later cables require breaking out | Lay conduits for power and water in advance, frost-safe routing |
 | Foundation without thinking about removal | Costly demolition when relocating | Clarify the period of use beforehand |
+| Modular cabin's support plan ignored | Floor deflects, doors and windows jam | Number and position of supports as specified by the manufacturer |
+| Foundation designed only for the empty container | Settlement after loading | Calculate with the actual total mass |
 
-If you connect power, water or wastewater, plan the routes together with the foundation – see [power connection](/en/ratgeber/container-stromanschluss) and [water supply and wastewater](/en/ratgeber/container-wasseranschluss-abwasser). For residential use the fit-out follows: [converting a container into a home](/en/ratgeber/wohncontainer-ausbauen). Rust protection for the underside is covered in [care and rust protection](/en/ratgeber/container-pflege-und-rostschutz).
+If you connect power, water or wastewater, plan the routes together with the foundation – see [power connection](/en/ratgeber/container-stromanschluss) and [water supply and wastewater](/en/ratgeber/container-wasseranschluss-abwasser). For residential use the fit-out follows: [converting a container into a home](/en/ratgeber/wohncontainer-ausbauen). Rust protection for the underside is covered in [care and rust protection](/en/ratgeber/container-pflege-und-rostschutz). What happens to the foundation and service lines at the end of use is dealt with in [container end of life: reuse, dismantling and recycling](/en/ratgeber/container-rueckbau-verwertung-entsorgung).
 
 ## Important Notice
 
@@ -128,4 +183,4 @@ If you connect power, water or wastewater, plan the routes together with the fou
 
 ## Conclusion
 
-The right foundation is not a matter of principle but of weighing up. For the temporary storage container on firm ground, compacted gravel and paving slabs are sufficient. For the permanent residential container, there is hardly any way around pad footings or a slab. In every case, three things are decisive: a load-bearing, frost-safe foundation, a clean bearing of all four corner castings, and ground that drains water and allows ventilation. Anyone who plans carefully here prevents settlement, jamming doors and rust from below – and considerably extends the container's service life. When in doubt, a soil report and a concrete quotation from a professional contractor are worth more than any rule of thumb.
+The right foundation is not a matter of principle but of weighing up. For the temporary storage container on firm ground, compacted gravel and paving slabs are sufficient. For the permanent residential container, there is hardly any way around pad or strip foundations below the frost line or a slab. In every case, three things are decisive: a foundation that matches the actual load and the duration of placement, a clean bearing of all four corner castings (for modular cabins, of all supports specified by the manufacturer), and ground that drains water and allows ventilation. The worked examples show how strongly loading and bearing area change the result: between approx. 84 and approx. 830 kN/m², the table alone spans a factor of around ten. Anyone who plans carefully here prevents settlement, jamming doors and rust from below – and considerably extends the container's service life. When in doubt, a soil report and a concrete quotation from a professional contractor are worth more than any rule of thumb.
