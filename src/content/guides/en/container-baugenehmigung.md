@@ -1,125 +1,154 @@
 ---
 title: "Container building permit: when you need one"
-description: "Does a container need a building permit in Germany? When containers are permit-free and when not – size, use, duration and location explained (state law)."
+description: "Does a container need a building permit in Germany? Criteria, a volume check for each container size, three worked scenarios, time and cost, and a checklist for the building authority."
 lang: "en"
 category: "Law"
 icon: "permit"
-readingTime: 8
+readingTime: 10
 published: 2026-08-01
-updated: 2026-10-17
-lead: "Whether a container needs a permit is mainly decided by the building code of the German federal state. This overview shows the typical criteria – but does not replace advice from your local building authority."
+updated: 2027-01-01
+lead: "The same container may be allowed without an application as a tool shed and need a permit as a garden office. What counts in Germany is location, use, size and duration – and the building code of the federal state. This guide helps you assess your case but does not replace advice from the building authority."
 order: 50
 draft: false
 ---
 
-## Does a container need a building permit at all?
+## The short answer
 
-There is no blanket yes-or-no answer. Whether a container requires a building permit depends on several factors – and above all on the federal state in which it is placed. In Germany, building law is a **matter for the individual states** (Ländersache): there is no single nationwide rule, but 16 state building codes (Landesbauordnungen) that differ, sometimes considerably, in their details. What can be permit-free in one state may require a permit in another.
+This guide describes the legal position in Germany. Whether a container needs a building permit depends on **location, duration and use**, and on its size. The procedure is governed by 16 state building codes (Landesbauordnungen), which differ considerably in some details: what is exempt in one state may require an application in the next. As a first orientation:
 
-This guide gives you an overview of the typical criteria and reasoning that building authorities apply. It does **not replace binding, case-specific advice** – you can only obtain that from the responsible lower building supervisory authority (your local building authority, or Bauamt).
+- **Storage container in a built-up area:** Volume or footprint is often decisive. If the container stays below the state threshold, it may be allowed without an application.
+- **Office, workshop with a permanent workplace, living:** This creates a habitable room. Expect a permit procedure until the building authority tells you otherwise.
+- **Outlying area (Außenbereich):** Here admissibility itself is the big hurdle, regardless of size.
+- **Site containers:** Exempt from the procedure in many states for the duration of the construction work.
 
-## The principle: a container as a "structural installation"
+## Why even a loose container counts as "built"
 
-One key point surprises many people: once placed, a container is generally regarded under building law as a **structural installation** (bauliche Anlage) – even if it has **no fixed foundation** and could in theory be hauled away again. What matters is not whether something is firmly connected to the ground, but whether it is intended to be used predominantly in a fixed location.
+"Without a foundation I don't need a permit" is a widespread misconception. The building codes define **structural installations** (bauliche Anlagen) as installations connected to the ground and made from construction products – and make clear that this connection also exists if something simply rests on the ground by its own weight, or is intended to be used mainly in one place. That is the wording of the model building code (Musterbauordnung, MBO, section 2), which the states use as a template.
 
-The widespread belief that "without a foundation I don't need a permit" is therefore risky. Even a simply parked shipping or site container can fall under building regulations. Whether that leads to an actual permit requirement is, again, a question of the individual criteria.
+A container with an empty weight of more than two tonnes that stands in the same spot for months will generally meet this definition. Wheels, or the option of having it collected at any time, change little. Being a structural installation does not yet mean that an application is needed. It only means that building law applies.
 
-## The decisive criteria
-
-Building authorities essentially examine similar aspects every time. Knowing them helps you assess your own case:
-
-- **Size / enclosed volume:** Many state building codes define thresholds up to which smaller structures are permit-free – often expressed in cubic metres of **enclosed volume** (umbauter Raum). The specific values differ from state to state and change when building codes are amended.
-- **Use:** The type of use is often the most important lever. A storage or tool shed is judged more leniently than a room in which people stay for extended periods. As soon as **habitable rooms** or even **residential use** come into play, the requirements rise sharply.
-- **Duration of placement:** Temporary placement is treated differently from permanent use. For time-limited purposes there are sometimes exemptions – permanently placed containers, by contrast, are scrutinised more strictly.
-- **Location and planning law:** It makes a big difference whether the container stands in the **built-up area** (Innenbereich) or in the **outlying area** (Außenbereich). The outlying area is in principle to be kept free of development; here a permit is especially often required and frequently hard to obtain. An existing **development plan** (Bebauungsplan), which sets the type and extent of building, is equally decisive.
-- **Setback areas and neighbour law:** Even permit-free structures must observe the prescribed **setback areas** (Abstandsflächen) to neighbouring plots. Being procedure-free does not mean the rest of building law no longer applies.
-
-> Remember: "permit-free" (or "procedure-free") does not mean "law-free". Even without a building application, substantive rules such as setback areas, the development plan and neighbour law must be observed.
-
-## Overview: more likely permit-free vs. more likely permit-required
-
-The following table shows typical tendencies. It is **guidance, not a binding rule** – the actual classification always follows the relevant state building code.
-
-| Feature | More likely permit-free | More likely permit-required |
-|---|---|---|
-| Use | storage, tools, materials | habitable or residential rooms |
-| Duration | temporary, time-limited | permanent |
-| Size / enclosed volume | small, below state threshold | large, above state threshold |
-| Location | built-up area, allowed by development plan | outlying area |
-| People inside | no permanent presence | permanent presence of people |
-| Connections | no supply/disposal lines | water, sewage, heating |
-
-*Note: all classifications apply "depending on the federal state" and may differ in individual cases.*
-
-## Special case: site (construction) containers
-
-A common and comparatively clear-cut case is the **construction site container** – for example office, break-room or material containers standing on the building plot for the duration of a construction project. In many state building codes such containers are **procedure-free for the duration of the works**, because they directly serve the building project and are removed afterwards.
-
-But here too the exemption is **state-dependent** and **time-limited**. It generally ends when the construction work is completed. Anyone who then wishes to keep using the same container permanently – for example as storage or even for living – leaves the protected framework and, as a rule, needs a permit.
-
-## Residential and permanent placement: higher requirements
-
-As soon as a container is to be **placed permanently** or even used **for living**, considerably stricter standards usually apply. Residential use and permanent placement almost always **require a permit**. Typical points then examined are:
-
-- **Requirements for habitable rooms:** minimum room heights, sufficient daylight and ventilation, window sizes – state building codes contain specific rules for these.
-- **Structural stability / statics:** proof that the container, together with its foundation and any add-ons, stands safely (wind, snow and imposed loads).
-- **Fire protection:** requirements for building materials, escape and rescue routes, and possibly distances to other buildings.
-- **Energy requirements:** for residential and habitable rooms, the rules of the Building Energy Act (Gebäudeenergiegesetz, GEG) on insulation and energy efficiency generally apply – an unmodified shipping container does not meet these without conversion.
-
-If you actually want to make a container habitable, you will find further guidance on insulation and interior fit-out in the guide [Living in a container: fit-out & insulation](/en/wohncontainer-ausbauen).
-
-## Two separate questions: procedure and admissibility
+## Two separate questions: admissibility and procedure
 
 In conversation with the building authority, two questions are often mixed up that are answered separately in law:
 
-1. **Procedure:** Does a building application have to be submitted, or is the project procedure-free or permit-free? This is governed by the **state building codes** (Landesbauordnungen).
-2. **Admissibility:** May the container stand at this location at all? That depends on the **planning law** of the Federal Building Code (Baugesetzbuch): within a development plan, on the plan (§ 30 BauGB); in unplanned built-up areas, on whether the project fits in with its surroundings (§ 34 BauGB); in the outlying area (Außenbereich), on the narrow exceptions of § 35 BauGB.
+1. **Admissibility:** May the container stand at this location at all? This depends on the planning law of the Federal Building Code (Baugesetzbuch, BauGB): within a development plan, on the plan (section 30); in unplanned built-up areas, on whether the project fits in with its surroundings (section 34); in the outlying area, on the narrow conditions of section 35.
+2. **Procedure:** Does a building application have to be submitted? This is governed by the **state building code**. Besides "exempt" and "permit required" there is a third route, the permit waiver (Genehmigungsfreistellung); see [Building application, change of use and unauthorised building](/en/ratgeber/container-bauantrag-nutzungsaenderung).
 
-Admissibility applies even where no application is needed. A procedure-free container that is not admissible in the outlying area remains inadmissible – nobody simply checks beforehand. The risk then lies entirely with you. The location question is covered in more depth in [Development plan, built-up and outlying areas](/en/ratgeber/container-bebauungsplan-aussenbereich).
+Start with the first question. An exempt container that is not admissible at its location remains inadmissible – nobody simply checks beforehand, and the risk lies entirely with you. How to classify your plot is explained in [Development plan, built-up and outlying areas](/en/ratgeber/container-bebauungsplan-aussenbereich).
 
-## Five typical cases at a glance
+> "Exempt from the procedure" does not mean "exempt from the rules". Setback areas, the development plan, structural stability and fire safety apply even without a building application.
 
-The table classifies common projects. It deliberately gives no outcomes, only the points on which each case is decided – the result depends on location, duration and use, and on the state building code.
+## Threshold check: how big is your container in building law?
 
-| Project | Where it is usually decided | Further reading |
+Many state building codes exempt small buildings up to a certain **gross volume** (Brutto-Rauminhalt, colloquially "umbauter Raum"); other rules refer to the **footprint**. The model building code, for example, specifies a gross floor area of 10 m² for single-storey buildings, and not in the outlying area. The calculation uses external dimensions, not the load volume from the brochure.
+
+The table compares the external values with three **assumed** thresholds. These are for comparison only and do not represent any particular federal state:
+
+| Container | External footprint | External volume | up to 10 m²? | up to 40 m³? | up to 75 m³? |
+|---|---|---|---|---|---|
+| 10 ft | approx. 7.3 m² | approx. 19 m³ | yes | yes | yes |
+| 20 ft standard | approx. 14.8 m² | approx. 38 m³ | no | just | yes |
+| 20 ft High Cube | approx. 14.8 m² | approx. 43 m³ | no | no | yes |
+| 2 × 20 ft standard | approx. 29.5 m² | approx. 77 m³ | no | no | just over |
+| 40 ft standard | approx. 29.7 m² | approx. 77 m³ | no | no | just over |
+| 40 ft High Cube | approx. 29.7 m² | approx. 86 m³ | no | no | no |
+
+Four practical points follow:
+
+- **Height can be decisive.** The High Cube adds a good 4 m³ compared with the standard container. With a threshold between 38 and 43 m³ the result flips, although the footprint is the same.
+- **Two small ones are not automatically exempt twice.** Ask whether containers standing side by side are added together and whether existing sheds count.
+- **Additions count.** A canopy, a roof between two containers or a façade changes the calculation.
+- **Thresholds come with conditions.** They often apply only without a habitable room, toilet or fireplace, and in the outlying area not at all or only at lower values.
+
+## One container, three results
+
+How much use and location matter is shown by the same used 20 ft standard container (approx. 14.8 m², approx. 38 m³) in three scenarios:
+
+| Point to check | A: tool store in a residential area | B: heated garden office, same spot | C: tool store on a meadow in the outlying area |
+|---|---|---|---|
+| Planning law | development plan or fitting in; ancillary structures may be restricted | as A, plus: is office use admissible in the area? | section 35 BauGB: usually not admissible without privileged status |
+| Habitable room | no | yes | no |
+| State threshold | often decides the procedure | often no help, as it frequently excludes habitable rooms | often does not apply in the outlying area, or only to a limited extent |
+| Boundary distance | building at the boundary possible depending on the state | usually its own setback area, at least 3 m under the MBO | secondary, as the location already fails |
+| Also to check | structural stability, local design by-laws | room height, windows, escape routes, energy requirements | nature and landscape protection |
+| Likely route | call to the building authority, possibly no application | plan for an application or permit waiver | preliminary enquiry first, then buy |
+
+The step from A to B is easily overlooked: the container has long been standing legally in the garden as a store, then insulation, heating and a desk move in. Even without further structural work this is a **change of use**, which may itself require a permit. How close variant A may stand to the fence is calculated in [Neighbour law and boundary distances](/en/ratgeber/container-nachbarrecht-grenzabstand).
+
+## "Only temporary" – what duration achieves
+
+A short standing time helps less than many people assume. There is no general rule that "anything under six months is allowed". The concessions are tied to particular occasions:
+
+- **Construction site facilities.** Office, welfare and material containers are exempt in many states as long as they serve the construction work. When the work ends, so does the basis. Anyone keeping the container as a store afterwards must have it assessed like a new project. More on the types in [Site containers](/en/ratgeber/baucontainer-ratgeber).
+- **Temporary structures (Fliegende Bauten).** Installations repeatedly erected and dismantled at changing locations have their own regime with an execution permit and inspection book. This mainly concerns [events and catering](/en/ratgeber/container-fuer-events-und-gastronomie).
+- **Time-limited permit.** For interim solutions the authority can grant a permit for a limited period. That is a procedure, not an exemption from one.
+- **Public land.** On a pavement, parking strip or square you usually need a [special use permit](/en/ratgeber/container-oeffentlicher-grund-sondernutzung) under road law, in addition or instead.
+
+Conversely, **permanent** placement does not automatically require a permit. A small storage container below the state threshold can also be exempt permanently, provided the location is admissible.
+
+## When people work or live inside
+
+If people are to stay in the container more than temporarily, requirements are added that an unmodified shipping container does not meet:
+
+- **Room height:** The MBO requires a clear height of 2.40 m for habitable rooms but excludes residential buildings of building classes 1 and 2. The states regulate this differently. A standard container has only approx. 2.39 m even in its raw state; after fit-out approx. 2.14 to 2.24 m usually remain.
+- **Daylight:** Under the MBO the structural window openings must amount to at least one eighth of the net floor area. With around 12 m² of usable area after insulation, that is approx. 1.5 m².
+- **Escape routes:** In principle two independent escape routes are needed, for example a door and a sufficiently large window. The dimensions are in [Fire safety rules](/en/ratgeber/container-brandschutz-vorschriften).
+- **Structural stability:** Foundation, anchoring against wind and the effect of wall cut-outs must be verified, not just the load capacity as built.
+- **Energy:** Heated containers generally fall under the Buildings Energy Act (Gebäudeenergiegesetz, GEG). Exempt buildings include provisional ones with a planned use of up to two years; for small buildings up to 50 m² of usable area a simplified verification applies. Details in [GEG and containers](/en/ratgeber/container-geg-energierecht).
+
+A fit-out that takes these points into account is described in [Living in a container: fit-out & insulation](/en/ratgeber/wohncontainer-ausbauen).
+
+## Where does your project stand?
+
+The table deliberately gives no outcomes, only the points on which each case is usually decided.
+
+| Project | What matters | Further reading |
 |---|---|---|
-| Storage container in a garden or yard | enclosed volume against the state threshold, setback areas, development plan (ancillary buildings) | [Container as garden shed](/en/ratgeber/container-als-gartenhaus), [Boundary distances](/en/ratgeber/container-nachbarrecht-grenzabstand) |
-| Site container | duration of the construction work, location on the building plot | [Site containers](/en/ratgeber/baucontainer-ratgeber) |
-| Office or storage container on company premises | use (habitable room?), fire safety, commercial or mixed-use zone | [Planning company premises](/en/ratgeber/container-firmengelaende-planen), [Fire safety](/en/ratgeber/container-brandschutz-vorschriften) |
-| Living, holiday accommodation, tiny house | residential use, outlying area, utilities, energy and fire safety | [Tiny house: pitch and law](/en/ratgeber/tiny-house-stellplatz-und-recht), [Holiday accommodation](/en/ratgeber/container-ferienunterkunft-vermieten) |
-| Temporary sales, event or interim container | time limit, public or private land, use by visitors | [Pop-up store](/en/ratgeber/container-als-pop-up-store), [Public land](/en/ratgeber/container-oeffentlicher-grund-sondernutzung) |
+| Storage in a garden or yard | volume, setback areas, ancillary structures in the development plan | [Container as garden shed](/en/ratgeber/container-als-gartenhaus) |
+| Office or storage on company premises | habitable room, fire safety, type of zone | [Planning company premises](/en/ratgeber/container-firmengelaende-planen) |
+| Agricultural business | privileged status under section 35 BauGB, proof of link to the business | [Containers in agriculture](/en/ratgeber/container-landwirtschaft) |
+| Living, tiny house | residential use, utilities, energy and fire safety | [Tiny house: pitch and law](/en/ratgeber/tiny-house-stellplatz-und-recht) |
+| Holiday accommodation | separate type of use, type of area, outlying area | [Holiday accommodation](/en/ratgeber/container-ferienunterkunft-vermieten) |
+| Snack bar or shop | use by customers, parking spaces, duration | [Snack bar and kiosk](/en/ratgeber/container-imbiss-kiosk-dauerbetrieb), [Pop-up store](/en/ratgeber/container-als-pop-up-store) |
 
-## What threatens without a permit
+## What clarity costs – and what a mistake costs
 
-If you place a container that requires a permit without one, you risk, depending on state law and authority, several measures: a stop-work order, a prohibition of use, a demolition order and fines. The authority is often alerted by a neighbour's complaint. There are also financial consequences: transport and placement costs are incurred twice, and an insurer may raise questions after damage to an unauthorised structure. How the procedure and a retrospective legalisation work is described in [Building application, change of use and unauthorised building](/en/ratgeber/container-bauantrag-nutzungsaenderung).
+Informal information is usually free; the formal **preliminary building enquiry** (Bauvoranfrage) costs roughly a few hundred euros and takes approx. 1 to 3 months. If a building application is needed, approx. €2,000–8,000 for planning and verification is realistic for a container project. Allow approx. 2–8 weeks for the documents and approx. 1–3 months for a simplified procedure, i.e. roughly 1.5 to 5 months in total **before** the delivery date.
+
+On the other side is a container that has to go again. Merely moving a 20 ft container locally by lorry with loading crane costs approx. €350–800 per trip ([Transport and delivery costs](/en/ratgeber/container-transport-lieferkosten)). Collection and renewed delivery to another location add approx. €700–1,600, not counting the lost foundation and any fit-out that cannot be moved.
+
+Then there are the official consequences: a stop-work order, a prohibition of use, in extreme cases a removal order, and a fine. The authority is often alerted by a neighbour's complaint. Insurance cover may also be disputed for an unauthorised structure. Whether a permit can be granted retrospectively depends on whether the project would be admissible at all.
 
 ## Checklist: what to tell the building authority
 
-The more precise the details, the more reliable the answer. Have this ready before the call or a preliminary enquiry (Bauvoranfrage):
+The more precise the details, the more reliable the answer:
 
 - [ ] Plot number, address and – if known – whether a development plan applies
-- [ ] Container type and outer dimensions (e.g. 20 ft, approx. 6.06 × 2.44 m; see [Sizes and dimensions](/en/ratgeber/container-groessen-und-masse)), number of containers
-- [ ] Intended use: storage, office, workshop, living – and whether people stay permanently
-- [ ] Intended duration: temporary (with end date) or permanent
-- [ ] Position on the plot with distance to boundaries and buildings (sketch or site plan)
-- [ ] Connections: electricity, water, wastewater, heating
-- [ ] Foundation: placed loose, pad foundations or strip foundation (see [Container foundations](/en/ratgeber/container-fundament))
-- [ ] Whether modifications are planned: windows, doors, insulation, extra storey
+- [ ] Container type, number and external dimensions, e.g. 20 ft standard with approx. 6.06 × 2.44 × 2.59 m ([Sizes and dimensions](/en/ratgeber/container-groessen-und-masse))
+- [ ] Footprint and volume from the table above, plus existing outbuildings
+- [ ] Use: storage, office, workshop, living – and how long people stay inside
+- [ ] Duration: temporary with an end date, or permanent
+- [ ] Sketch with distances to boundaries and buildings
+- [ ] Connections: electricity, water, wastewater, heating or fireplace
+- [ ] Foundation: placed loose, pad or strip foundation ([Container foundations](/en/ratgeber/container-fundament)), height above ground
+- [ ] Planned modifications: windows, doors, insulation, second storey
 
-Ask for the answer **in writing** or record the conversation in a note. Only a formal decision, for instance on a preliminary enquiry, is binding.
+Then ask three specific questions: Is the container admissible at this location with this use? Is it exempt from the procedure, and under which provision? Which distances must it keep? Ask for a written answer. Only a formal decision is binding, however, such as the preliminary ruling on a Bauvoranfrage.
 
-## Step by step: how to proceed
+## The sensible order
 
-1. **Ask the building authority first.** The first and most important step: check with the lower building supervisory authority (the Bauamt of the town or district). Describe the location, size, intended use and duration. Authorities often provide binding information through a preliminary building enquiry (Bauvoranfrage).
-2. **Clarify planning law.** Check whether a development plan exists and what it permits, and whether your plot lies in the built-up or the outlying area.
-3. **Compile the documents.** If a building application is required, you will usually need a site plan, construction drawings, a building description and – depending on the case – proof of statics, fire protection and energy performance. Submission often has to be made by a person authorised to file building documents (architect/engineer).
-4. **Respect neighbour law.** Clarify setback areas early; for projects close to the boundary, the neighbours' consent may become relevant.
-5. **Wait for the permit.** You should only start placing the container once the legal situation is clear. Retroactive legalisation or a forced removal can become expensive.
+1. Classify the location: development plan, built-up or outlying area.
+2. Define the use honestly, including what you plan in two years' time.
+3. Choose the size and compare it with the state threshold – before buying, not afterwards.
+4. Draw the distances on a plan of the plot.
+5. Ask the building authority; for the outlying area, residential use or a larger investment, submit a preliminary enquiry.
+6. If necessary, have a building application prepared. It often has to be submitted by a person authorised to do so, such as an architect or structural engineer.
+7. Buy, deliver and place the container only once the legal position is clear.
 
 ## Important note
 
-> This article contains **general information** and does **not constitute legal advice**. Whether and under which procedure a container must be permitted depends on the **building code of the respective federal state**, the applicable planning law and the assessment of the local building authority. The criteria and examples given are deliberately kept general and vary "depending on the federal state". Binding information is provided solely by the responsible **lower building supervisory authority**. When in doubt, consult a qualified professional (architect, structural engineer, or a lawyer specialising in building law).
+> This article contains **general information** and does **not constitute legal advice**. What counts are the **building code of the respective German federal state**, the applicable planning law and local by-laws in their current version. The model building code is only a template and does not apply directly. Costs and times are rough guide values without guarantee. Binding information is provided by the responsible **lower building supervisory authority** (untere Bauaufsichtsbehörde); if in doubt, consult a qualified professional, for example in architecture, structural engineering or building law.
 
 ## Conclusion
 
-Under building law a container is usually a structural installation – even without a foundation. Whether a building permit is required is decided by the criteria of size, use, duration and location, and always within the framework of the relevant state building code. As a rough rule of thumb: the larger, the more permanent, the more it is geared towards people staying inside, and the closer to the outlying area, the more likely a permit will be required. Site containers for the duration of the works are often procedure-free, whereas residential and permanent placements almost always require a permit. The safest approach remains the same: **ask your local building authority before you place the container.**
+Under German building law a container that has been set down is almost always a structural installation, even without a foundation. Whether it needs an application is decided step by step: first by the location, then by the use, and only then by cubic metres and duration. A small store in a built-up area may be exempt, even permanently. As soon as people work or live inside, you should plan for a procedure, and in the outlying area the preliminary enquiry belongs before the purchase contract. The cheapest step in the whole project remains asking the building authority **before** the container is ordered.
