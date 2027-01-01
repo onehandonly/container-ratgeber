@@ -90,7 +90,7 @@ Umgekehrt ist eine **dauerhafte** Aufstellung nicht automatisch genehmigungspfli
 
 Dient der Container dem nicht nur vorübergehenden Aufenthalt, kommen Anforderungen hinzu, die ein unveränderter Seecontainer nicht erfüllt:
 
-- **Raumhöhe:** Die MBO verlangt für Aufenthaltsräume 2,40 m lichte Höhe, nimmt davon aber Wohngebäude der Gebäudeklassen 1 und 2 aus. Die Länder regeln das unterschiedlich. Ein Standardcontainer hat schon roh nur ca. 2,39 m; nach dem Ausbau bleiben meist ca. 2,14 bis 2,24 m.
+- **Raumhöhe:** Die MBO verlangt für Aufenthaltsräume 2,40 m lichte Höhe, nimmt davon aber Wohngebäude der Gebäudeklassen 1 und 2 aus. Die Länder regeln das unterschiedlich. Ein Standardcontainer hat schon roh nur ca. 2,39 m; nach dem Ausbau bleiben je nach Dämmaufbau ca. 2,06 bis 2,20 m (Rechnung in [Wohncontainer ausbauen](/ratgeber/wohncontainer-ausbauen)).
 - **Belichtung:** Nach MBO muss das Rohbaumaß der Fensteröffnungen mindestens ein Achtel der Netto-Grundfläche betragen. Bei rund 12 m² Nutzfläche nach dem Dämmen sind das ca. 1,5 m².
 - **Rettungswege:** Grundsätzlich sind zwei voneinander unabhängige Rettungswege nötig, zum Beispiel eine Tür und ein ausreichend großes Fenster. Die Maße stehen in [Brandschutz-Vorschriften](/ratgeber/container-brandschutz-vorschriften).
 - **Standsicherheit:** Nachzuweisen sind Gründung, Verankerung gegen Wind und die Folgen von Wandausschnitten, nicht nur die Tragfähigkeit ab Werk.

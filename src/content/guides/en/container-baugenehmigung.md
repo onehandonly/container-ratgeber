@@ -90,7 +90,7 @@ Conversely, **permanent** placement does not automatically require a permit. A s
 
 If people are to stay in the container more than temporarily, requirements are added that an unmodified shipping container does not meet:
 
-- **Room height:** The MBO requires a clear height of 2.40 m for habitable rooms but excludes residential buildings of building classes 1 and 2. The states regulate this differently. A standard container has only approx. 2.39 m even in its raw state; after fit-out approx. 2.14 to 2.24 m usually remain.
+- **Room height:** The MBO requires a clear height of 2.40 m for habitable rooms but excludes residential buildings of building classes 1 and 2. The states regulate this differently. A standard container has only approx. 2.39 m even in its raw state; after fit-out approx. 2.06 to 2.20 m remain, depending on the insulation build-up (calculation in [fitting out a residential container](/en/ratgeber/wohncontainer-ausbauen)).
 - **Daylight:** Under the MBO the structural window openings must amount to at least one eighth of the net floor area. With around 12 m² of usable area after insulation, that is approx. 1.5 m².
 - **Escape routes:** In principle two independent escape routes are needed, for example a door and a sufficiently large window. The dimensions are in [Fire safety rules](/en/ratgeber/container-brandschutz-vorschriften).
 - **Structural stability:** Foundation, anchoring against wind and the effect of wall cut-outs must be verified, not just the load capacity as built.
